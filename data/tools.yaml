@@ -1626,6 +1626,30 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
   description: MCP server and Blender addon with 98 tools for modeling, materials, rendering and 3D-print checks, driven from Claude Desktop, Claude Code, n8n or any MCP client.
+- slug: threejs-skills
+  name: Three.js Skills
+  url: https://github.com/CloudAI-X/threejs-skills
+  job: make-3d
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_note: Open source (MIT)
+  price_checked: true
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  repo: CloudAI-X/threejs-skills
+  stars: 4539
+  last_push: '2026-10-19'
+  archived: false
+  link_status: 200
+  last_checked: '2026-11-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  price_source: public repo and its licence file
+  description: Claude Code skills with current three.js r186 and React Three Fiber APIs, examples and common mistakes for scenes, materials, lighting, shaders and animation.
 - slug: rounds
   name: Rounds
   url: https://github.com/krispuckett/rounds
@@ -1727,6 +1751,33 @@ tools:
   price_source: canvix.app home page and repo licence file
   description: Open-source drag-and-drop graphic design editor with templates and real-time collaboration; its MCP server lets Claude Desktop, Cursor or ChatGPT create and edit designs that update live
     in the editor.
+- slug: craft
+  name: craft
+  url: https://github.com/diego3g/craft
+  job: design-with-agents
+  kind: agent-skill
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: free
+  price_note: Open source (MIT)
+  price_checked: true
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: diego3g/craft
+  stars: 523
+  last_push: '2026-11-23'
+  archived: false
+  link_status: 200
+  last_checked: '2026-11-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  price_source: public repo and its licence file
+  description: Agent skills that write a design brief, list every state of a screen, design it from your design system in Paper, pen.dev, Penpot, Figma (through their MCP servers) or plain HTML, and critique
+    the result.
 - slug: linen
   name: Linen
   url: https://linen.ai
@@ -1878,6 +1929,58 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
   description: Agent skill that writes a product launch film with motion graphics and a locally generated score, then opens a browser editor where you click a frame and type a change for the agent to make.
+- slug: motion-design-skill
+  name: Motion Design Skill (LottieFiles)
+  url: https://github.com/LottieFiles/motion-design-skill
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: free
+  price_note: Open source (MIT)
+  price_checked: true
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: LottieFiles/motion-design-skill
+  stars: 3843
+  last_push: '2026-11-23'
+  archived: false
+  link_status: 200
+  last_checked: '2026-11-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  price_source: public repo and its licence file
+  description: Agent skill from LottieFiles with timing, easing, choreography and adapted Disney principles for UI motion, usable with CSS, Framer Motion, GSAP or Lottie.
+- slug: line-art-animation
+  name: line-art-animation
+  url: https://github.com/JDhruv14/line-art-animation
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_note: Open source (MIT)
+  price_checked: true
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Codex
+  - Claude Code
+  - Cursor
+  repo: JDhruv14/line-art-animation
+  stars: 1406
+  last_push: '2026-11-28'
+  archived: false
+  link_status: 200
+  last_checked: '2026-11-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  price_source: public repo and its licence file
+  description: Agent plugin and TypeScript library for animated line-art SVG figures and scenes with walk cycles, springs and a day-night palette, with a local MCP server and frame capture for video.
 - slug: posts-design-mcp
   name: posts.design MCP
   url: https://posts.design/mcp
@@ -1905,3 +2008,28 @@ tools:
   price_source: posts.design/pricing
   description: Hosted MCP server and 11 skills that give an agent credited references from a gallery of real brand social posts, OG images and launch videos, plus direction breakdowns and shot-by-shot video
     remakes.
+- slug: material-design-3-ui-skill
+  name: Material Design 3 UI/UX Skill
+  url: https://github.com/skydashnet/material-design-3-ui-skill
+  job: teach-agents-taste
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_note: Open source (MIT)
+  price_checked: true
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: skydashnet/material-design-3-ui-skill
+  stars: 450
+  last_push: '2026-09-30'
+  archived: false
+  link_status: 200
+  last_checked: '2026-11-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  price_source: public repo and its licence file
+  description: Agent skill that guides agents to design, review and implement interfaces with Material Design 3 color roles, tokens, adaptive layouts and accessibility rules.
