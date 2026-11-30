@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-83 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+86 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -103,6 +103,7 @@ Components, tokens and docs that keep generated UI on-brand.
 - [Storybook MCP](https://storybook.js.org/docs/ai/mcp/overview) - Exposes your Storybook components and docs to agents so generated UI reuses real components. `Free · open source (proprietary (SaaS)) · local · MCP · checked 2026-11-10`.
 - [Astryx](https://astryx.atmeta.com) - Meta's open-source React and StyleX design system, in beta, with a CLI that writes its usage guide to AGENTS.md or CLAUDE.md for coding agents. `Free · open source (MIT) · local · 31.8k stars · checked 2026-11-22`.
 - [Replica](https://github.com/github/replica) - GitHub Design's open-source prototyping tool that builds interactive prototypes from your own components and guidance through the GitHub Copilot app, with an optional hub for comments. `Free · open source (MIT) · local or hosted · 354 stars · checked 2026-11-24`.
+- [NYS Design System MCP Server](https://github.com/ITS-HCD/nysds/tree/main/packages/mcp-server) - New York State's MCP server that gives coding agents the NYS Design System's components, design tokens and usage guidance, so generated pages use its own web components. `Free · licence varies · local · MCP · 56 stars · checked 2026-11-30`.
 
 ## Turn designs into code
 
@@ -149,6 +150,8 @@ Vector generation, vectorising and agent-driven animation.
 - [huashu-motion](https://github.com/alchaincyf/huashu-motion) - Agent skill that writes a product launch film with motion graphics and a locally generated score, then opens a browser editor where you click a frame and type a change for the agent to make. `Free · open source (MIT) · local · 3.3k stars · checked 2026-11-28`.
 - [Motion Design Skill (LottieFiles)](https://github.com/LottieFiles/motion-design-skill) - Agent skill from LottieFiles with timing, easing, choreography and adapted Disney principles for UI motion, usable with CSS, Framer Motion, GSAP or Lottie. `Free · open source (MIT) · local · 3.8k stars · checked 2026-11-29`.
 - [line-art-animation](https://github.com/JDhruv14/line-art-animation) - Agent plugin and TypeScript library for animated line-art SVG figures and scenes with walk cycles, springs and a day-night palette, with a local MCP server and frame capture for video. `Free · open source (MIT) · local · MCP · 1.4k stars · checked 2026-11-29`.
+- [Krea Motion](https://www.krea.ai/motion) - Krea's browser motion editor that generates motion graphics such as kinetic type, interface animations and charts from templates and prompts, with MP4 and keyframe export. `Freemium · proprietary · cloud · checked 2026-11-30`.
+- [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) - Agent skill that takes a logo from brief to concepts to production SVG files and brand guidelines, with an SVG audit script and a reference library of 1,400+ classified logos. `Free · open source (MIT) · local · 8.1k stars · checked 2026-11-30`.
 
 ## Check what agents built
 
