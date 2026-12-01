@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-86 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+91 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -91,6 +91,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [Hallmark](https://github.com/Nutlope/hallmark) - Design skill by Together AI that picks themes from a catalog of fifty, builds the page around its main action and checks the result in a real browser; also redesigns or audits an existing page. `Free · open source (MIT) · local · 61.2k stars · checked 2026-11-26`.
 - [posts.design MCP](https://posts.design/mcp) - Hosted MCP server and 11 skills that give an agent credited references from a gallery of real brand social posts, OG images and launch videos, plus direction breakdowns and shot-by-shot video remakes. `Freemium · licence varies · hosted · MCP · 73 stars · checked 2026-11-28`.
 - [Material Design 3 UI/UX Skill](https://github.com/skydashnet/material-design-3-ui-skill) - Agent skill that guides agents to design, review and implement interfaces with Material Design 3 color roles, tokens, adaptive layouts and accessibility rules. `Free · open source (MIT) · local · 450 stars · checked 2026-11-29`.
+- [unslop](https://github.com/heydamir/unslop) - Agent skill that audits AI-looking UI for generic patterns such as purple gradients, glows and uneven spacing, proposes a direction from the product, then fixes the screen pass by pass. `Free · open source (CC-BY-4.0) · local · 24.4k stars · checked 2026-12-01`.
 
 ## Keep output on your design system
 
@@ -128,6 +129,8 @@ Generate, edit and check 3D assets with models and agents.
 - [Open 3D Skills](https://github.com/Moh4696/open-3d-skills) - Eight agent skills for 3D and animated websites: three.js scenes built from code, scroll-scrubbed films, transparent video, cursor rigs, exploded views and 60 fps recording. `Free · open source (MIT) · local · 503 stars · checked 2026-11-26`.
 - [Blender MCP Bridge](https://github.com/seehiong/blender-mcp-bridge) - MCP server and Blender addon with 98 tools for modeling, materials, rendering and 3D-print checks, driven from Claude Desktop, Claude Code, n8n or any MCP client. `Free · open source (MIT) · local · MCP · 99 stars · checked 2026-11-27`.
 - [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) - Claude Code skills with current three.js r186 and React Three Fiber APIs, examples and common mistakes for scenes, materials, lighting, shaders and animation. `Free · open source (MIT) · local · 4.5k stars · checked 2026-11-29`.
+- [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills) - 28 agent skills with tested Blender 5.x scripts for modeling, UVs, PBR materials, baking, rigging, animation, export and QA; works through a Blender MCP server or headless Blender. `Free · open source (MIT) · local · 3.6k stars · checked 2026-12-01`.
+- [CadYam](https://codeyam.com/apps/cadyam) - Desktop CAD app for macOS, Windows and Linux where a connected AI agent drafts 2D and 3D designs such as floor plans, furniture and 3D prints in a shared file, with pins for requested changes. `Free · proprietary · local · checked 2026-12-01`.
 
 ## Make vectors and motion
 
@@ -152,6 +155,8 @@ Vector generation, vectorising and agent-driven animation.
 - [line-art-animation](https://github.com/JDhruv14/line-art-animation) - Agent plugin and TypeScript library for animated line-art SVG figures and scenes with walk cycles, springs and a day-night palette, with a local MCP server and frame capture for video. `Free · open source (MIT) · local · MCP · 1.4k stars · checked 2026-11-29`.
 - [Krea Motion](https://www.krea.ai/motion) - Krea's browser motion editor that generates motion graphics such as kinetic type, interface animations and charts from templates and prompts, with MP4 and keyframe export. `Freemium · proprietary · cloud · checked 2026-11-30`.
 - [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) - Agent skill that takes a logo from brief to concepts to production SVG files and brand guidelines, with an SVG audit script and a reference library of 1,400+ classified logos. `Free · open source (MIT) · local · 8.1k stars · checked 2026-11-30`.
+- [Motion2Code](https://github.com/lovisdotio/motion2code) - Agent skill that rebuilds a motion design video as inline SVG animated by one GSAP timeline, checked frame by frame against the source clip. `Free · open source (MIT) · local · 369 stars · checked 2026-12-01`.
+- [anidoodle](https://github.com/alexgreensh/anidoodle) - Agent skill and engine that draws illustrations, drawing timelapses, loops and interactive web art as deterministic code in 32 styles. `Free · open source (Apache-2.0) · local · 2.5k stars · checked 2026-12-01`.
 
 ## Check what agents built
 

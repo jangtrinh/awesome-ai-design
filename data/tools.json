@@ -2,7 +2,7 @@
  "name": "Awesome AI Design",
  "source": "https://github.com/jangtrinh/awesome-ai-design",
  "licence": "CC0-1.0",
- "count": 86,
+ "count": 91,
  "jobs": [
   {
    "id": "generate-ui",
@@ -1893,6 +1893,62 @@
    "description": "Claude Code skills with current three.js r186 and React Three Fiber APIs, examples and common mistakes for scenes, materials, lighting, shaders and animation."
   },
   {
+   "slug": "blender-agent-skills",
+   "name": "Blender Agent Skills",
+   "url": "https://github.com/EL4CTEO/blender-skills",
+   "job": "make-3d",
+   "kind": "agent-skill",
+   "mcp_server": "mentioned-on-page",
+   "runs": "local",
+   "price_model": "free",
+   "price_note": "Open source (MIT)",
+   "price_checked": true,
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": "EL4CTEO/blender-skills",
+   "stars": 3629,
+   "last_push": "2026-11-27",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-01",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "public repo and its licence file",
+   "description": "28 agent skills with tested Blender 5.x scripts for modeling, UVs, PBR materials, baking, rigging, animation, export and QA; works through a Blender MCP server or headless Blender."
+  },
+  {
+   "slug": "cadyam",
+   "name": "CadYam",
+   "url": "https://codeyam.com/apps/cadyam",
+   "job": "make-3d",
+   "kind": "app",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_note": "Free (for now), per the product page",
+   "price_checked": true,
+   "licence": "Proprietary",
+   "licence_class": "proprietary",
+   "agents_named_in_docs": [
+    "Codex"
+   ],
+   "repo": null,
+   "stars": null,
+   "last_push": null,
+   "archived": null,
+   "link_status": 200,
+   "last_checked": "2026-12-01",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "codeyam.com/apps/cadyam",
+   "description": "Desktop CAD app for macOS, Windows and Linux where a connected AI agent drafts 2D and 3D designs such as floor plans, furniture and 3D prints in a shared file, with pins for requested changes."
+  },
+  {
    "slug": "rounds",
    "name": "Rounds",
    "url": "https://github.com/krispuckett/rounds",
@@ -2313,6 +2369,63 @@
    "description": "Agent skill that takes a logo from brief to concepts to production SVG files and brand guidelines, with an SVG audit script and a reference library of 1,400+ classified logos."
   },
   {
+   "slug": "motion2code",
+   "name": "Motion2Code",
+   "url": "https://github.com/lovisdotio/motion2code",
+   "job": "make-vectors-and-motion",
+   "kind": "agent-skill",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_note": "Open source (MIT)",
+   "price_checked": true,
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": "lovisdotio/motion2code",
+   "stars": 369,
+   "last_push": "2026-10-20",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-01",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "public repo and its licence file",
+   "description": "Agent skill that rebuilds a motion design video as inline SVG animated by one GSAP timeline, checked frame by frame against the source clip."
+  },
+  {
+   "slug": "anidoodle",
+   "name": "anidoodle",
+   "url": "https://github.com/alexgreensh/anidoodle",
+   "job": "make-vectors-and-motion",
+   "kind": "agent-skill",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_note": "Open source (Apache-2.0)",
+   "price_checked": true,
+   "licence": "Apache-2.0",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex"
+   ],
+   "repo": "alexgreensh/anidoodle",
+   "stars": 2485,
+   "last_push": "2026-11-05",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-01",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "public repo and its licence file",
+   "description": "Agent skill and engine that draws illustrations, drawing timelapses, loops and interactive web art as deterministic code in 32 styles."
+  },
+  {
    "slug": "posts-design-mcp",
    "name": "posts.design MCP",
    "url": "https://posts.design/mcp",
@@ -2368,6 +2481,34 @@
    "tested_by_maintainer": "unconfirmed",
    "price_source": "public repo and its licence file",
    "description": "Agent skill that guides agents to design, review and implement interfaces with Material Design 3 color roles, tokens, adaptive layouts and accessibility rules."
+  },
+  {
+   "slug": "unslop",
+   "name": "unslop",
+   "url": "https://github.com/heydamir/unslop",
+   "job": "teach-agents-taste",
+   "kind": "agent-skill",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_note": "Free (CC-BY-4.0, attribution required)",
+   "price_checked": true,
+   "licence": "CC-BY-4.0",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex"
+   ],
+   "repo": "heydamir/unslop",
+   "stars": 24353,
+   "last_push": "2026-11-15",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-01",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "public repo and its licence file",
+   "description": "Agent skill that audits AI-looking UI for generic patterns such as purple gradients, glows and uneven spacing, proposes a direction from the product, then fixes the screen pass by pass."
   }
  ]
 }
