@@ -124,6 +124,7 @@ Vector generation, vectorising and agent-driven animation.
 - [Jitter](https://jitter.video) - Motion design tool for UI and product animations, exports to video and Lottie. `Freemium · proprietary · cloud · checked 2026-11-10`.
 - [Content Studio (LangChain design-agent)](https://github.com/langchain-ai/design-agent) - LangChain's open-source Deep Agents design agent that turns a Slack brief into on-brand stills, decks, diagrams, charts and motion graphics. `Free · open source (Apache-2.0) · local or hosted · 661 stars · checked 2026-11-21`.
 - [Impractical](https://impractical.ai) - MCP service that gives a coding agent an editable product-video draft, frame review and MP4 export. `Price unverified · proprietary · cloud · MCP · checked 2026-11-21`.
+- [ExodeUI](https://www.exodeui.com) - Interactive UI animation engine, 220+ cursor-tracking mascots, state-driven animated icons, and an [MCP server](https://www.npmjs.com/package/claude-exode-mcp) (`npx -y claude-exode-mcp`) for coding agents. `Freemium · proprietary · local & cloud · MCP · checked 2026-12-01`.
 
 ## Check what agents built
 
