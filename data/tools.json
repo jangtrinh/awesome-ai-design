@@ -2,7 +2,7 @@
  "name": "Awesome AI Design",
  "source": "https://github.com/jangtrinh/awesome-ai-design",
  "licence": "CC0-1.0",
- "count": 57,
+ "count": 58,
  "jobs": [
   {
    "id": "generate-ui",
@@ -736,6 +736,29 @@
    "tested_by_maintainer": "unconfirmed",
    "description": "Design CLI and skills for Claude Code, Codex and Antigravity: describe a UI in plain words and get web, SwiftUI or design-file output checked by deterministic taste gates.",
    "price_source": "public repo and its licence file"
+  },
+  {
+   "slug": "taste-stack",
+   "name": "Taste Stack",
+   "url": "https://tastestack.dev/",
+   "job": "teach-agents-taste",
+   "kind": "agent-skill",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "freemium",
+   "price_checked": false,
+   "licence": "Taste Stack Commercial Skill License (proprietary)",
+   "licence_class": "proprietary",
+   "agents_named_in_docs": [],
+   "repo": null,
+   "stars": null,
+   "last_push": null,
+   "archived": null,
+   "link_status": 200,
+   "last_checked": "2026-12-02",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "description": "Gives coding agents installable skills for website design and editable product films, including Close-Up for zooming in on interface clicks and Prompt Play for showing a prompt followed by its result."
   },
   {
    "slug": "shadcn-ui",

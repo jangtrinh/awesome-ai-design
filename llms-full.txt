@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 57 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 58 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -73,6 +73,8 @@ Awesome DESIGN.md (https://github.com/VoltAgent/awesome-design-md): Collection o
 Web Interface Guidelines (https://github.com/vercel-labs/web-interface-guidelines): Vercel's interface quality rules, packaged so agents can review UI against them. It is free and open source under MIT. Runs: n/a. Link checked 2026-11-10.
 
 design:os CLI (https://github.com/jangtrinh/design-os): Design CLI and skills for Claude Code, Codex and Antigravity: describe a UI in plain words and get web, SwiftUI or design-file output checked by deterministic taste gates. It is free and source-available under PolyForm Shield. Runs: local. Its docs name Claude Code, Codex, Cursor. Made by the maintainer of Awesome AI Design. Link checked 2026-11-10.
+
+Taste Stack (https://tastestack.dev/): Gives coding agents installable skills for website design and editable product films, including Close-Up for zooming in on interface clicks and Prompt Play for showing a prompt followed by its result. It is freemium and proprietary. Runs: local. Link checked 2026-12-02.
 
 ## Keep output on your design system
 
