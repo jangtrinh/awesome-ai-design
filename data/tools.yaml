@@ -1355,6 +1355,31 @@ tools:
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Open-source generative UI protocol and renderers that let agents compose interfaces shown with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
+- slug: orkas
+  name: Orkas
+  url: https://github.com/Orkas-AI/Orkas
+  job: generate-ui
+  kind: app
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: freemium
+  price_note: MIT desktop app and supported model choice. Hosted services and model usage may cost extra.
+  price_checked: false
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: Orkas-AI/Orkas
+  stars: null
+  last_push: '2026-12-01'
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-02'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  description: Desktop app whose UIDesigner agent turns a product brief, sketch, or screenshot into editable HTML screens with responsive states.
+  price_source: Official project repository and public pricing page
 - slug: astryx
   name: Astryx
   url: https://astryx.atmeta.com
