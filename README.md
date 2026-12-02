@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-91 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+95 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -62,6 +62,7 @@ Design editors where a person and an agent work on the same file.
 - [Doop](https://doop.design) - Multiplayer design canvas of HTML frames that people edit in the browser and agents edit live through its built-in MCP server; also has its own Doop Agent and clickable prototypes. `Freemium · open source (AGPL-3.0) · cloud or self-hosted · MCP · 2.3k stars · checked 2026-11-26`.
 - [Canvix](https://canvix.app) - Open-source drag-and-drop graphic design editor with templates and real-time collaboration; its MCP server lets Claude Desktop, Cursor or ChatGPT create and edit designs that update live in the editor. `Free · open source (MIT) · cloud or self-hosted · MCP · 408 stars · checked 2026-11-27`.
 - [craft](https://github.com/diego3g/craft) - Agent skills that write a design brief, list every state of a screen, design it from your design system in Paper, pen.dev, Penpot, Figma (through their MCP servers) or plain HTML, and critique the result. `Free · open source (MIT) · local · 523 stars · checked 2026-11-29`.
+- [Hexby](https://hexby.ai) - Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull requests. `Free · proprietary · local · checked 2026-12-02`.
 
 ## Connect agents to design files
 
@@ -92,6 +93,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [posts.design MCP](https://posts.design/mcp) - Hosted MCP server and 11 skills that give an agent credited references from a gallery of real brand social posts, OG images and launch videos, plus direction breakdowns and shot-by-shot video remakes. `Freemium · licence varies · hosted · MCP · 73 stars · checked 2026-11-28`.
 - [Material Design 3 UI/UX Skill](https://github.com/skydashnet/material-design-3-ui-skill) - Agent skill that guides agents to design, review and implement interfaces with Material Design 3 color roles, tokens, adaptive layouts and accessibility rules. `Free · open source (MIT) · local · 450 stars · checked 2026-11-29`.
 - [unslop](https://github.com/heydamir/unslop) - Agent skill that audits AI-looking UI for generic patterns such as purple gradients, glows and uneven spacing, proposes a direction from the product, then fixes the screen pass by pass. `Free · open source (CC-BY-4.0) · local · 24.4k stars · checked 2026-12-01`.
+- [Uizze](https://github.com/uizze/uizze) - Agent skills for web and iOS UI design, anti-slop review and screenshot-to-UI rebuilds, with an optional MCP that brings in real app screens, flows, fonts and icons. `Freemium · open source (MIT and Apache-2.0) · local · 162 stars · checked 2026-12-02`.
 
 ## Keep output on your design system
 
@@ -105,6 +107,7 @@ Components, tokens and docs that keep generated UI on-brand.
 - [Astryx](https://astryx.atmeta.com) - Meta's open-source React and StyleX design system, in beta, with a CLI that writes its usage guide to AGENTS.md or CLAUDE.md for coding agents. `Free · open source (MIT) · local · 31.8k stars · checked 2026-11-22`.
 - [Replica](https://github.com/github/replica) - GitHub Design's open-source prototyping tool that builds interactive prototypes from your own components and guidance through the GitHub Copilot app, with an optional hub for comments. `Free · open source (MIT) · local or hosted · 354 stars · checked 2026-11-24`.
 - [NYS Design System MCP Server](https://github.com/ITS-HCD/nysds/tree/main/packages/mcp-server) - New York State's MCP server that gives coding agents the NYS Design System's components, design tokens and usage guidance, so generated pages use its own web components. `Free · licence varies · local · MCP · 56 stars · checked 2026-11-30`.
+- [Outtrue](https://github.com/jakubkrehel/outtrue) - 23 Oxlint rules for React and Tailwind v4 that flag raw values, restyled primitives and off-system imports, with error messages that name the fix so agents can correct them in the same run. `Free · open source (MIT) · local · 158 stars · checked 2026-12-02`.
 
 ## Turn designs into code
 
@@ -131,6 +134,7 @@ Generate, edit and check 3D assets with models and agents.
 - [Three.js Skills](https://github.com/CloudAI-X/threejs-skills) - Claude Code skills with current three.js r186 and React Three Fiber APIs, examples and common mistakes for scenes, materials, lighting, shaders and animation. `Free · open source (MIT) · local · 4.5k stars · checked 2026-11-29`.
 - [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills) - 28 agent skills with tested Blender 5.x scripts for modeling, UVs, PBR materials, baking, rigging, animation, export and QA; works through a Blender MCP server or headless Blender. `Free · open source (MIT) · local · 3.6k stars · checked 2026-12-01`.
 - [CadYam](https://codeyam.com/apps/cadyam) - Desktop CAD app for macOS, Windows and Linux where a connected AI agent drafts 2D and 3D designs such as floor plans, furniture and 3D prints in a shared file, with pins for requested changes. `Free · proprietary · local · checked 2026-12-01`.
+- [papercraft](https://github.com/xikhar/papercraft) - Agent skill that builds three.js scenes, pages and animations in a pop-up papercraft style, with structure types for paper pieces, hinge motion, lighting and a measure-and-critique loop. `Free · open source (MIT) · local · 2.4k stars · checked 2026-12-02`.
 
 ## Make vectors and motion
 

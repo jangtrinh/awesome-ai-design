@@ -2,7 +2,7 @@
  "name": "Awesome AI Design",
  "source": "https://github.com/jangtrinh/awesome-ai-design",
  "licence": "CC0-1.0",
- "count": 91,
+ "count": 95,
  "jobs": [
   {
    "id": "generate-ui",
@@ -1785,6 +1785,31 @@
    "description": "New York State's MCP server that gives coding agents the NYS Design System's components, design tokens and usage guidance, so generated pages use its own web components."
   },
   {
+   "slug": "outtrue",
+   "name": "Outtrue",
+   "url": "https://github.com/jakubkrehel/outtrue",
+   "job": "stay-on-system",
+   "kind": "library",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_note": "Open source (MIT)",
+   "price_checked": true,
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [],
+   "repo": "jakubkrehel/outtrue",
+   "stars": 158,
+   "last_push": "2026-12-02",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-02",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "public repo and its licence file",
+   "description": "23 Oxlint rules for React and Tailwind v4 that flag raw values, restyled primitives and off-system imports, with error messages that name the fix so agents can correct them in the same run."
+  },
+  {
    "slug": "hydrilla",
    "name": "Hydrilla",
    "url": "https://www.hydrilla.ai",
@@ -1949,6 +1974,35 @@
    "description": "Desktop CAD app for macOS, Windows and Linux where a connected AI agent drafts 2D and 3D designs such as floor plans, furniture and 3D prints in a shared file, with pins for requested changes."
   },
   {
+   "slug": "papercraft",
+   "name": "papercraft",
+   "url": "https://github.com/xikhar/papercraft",
+   "job": "make-3d",
+   "kind": "agent-skill",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_note": "Open source (MIT)",
+   "price_checked": true,
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": "xikhar/papercraft",
+   "stars": 2432,
+   "last_push": "2026-11-28",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-02",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "public repo and its licence file",
+   "description": "Agent skill that builds three.js scenes, pages and animations in a pop-up papercraft style, with structure types for paper pieces, hinge motion, lighting and a measure-and-critique loop."
+  },
+  {
    "slug": "rounds",
    "name": "Rounds",
    "url": "https://github.com/krispuckett/rounds",
@@ -2088,6 +2142,35 @@
    "tested_by_maintainer": "unconfirmed",
    "price_source": "public repo and its licence file",
    "description": "Agent skills that write a design brief, list every state of a screen, design it from your design system in Paper, pen.dev, Penpot, Figma (through their MCP servers) or plain HTML, and critique the result."
+  },
+  {
+   "slug": "hexby",
+   "name": "Hexby",
+   "url": "https://hexby.ai",
+   "job": "design-with-agents",
+   "kind": "app",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_note": "Free during beta; AI usage billed through your own agent account",
+   "price_checked": true,
+   "licence": "Proprietary",
+   "licence_class": "proprietary",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": null,
+   "stars": null,
+   "last_push": null,
+   "archived": null,
+   "link_status": 200,
+   "last_checked": "2026-12-02",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "https://hexby.ai/pricing",
+   "description": "Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull requests."
   },
   {
    "slug": "linen",
@@ -2509,6 +2592,35 @@
    "tested_by_maintainer": "unconfirmed",
    "price_source": "public repo and its licence file",
    "description": "Agent skill that audits AI-looking UI for generic patterns such as purple gradients, glows and uneven spacing, proposes a direction from the product, then fixes the screen pass by pass."
+  },
+  {
+   "slug": "uizze",
+   "name": "Uizze",
+   "url": "https://github.com/uizze/uizze",
+   "job": "teach-agents-taste",
+   "kind": "agent-skill",
+   "mcp_server": "mentioned-on-page",
+   "runs": "local",
+   "price_model": "freemium",
+   "price_note": "Skills free; full MCP library of app references, fonts and icons from $9/month",
+   "price_checked": true,
+   "licence": "MIT and Apache-2.0",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": "uizze/uizze",
+   "stars": 162,
+   "last_push": "2026-12-01",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-02",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "price_source": "https://uizze.com/pricing",
+   "description": "Agent skills for web and iOS UI design, anti-slop review and screenshot-to-UI rebuilds, with an optional MCP that brings in real app screens, flows, fonts and icons."
   }
  ]
 }

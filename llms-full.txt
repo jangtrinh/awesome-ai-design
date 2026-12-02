@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 91 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 95 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -52,6 +52,8 @@ Canvix (https://canvix.app): Open-source drag-and-drop graphic design editor wit
 
 craft (https://github.com/diego3g/craft): Agent skills that write a design brief, list every state of a screen, design it from your design system in Paper, pen.dev, Penpot, Figma (through their MCP servers) or plain HTML, and critique the result. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-11-29.
 
+Hexby (https://hexby.ai): Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull requests. It is free and proprietary. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-02.
+
 ## Connect agents to design files
 
 MCP servers and bridges that let Claude Code, Codex, Cursor and other agents read and write design files.
@@ -100,6 +102,8 @@ Material Design 3 UI/UX Skill (https://github.com/skydashnet/material-design-3-u
 
 unslop (https://github.com/heydamir/unslop): Agent skill that audits AI-looking UI for generic patterns such as purple gradients, glows and uneven spacing, proposes a direction from the product, then fixes the screen pass by pass. It is free and open source under CC-BY-4.0. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-01.
 
+Uizze (https://github.com/uizze/uizze): Agent skills for web and iOS UI design, anti-slop review and screenshot-to-UI rebuilds, with an optional MCP that brings in real app screens, flows, fonts and icons. It is freemium and open source under MIT and Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-02.
+
 ## Keep output on your design system
 
 Components, tokens and docs that keep generated UI on-brand.
@@ -119,6 +123,8 @@ Astryx (https://astryx.atmeta.com): Meta's open-source React and StyleX design s
 Replica (https://github.com/github/replica): GitHub Design's open-source prototyping tool that builds interactive prototypes from your own components and guidance through the GitHub Copilot app, with an optional hub for comments. It is free and open source under MIT. Runs: local or hosted. Link checked 2026-11-24.
 
 NYS Design System MCP Server (https://github.com/ITS-HCD/nysds/tree/main/packages/mcp-server): New York State's MCP server that gives coding agents the NYS Design System's components, design tokens and usage guidance, so generated pages use its own web components. It is free and licensed per component. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor. Link checked 2026-11-30.
+
+Outtrue (https://github.com/jakubkrehel/outtrue): 23 Oxlint rules for React and Tailwind v4 that flag raw values, restyled primitives and off-system imports, with error messages that name the fix so agents can correct them in the same run. It is free and open source under MIT. Runs: local. Link checked 2026-12-02.
 
 ## Turn designs into code
 
@@ -159,6 +165,8 @@ Three.js Skills (https://github.com/CloudAI-X/threejs-skills): Claude Code skill
 Blender Agent Skills (https://github.com/EL4CTEO/blender-skills): 28 agent skills with tested Blender 5.x scripts for modeling, UVs, PBR materials, baking, rigging, animation, export and QA; works through a Blender MCP server or headless Blender. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-01.
 
 CadYam (https://codeyam.com/apps/cadyam): Desktop CAD app for macOS, Windows and Linux where a connected AI agent drafts 2D and 3D designs such as floor plans, furniture and 3D prints in a shared file, with pins for requested changes. It is free and proprietary. Runs: local. Its docs name Codex. Link checked 2026-12-01.
+
+papercraft (https://github.com/xikhar/papercraft): Agent skill that builds three.js scenes, pages and animations in a pop-up papercraft style, with structure types for paper pieces, hinge motion, lighting and a measure-and-critique loop. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-02.
 
 ## Make vectors and motion
 
