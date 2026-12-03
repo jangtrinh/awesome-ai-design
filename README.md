@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-95 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+100 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -63,6 +63,7 @@ Design editors where a person and an agent work on the same file.
 - [Canvix](https://canvix.app) - Open-source drag-and-drop graphic design editor with templates and real-time collaboration; its MCP server lets Claude Desktop, Cursor or ChatGPT create and edit designs that update live in the editor. `Free · open source (MIT) · cloud or self-hosted · MCP · 408 stars · checked 2026-11-27`.
 - [craft](https://github.com/diego3g/craft) - Agent skills that write a design brief, list every state of a screen, design it from your design system in Paper, pen.dev, Penpot, Figma (through their MCP servers) or plain HTML, and critique the result. `Free · open source (MIT) · local · 523 stars · checked 2026-11-29`.
 - [Hexby](https://hexby.ai) - Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull requests. `Free · proprietary · local · checked 2026-12-02`.
+- [ScreenBench](https://screenbench.dev) - Local multi-screen canvas where coding agents write app screens from bundled design systems, with click-to-annotate feedback read back over MCP. `Freemium · licence varies · local · 179 stars · checked 2026-12-03`.
 
 ## Connect agents to design files
 
@@ -94,6 +95,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [Material Design 3 UI/UX Skill](https://github.com/skydashnet/material-design-3-ui-skill) - Agent skill that guides agents to design, review and implement interfaces with Material Design 3 color roles, tokens, adaptive layouts and accessibility rules. `Free · open source (MIT) · local · 450 stars · checked 2026-11-29`.
 - [unslop](https://github.com/heydamir/unslop) - Agent skill that audits AI-looking UI for generic patterns such as purple gradients, glows and uneven spacing, proposes a direction from the product, then fixes the screen pass by pass. `Free · open source (CC-BY-4.0) · local · 24.4k stars · checked 2026-12-01`.
 - [Uizze](https://github.com/uizze/uizze) - Agent skills for web and iOS UI design, anti-slop review and screenshot-to-UI rebuilds, with an optional MCP that brings in real app screens, flows, fonts and icons. `Freemium · open source (MIT and Apache-2.0) · local · 162 stars · checked 2026-12-02`.
+- [unprompted](https://github.com/mocasus/unprompted) - Agent skills with 40 anti-slop UI rules, six design archetypes exported to Tailwind v4 or shadcn themes, and a CLI and MCP audit and auto-fix gate. `Free · open source (MIT) · local · 528 stars · checked 2026-12-03`.
 
 ## Keep output on your design system
 
@@ -135,6 +137,8 @@ Generate, edit and check 3D assets with models and agents.
 - [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills) - 28 agent skills with tested Blender 5.x scripts for modeling, UVs, PBR materials, baking, rigging, animation, export and QA; works through a Blender MCP server or headless Blender. `Free · open source (MIT) · local · 3.6k stars · checked 2026-12-01`.
 - [CadYam](https://codeyam.com/apps/cadyam) - Desktop CAD app for macOS, Windows and Linux where a connected AI agent drafts 2D and 3D designs such as floor plans, furniture and 3D prints in a shared file, with pins for requested changes. `Free · proprietary · local · checked 2026-12-01`.
 - [papercraft](https://github.com/xikhar/papercraft) - Agent skill that builds three.js scenes, pages and animations in a pop-up papercraft style, with structure types for paper pieces, hinge motion, lighting and a measure-and-critique loop. `Free · open source (MIT) · local · 2.4k stars · checked 2026-12-02`.
+- [img2threejs](https://github.com/img2threejs/img2threejs) - Agent skill that rebuilds the object in a reference image as a procedural, code-only Three.js model with quality checks. `Free · open source (Apache-2.0) · local · 22.5k stars · checked 2026-12-03`.
+- [Crucible](https://crucible.codepawl.com) - Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe. `Free · open source (MIT) · local · 1.1k stars · checked 2026-12-03`.
 
 ## Make vectors and motion
 
@@ -161,6 +165,7 @@ Vector generation, vectorising and agent-driven animation.
 - [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill) - Agent skill that takes a logo from brief to concepts to production SVG files and brand guidelines, with an SVG audit script and a reference library of 1,400+ classified logos. `Free · open source (MIT) · local · 8.1k stars · checked 2026-11-30`.
 - [Motion2Code](https://github.com/lovisdotio/motion2code) - Agent skill that rebuilds a motion design video as inline SVG animated by one GSAP timeline, checked frame by frame against the source clip. `Free · open source (MIT) · local · 369 stars · checked 2026-12-01`.
 - [anidoodle](https://github.com/alexgreensh/anidoodle) - Agent skill and engine that draws illustrations, drawing timelapses, loops and interactive web art as deterministic code in 32 styles. `Free · open source (Apache-2.0) · local · 2.5k stars · checked 2026-12-01`.
+- [Transitions.dev](https://transitions.dev) - Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder. `Freemium · licence varies · local or hosted · 6.7k stars · checked 2026-12-03`.
 
 ## Check what agents built
 

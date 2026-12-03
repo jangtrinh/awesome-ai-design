@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 95 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 100 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -54,6 +54,8 @@ craft (https://github.com/diego3g/craft): Agent skills that write a design brief
 
 Hexby (https://hexby.ai): Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull requests. It is free and proprietary. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-02.
 
+ScreenBench (https://screenbench.dev): Local multi-screen canvas where coding agents write app screens from bundled design systems, with click-to-annotate feedback read back over MCP. It is freemium and licensed per component. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
+
 ## Connect agents to design files
 
 MCP servers and bridges that let Claude Code, Codex, Cursor and other agents read and write design files.
@@ -103,6 +105,8 @@ Material Design 3 UI/UX Skill (https://github.com/skydashnet/material-design-3-u
 unslop (https://github.com/heydamir/unslop): Agent skill that audits AI-looking UI for generic patterns such as purple gradients, glows and uneven spacing, proposes a direction from the product, then fixes the screen pass by pass. It is free and open source under CC-BY-4.0. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-01.
 
 Uizze (https://github.com/uizze/uizze): Agent skills for web and iOS UI design, anti-slop review and screenshot-to-UI rebuilds, with an optional MCP that brings in real app screens, flows, fonts and icons. It is freemium and open source under MIT and Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-02.
+
+unprompted (https://github.com/mocasus/unprompted): Agent skills with 40 anti-slop UI rules, six design archetypes exported to Tailwind v4 or shadcn themes, and a CLI and MCP audit and auto-fix gate. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
 
 ## Keep output on your design system
 
@@ -168,6 +172,10 @@ CadYam (https://codeyam.com/apps/cadyam): Desktop CAD app for macOS, Windows and
 
 papercraft (https://github.com/xikhar/papercraft): Agent skill that builds three.js scenes, pages and animations in a pop-up papercraft style, with structure types for paper pieces, hinge motion, lighting and a measure-and-critique loop. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-02.
 
+img2threejs (https://github.com/img2threejs/img2threejs): Agent skill that rebuilds the object in a reference image as a procedural, code-only Three.js model with quality checks. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
+
+Crucible (https://crucible.codepawl.com): Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
+
 ## Make vectors and motion
 
 Vector generation, vectorising and agent-driven animation.
@@ -213,6 +221,8 @@ Logo Design Skill (https://github.com/kaankiziltug/logo-design-skill): Agent ski
 Motion2Code (https://github.com/lovisdotio/motion2code): Agent skill that rebuilds a motion design video as inline SVG animated by one GSAP timeline, checked frame by frame against the source clip. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-01.
 
 anidoodle (https://github.com/alexgreensh/anidoodle): Agent skill and engine that draws illustrations, drawing timelapses, loops and interactive web art as deterministic code in 32 styles. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-01.
+
+Transitions.dev (https://transitions.dev): Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder. It is freemium and licensed per component. Runs: local or hosted. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
 
 ## Check what agents built
 

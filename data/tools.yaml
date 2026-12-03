@@ -1774,6 +1774,58 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
   description: Agent skill that builds three.js scenes, pages and animations in a pop-up papercraft style, with structure types for paper pieces, hinge motion, lighting and a measure-and-critique loop.
+- slug: img2threejs
+  name: img2threejs
+  url: https://github.com/img2threejs/img2threejs
+  job: make-3d
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: img2threejs/img2threejs
+  price_source: https://github.com/img2threejs/img2threejs
+  description: Agent skill that rebuilds the object in a reference image as a procedural, code-only Three.js model with quality checks.
+  stars: 22500
+  last_push: '2026-12-01'
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-03'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: crucible
+  name: Crucible
+  url: https://crucible.codepawl.com
+  job: make-3d
+  kind: library
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Free and MIT licensed (README); sponsors fund development
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: codepawl/crucible
+  price_source: https://github.com/codepawl/crucible
+  description: Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe.
+  stars: 1121
+  last_push: '2026-12-02'
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-03'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: rounds
   name: Rounds
   url: https://github.com/krispuckett/rounds
@@ -1929,6 +1981,32 @@ tools:
   price_source: https://hexby.ai/pricing
   description: Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull
     requests.
+- slug: screenbench
+  name: ScreenBench
+  url: https://screenbench.dev
+  job: design-with-agents
+  kind: cli
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: freemium
+  price_note: Community edition free (MIT, 24 design systems); Pro one-time ¥199 / launch price ¥99 (about $14.90) for 17 more systems
+  price_checked: true
+  licence: MIT (Pro systems commercial)
+  licence_class: mixed
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: xintu1314/screenbench
+  price_source: https://screenbench.dev
+  description: Local multi-screen canvas where coding agents write app screens from bundled design systems, with click-to-annotate feedback read back over MCP.
+  stars: 179
+  last_push: '2026-12-03'
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-03'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: linen
   name: Linen
   url: https://linen.ai
@@ -2232,6 +2310,32 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
   description: Agent skill and engine that draws illustrations, drawing timelapses, loops and interactive web art as deterministic code in 32 styles.
+- slug: transitions-dev
+  name: Transitions.dev
+  url: https://transitions.dev
+  job: make-vectors-and-motion
+  kind: cli-and-skills
+  mcp_server: mentioned-on-page
+  runs: local or hosted
+  price_model: freemium
+  price_checked: true
+  price_note: Free (core transitions, skill, 100 Builder credits/month); Pro $12/month; Business $59/month for 5 seats
+  licence: Custom (transitions and skills, no redistribution as a library) + MIT tooling
+  licence_class: mixed
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: Jakubantalik/transitions.dev
+  price_source: https://transitions.dev/pro
+  description: Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder.
+  stars: 6665
+  last_push: '2026-12-02'
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-03'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: posts-design-mcp
   name: posts.design MCP
   url: https://posts.design/mcp
@@ -2335,3 +2439,29 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: https://uizze.com/pricing
   description: Agent skills for web and iOS UI design, anti-slop review and screenshot-to-UI rebuilds, with an optional MCP that brings in real app screens, flows, fonts and icons.
+- slug: unprompted
+  name: unprompted
+  url: https://github.com/mocasus/unprompted
+  job: teach-agents-taste
+  kind: cli-and-skills
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: mocasus/unprompted
+  price_source: https://github.com/mocasus/unprompted
+  description: Agent skills with 40 anti-slop UI rules, six design archetypes exported to Tailwind v4 or shadcn themes, and a CLI and MCP audit and auto-fix gate.
+  stars: 528
+  last_push: '2026-12-02'
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-03'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
