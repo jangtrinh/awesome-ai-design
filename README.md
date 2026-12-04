@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-100 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+104 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -96,6 +96,8 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [unslop](https://github.com/heydamir/unslop) - Agent skill that audits AI-looking UI for generic patterns such as purple gradients, glows and uneven spacing, proposes a direction from the product, then fixes the screen pass by pass. `Free · open source (CC-BY-4.0) · local · 24.4k stars · checked 2026-12-01`.
 - [Uizze](https://github.com/uizze/uizze) - Agent skills for web and iOS UI design, anti-slop review and screenshot-to-UI rebuilds, with an optional MCP that brings in real app screens, flows, fonts and icons. `Freemium · open source (MIT and Apache-2.0) · local · 162 stars · checked 2026-12-02`.
 - [unprompted](https://github.com/mocasus/unprompted) - Agent skills with 40 anti-slop UI rules, six design archetypes exported to Tailwind v4 or shadcn themes, and a CLI and MCP audit and auto-fix gate. `Free · open source (MIT) · local · 528 stars · checked 2026-12-03`.
+- [unslop-anything](https://github.com/erkamyaman/unslop-anything) - Agent skill with 37 detector rules that reviews mobile apps, web apps and websites for AI-looking UI and broken UX, scores the result and fixes shared components while keeping the brand style. `Free · open source (MIT) · local · 2.7k stars · checked 2026-12-04`.
+- [Humane Agentic Design](https://humane.salient.community) - 21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence. `Free · open source (MIT) · local · 44 stars · checked 2026-12-04`.
 
 ## Keep output on your design system
 
@@ -110,6 +112,7 @@ Components, tokens and docs that keep generated UI on-brand.
 - [Replica](https://github.com/github/replica) - GitHub Design's open-source prototyping tool that builds interactive prototypes from your own components and guidance through the GitHub Copilot app, with an optional hub for comments. `Free · open source (MIT) · local or hosted · 354 stars · checked 2026-11-24`.
 - [NYS Design System MCP Server](https://github.com/ITS-HCD/nysds/tree/main/packages/mcp-server) - New York State's MCP server that gives coding agents the NYS Design System's components, design tokens and usage guidance, so generated pages use its own web components. `Free · licence varies · local · MCP · 56 stars · checked 2026-11-30`.
 - [Outtrue](https://github.com/jakubkrehel/outtrue) - 23 Oxlint rules for React and Tailwind v4 that flag raw values, restyled primitives and off-system imports, with error messages that name the fix so agents can correct them in the same run. `Free · open source (MIT) · local · 158 stars · checked 2026-12-02`.
+- [Wideset](https://wideset.co) - Open-source React design system with 53 components, tokens and a matching Figma library, plus Markdown docs, llms.txt and agent skills that tell coding agents which component fits. `Freemium · open source (Apache-2.0) · local · 12 stars · checked 2026-12-04`.
 
 ## Turn designs into code
 
@@ -166,6 +169,7 @@ Vector generation, vectorising and agent-driven animation.
 - [Motion2Code](https://github.com/lovisdotio/motion2code) - Agent skill that rebuilds a motion design video as inline SVG animated by one GSAP timeline, checked frame by frame against the source clip. `Free · open source (MIT) · local · 369 stars · checked 2026-12-01`.
 - [anidoodle](https://github.com/alexgreensh/anidoodle) - Agent skill and engine that draws illustrations, drawing timelapses, loops and interactive web art as deterministic code in 32 styles. `Free · open source (Apache-2.0) · local · 2.5k stars · checked 2026-12-01`.
 - [Transitions.dev](https://transitions.dev) - Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder. `Freemium · licence varies · local or hosted · 6.7k stars · checked 2026-12-03`.
+- [Scrolltide AI Studio](https://github.com/scrolltide/ai-studio-skill) - Claude skill that builds scroll-driven web pages such as frame-sequence films, layered parallax and self-drawing paths from real source builds, then checks screenshots at scroll checkpoints. `Freemium · licence varies · local · 523 stars · checked 2026-12-04`.
 
 ## Check what agents built
 

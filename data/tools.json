@@ -2,7 +2,7 @@
  "name": "Awesome AI Design",
  "source": "https://github.com/jangtrinh/awesome-ai-design",
  "licence": "CC0-1.0",
- "count": 100,
+ "count": 104,
  "jobs": [
   {
    "id": "generate-ui",
@@ -1810,6 +1810,35 @@
    "description": "23 Oxlint rules for React and Tailwind v4 that flag raw values, restyled primitives and off-system imports, with error messages that name the fix so agents can correct them in the same run."
   },
   {
+   "slug": "wideset",
+   "name": "Wideset",
+   "url": "https://wideset.co",
+   "job": "stay-on-system",
+   "kind": "design-system",
+   "mcp_server": "mentioned-on-page",
+   "runs": "local",
+   "price_model": "freemium",
+   "price_checked": true,
+   "price_note": "React components and agent skills free; Figma library $129 one-time (solo) or $399 (team of 2-20)",
+   "licence": "Apache-2.0",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": "widelab-co/wideset",
+   "stars": 12,
+   "last_push": "2026-12-03",
+   "price_source": "https://wideset.co",
+   "description": "Open-source React design system with 53 components, tokens and a matching Figma library, plus Markdown docs, llms.txt and agent skills that tell coding agents which component fits.",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-04",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed"
+  },
+  {
    "slug": "hydrilla",
    "name": "Hydrilla",
    "url": "https://www.hydrilla.ai",
@@ -2625,6 +2654,33 @@
    "tested_by_maintainer": "unconfirmed"
   },
   {
+   "slug": "scrolltide-ai-studio",
+   "name": "Scrolltide AI Studio",
+   "url": "https://github.com/scrolltide/ai-studio-skill",
+   "job": "make-vectors-and-motion",
+   "kind": "agent-skill",
+   "mcp_server": "mentioned-on-page",
+   "runs": "local",
+   "price_model": "freemium",
+   "price_checked": true,
+   "price_note": "Skill and nine builds free; full Scrolltide library from $29/month, $108/year or $239 lifetime",
+   "licence": "MIT (skill) and proprietary (library builds)",
+   "licence_class": "mixed",
+   "agents_named_in_docs": [
+    "Claude Code"
+   ],
+   "repo": "scrolltide/ai-studio-skill",
+   "stars": 523,
+   "last_push": "2026-12-03",
+   "price_source": "https://www.scrolltide.co/pricing",
+   "description": "Claude skill that builds scroll-driven web pages such as frame-sequence films, layered parallax and self-drawing paths from real source builds, then checks screenshots at scroll checkpoints.",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-04",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed"
+  },
+  {
    "slug": "posts-design-mcp",
    "name": "posts.design MCP",
    "url": "https://posts.design/mcp",
@@ -2764,6 +2820,63 @@
    "archived": false,
    "link_status": 200,
    "last_checked": "2026-12-03",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed"
+  },
+  {
+   "slug": "unslop-anything",
+   "name": "unslop-anything",
+   "url": "https://github.com/erkamyaman/unslop-anything",
+   "job": "teach-agents-taste",
+   "kind": "agent-skill",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_checked": true,
+   "price_note": "Open source, no paid plan",
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": "erkamyaman/unslop-anything",
+   "stars": 2673,
+   "last_push": "2026-12-03",
+   "price_source": "https://github.com/erkamyaman/unslop-anything",
+   "description": "Agent skill with 37 detector rules that reviews mobile apps, web apps and websites for AI-looking UI and broken UX, scores the result and fixes shared components while keeping the brand style.",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-04",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed"
+  },
+  {
+   "slug": "humane-agentic-design",
+   "name": "Humane Agentic Design",
+   "url": "https://humane.salient.community",
+   "job": "teach-agents-taste",
+   "kind": "agent-skills",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_checked": true,
+   "price_note": "Open source; the optional humane-craft plugin calls image and audio generation providers you pay for",
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex"
+   ],
+   "repo": "glebis/humane-agentic-design",
+   "stars": 44,
+   "last_push": "2026-12-03",
+   "price_source": "https://github.com/glebis/humane-agentic-design",
+   "description": "21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence.",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-04",
    "maintainer_entry": false,
    "tested_by_maintainer": "unconfirmed"
   }

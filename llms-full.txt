@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 100 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 104 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -108,6 +108,10 @@ Uizze (https://github.com/uizze/uizze): Agent skills for web and iOS UI design, 
 
 unprompted (https://github.com/mocasus/unprompted): Agent skills with 40 anti-slop UI rules, six design archetypes exported to Tailwind v4 or shadcn themes, and a CLI and MCP audit and auto-fix gate. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
 
+unslop-anything (https://github.com/erkamyaman/unslop-anything): Agent skill with 37 detector rules that reviews mobile apps, web apps and websites for AI-looking UI and broken UX, scores the result and fixes shared components while keeping the brand style. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-04.
+
+Humane Agentic Design (https://humane.salient.community): 21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-04.
+
 ## Keep output on your design system
 
 Components, tokens and docs that keep generated UI on-brand.
@@ -129,6 +133,8 @@ Replica (https://github.com/github/replica): GitHub Design's open-source prototy
 NYS Design System MCP Server (https://github.com/ITS-HCD/nysds/tree/main/packages/mcp-server): New York State's MCP server that gives coding agents the NYS Design System's components, design tokens and usage guidance, so generated pages use its own web components. It is free and licensed per component. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor. Link checked 2026-11-30.
 
 Outtrue (https://github.com/jakubkrehel/outtrue): 23 Oxlint rules for React and Tailwind v4 that flag raw values, restyled primitives and off-system imports, with error messages that name the fix so agents can correct them in the same run. It is free and open source under MIT. Runs: local. Link checked 2026-12-02.
+
+Wideset (https://wideset.co): Open-source React design system with 53 components, tokens and a matching Figma library, plus Markdown docs, llms.txt and agent skills that tell coding agents which component fits. It is freemium and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-04.
 
 ## Turn designs into code
 
@@ -223,6 +229,8 @@ Motion2Code (https://github.com/lovisdotio/motion2code): Agent skill that rebuil
 anidoodle (https://github.com/alexgreensh/anidoodle): Agent skill and engine that draws illustrations, drawing timelapses, loops and interactive web art as deterministic code in 32 styles. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-01.
 
 Transitions.dev (https://transitions.dev): Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder. It is freemium and licensed per component. Runs: local or hosted. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
+
+Scrolltide AI Studio (https://github.com/scrolltide/ai-studio-skill): Claude skill that builds scroll-driven web pages such as frame-sequence films, layered parallax and self-drawing paths from real source builds, then checks screenshots at scroll checkpoints. It is freemium and licensed per component. Runs: local. Its docs name Claude Code. Link checked 2026-12-04.
 
 ## Check what agents built
 
