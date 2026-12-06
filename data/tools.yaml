@@ -1377,3 +1377,28 @@ tools:
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Meta's open-source React and StyleX design system, in beta, with a CLI that writes its usage guide to AGENTS.md or CLAUDE.md for coding agents.
+- slug: kling-ai
+  name: Kling AI MCP & Agent Skills
+  url: https://github.com/klingai-tech/claude-plugin
+  job: make-vectors-and-motion
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_note: Free plugin (MIT); hosted video and image renders consume Kling AI account credits
+  price_checked: false
+  licence: MIT (plugin) / proprietary (cloud service)
+  licence_class: mixed
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: klingai-tech/claude-plugin
+  stars: 8
+  last_push: '2026-12-03'
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-05'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  description: Hosted OAuth 2.1 MCP server and MIT agent skills that let coding agents plan storyboards and generate video, motion-controlled clips and high-resolution images.
