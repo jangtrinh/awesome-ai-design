@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 107 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 108 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -237,6 +237,8 @@ anidoodle (https://github.com/alexgreensh/anidoodle): Agent skill and engine tha
 Transitions.dev (https://transitions.dev): Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder. It is freemium and licensed per component. Runs: local or hosted. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
 
 Scrolltide AI Studio (https://github.com/scrolltide/ai-studio-skill): Claude skill that builds scroll-driven web pages such as frame-sequence films, layered parallax and self-drawing paths from real source builds, then checks screenshots at scroll checkpoints. It is freemium and licensed per component. Runs: local. Its docs name Claude Code. Link checked 2026-12-04.
+
+Ultramock (https://www.ultramock.io): Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-07.
 
 ## Check what agents built
 
