@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 104 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 107 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -55,6 +55,8 @@ craft (https://github.com/diego3g/craft): Agent skills that write a design brief
 Hexby (https://hexby.ai): Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull requests. It is free and proprietary. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-02.
 
 ScreenBench (https://screenbench.dev): Local multi-screen canvas where coding agents write app screens from bundled design systems, with click-to-annotate feedback read back over MCP. It is freemium and licensed per component. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
+
+Open Artifacts (https://open-artifacts.ai): Agent-agnostic artifacts saved locally as plain files, including an infinite canvas of HTML artboards, design systems, slides and whiteboards that the agent writes and you edit, comment on and export. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-07.
 
 ## Connect agents to design files
 
@@ -112,6 +114,8 @@ unslop-anything (https://github.com/erkamyaman/unslop-anything): Agent skill wit
 
 Humane Agentic Design (https://humane.salient.community): 21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-04.
 
+ui taste (https://www.uitaste.dev): Claude Code skill with a library of captured screens from well-designed products, the tokens measured on each page, a reference search and a review of what the agent renders against signs of generated UI. It is free and open source under MIT. Runs: local. Its docs name Claude Code. Link checked 2026-12-07.
+
 ## Keep output on your design system
 
 Components, tokens and docs that keep generated UI on-brand.
@@ -135,6 +139,8 @@ NYS Design System MCP Server (https://github.com/ITS-HCD/nysds/tree/main/package
 Outtrue (https://github.com/jakubkrehel/outtrue): 23 Oxlint rules for React and Tailwind v4 that flag raw values, restyled primitives and off-system imports, with error messages that name the fix so agents can correct them in the same run. It is free and open source under MIT. Runs: local. Link checked 2026-12-02.
 
 Wideset (https://wideset.co): Open-source React design system with 53 components, tokens and a matching Figma library, plus Markdown docs, llms.txt and agent skills that tell coding agents which component fits. It is freemium and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-04.
+
+OpenDesigner (https://opendesigner.dev): Plugin for Claude Code, Codex, Cursor and ChatGPT that turns a few answers into a design system with tokens and DESIGN.md, then audits the running app's screens against it. It is free and open source under MIT (code), CC BY 4.0 (docs). Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-07.
 
 ## Turn designs into code
 

@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-104 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+107 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -64,6 +64,7 @@ Design editors where a person and an agent work on the same file.
 - [craft](https://github.com/diego3g/craft) - Agent skills that write a design brief, list every state of a screen, design it from your design system in Paper, pen.dev, Penpot, Figma (through their MCP servers) or plain HTML, and critique the result. `Free · open source (MIT) · local · 523 stars · checked 2026-11-29`.
 - [Hexby](https://hexby.ai) - Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull requests. `Free · proprietary · local · checked 2026-12-02`.
 - [ScreenBench](https://screenbench.dev) - Local multi-screen canvas where coding agents write app screens from bundled design systems, with click-to-annotate feedback read back over MCP. `Freemium · licence varies · local · 179 stars · checked 2026-12-03`.
+- [Open Artifacts](https://open-artifacts.ai) - Agent-agnostic artifacts saved locally as plain files, including an infinite canvas of HTML artboards, design systems, slides and whiteboards that the agent writes and you edit, comment on and export. `Free · open source (Apache-2.0) · local · 1.1k stars · checked 2026-12-07`.
 
 ## Connect agents to design files
 
@@ -98,6 +99,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [unprompted](https://github.com/mocasus/unprompted) - Agent skills with 40 anti-slop UI rules, six design archetypes exported to Tailwind v4 or shadcn themes, and a CLI and MCP audit and auto-fix gate. `Free · open source (MIT) · local · 528 stars · checked 2026-12-03`.
 - [unslop-anything](https://github.com/erkamyaman/unslop-anything) - Agent skill with 37 detector rules that reviews mobile apps, web apps and websites for AI-looking UI and broken UX, scores the result and fixes shared components while keeping the brand style. `Free · open source (MIT) · local · 2.7k stars · checked 2026-12-04`.
 - [Humane Agentic Design](https://humane.salient.community) - 21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence. `Free · open source (MIT) · local · 44 stars · checked 2026-12-04`.
+- [ui taste](https://www.uitaste.dev) - Claude Code skill with a library of captured screens from well-designed products, the tokens measured on each page, a reference search and a review of what the agent renders against signs of generated UI. `Free · open source (MIT) · local · 76 stars · checked 2026-12-07`.
 
 ## Keep output on your design system
 
@@ -113,6 +115,7 @@ Components, tokens and docs that keep generated UI on-brand.
 - [NYS Design System MCP Server](https://github.com/ITS-HCD/nysds/tree/main/packages/mcp-server) - New York State's MCP server that gives coding agents the NYS Design System's components, design tokens and usage guidance, so generated pages use its own web components. `Free · licence varies · local · MCP · 56 stars · checked 2026-11-30`.
 - [Outtrue](https://github.com/jakubkrehel/outtrue) - 23 Oxlint rules for React and Tailwind v4 that flag raw values, restyled primitives and off-system imports, with error messages that name the fix so agents can correct them in the same run. `Free · open source (MIT) · local · 158 stars · checked 2026-12-02`.
 - [Wideset](https://wideset.co) - Open-source React design system with 53 components, tokens and a matching Figma library, plus Markdown docs, llms.txt and agent skills that tell coding agents which component fits. `Freemium · open source (Apache-2.0) · local · 12 stars · checked 2026-12-04`.
+- [OpenDesigner](https://opendesigner.dev) - Plugin for Claude Code, Codex, Cursor and ChatGPT that turns a few answers into a design system with tokens and DESIGN.md, then audits the running app's screens against it. `Free · open source (MIT (code), CC BY 4.0 (docs)) · local · 230 stars · checked 2026-12-07`.
 
 ## Turn designs into code
 
