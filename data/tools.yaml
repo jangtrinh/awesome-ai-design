@@ -284,6 +284,27 @@ tools:
   tested_by_maintainer: unconfirmed
   description: Website builder with AI page generation, AI translation and on-canvas AI tools.
   price_source: https://www.framer.com/pricing
+- slug: doan
+  name: Doan
+  url: https://github.com/SinhyeokKang/doan-design
+  job: design-with-agents
+  kind: app
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: false
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: SinhyeokKang/doan-design
+  stars: null
+  last_push: null
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-08'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  description: Mac app and CLI in which coding agents such as Claude Code and Codex draw design drafts as HTML canvases in the repository, and the user points at frames and elements to discuss them.
 - slug: figma-mcp-server-official
   name: Figma MCP server (official)
   url: https://github.com/figma/mcp-server-guide
