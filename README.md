@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-108 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+110 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -65,6 +65,8 @@ Design editors where a person and an agent work on the same file.
 - [Hexby](https://hexby.ai) - Desktop workspace from Locofy that renders an existing frontend codebase as a canvas of pages and components, where you refine the UI with your own coding agent and hand changes back as pull requests. `Free · proprietary · local · checked 2026-12-02`.
 - [ScreenBench](https://screenbench.dev) - Local multi-screen canvas where coding agents write app screens from bundled design systems, with click-to-annotate feedback read back over MCP. `Freemium · licence varies · local · 179 stars · checked 2026-12-03`.
 - [Open Artifacts](https://open-artifacts.ai) - Agent-agnostic artifacts saved locally as plain files, including an infinite canvas of HTML artboards, design systems, slides and whiteboards that the agent writes and you edit, comment on and export. `Free · open source (Apache-2.0) · local · 1.1k stars · checked 2026-12-07`.
+- [OpenPencil](https://openpencil.dev) - Open-source design editor for desktop and web that opens and saves .fig and Sketch files, ships an MCP server, and lets Claude Code or Codex edit layers on the canvas from its chat panel. `Free · open source (MIT) · local · MCP · 10.5k stars · checked 2026-12-08`.
+- [OpenPencil (ZSeven)](https://op.zseven.tech) - Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and Codex. `Free · open source (MIT) · local · MCP · 7.5k stars · checked 2026-12-08`.
 
 ## Connect agents to design files
 

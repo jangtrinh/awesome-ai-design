@@ -2086,6 +2086,58 @@ tools:
   last_checked: '2026-12-07'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: openpencil
+  name: OpenPencil
+  url: https://openpencil.dev
+  job: design-with-agents
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan (funded by user donations); hosted Cloud MCP connector is free with no account
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: open-pencil/open-pencil
+  stars: 10452
+  last_push: '2026-12-08'
+  price_source: https://openpencil.dev
+  description: Open-source design editor for desktop and web that opens and saves .fig and Sketch files, ships an MCP server, and lets Claude Code or Codex edit layers on the canvas from its chat panel.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-08'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: openpencil-zseven
+  name: OpenPencil (ZSeven)
+  url: https://op.zseven.tech
+  job: design-with-agents
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan; uses your own model key or agent subscription
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: ZSeven-W/openpencil
+  stars: 7469
+  last_push: '2026-12-07'
+  price_source: https://github.com/ZSeven-W/openpencil
+  description: Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and
+    Codex.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-08'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: linen
   name: Linen
   url: https://linen.ai

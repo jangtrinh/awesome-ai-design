@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 108 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 110 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -57,6 +57,10 @@ Hexby (https://hexby.ai): Desktop workspace from Locofy that renders an existing
 ScreenBench (https://screenbench.dev): Local multi-screen canvas where coding agents write app screens from bundled design systems, with click-to-annotate feedback read back over MCP. It is freemium and licensed per component. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
 
 Open Artifacts (https://open-artifacts.ai): Agent-agnostic artifacts saved locally as plain files, including an infinite canvas of HTML artboards, design systems, slides and whiteboards that the agent writes and you edit, comment on and export. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-07.
+
+OpenPencil (https://openpencil.dev): Open-source design editor for desktop and web that opens and saves .fig and Sketch files, ships an MCP server, and lets Claude Code or Codex edit layers on the canvas from its chat panel. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-08.
+
+OpenPencil (ZSeven) (https://op.zseven.tech): Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and Codex. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-08.
 
 ## Connect agents to design files
 
