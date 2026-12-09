@@ -2,7 +2,7 @@
  "name": "Awesome AI Design",
  "source": "https://github.com/jangtrinh/awesome-ai-design",
  "licence": "CC0-1.0",
- "count": 110,
+ "count": 112,
  "jobs": [
   {
    "id": "generate-ui",
@@ -1868,6 +1868,34 @@
    "tested_by_maintainer": "unconfirmed"
   },
   {
+   "slug": "designlang",
+   "name": "designlang",
+   "url": "https://www.designlang.app",
+   "job": "stay-on-system",
+   "kind": "cli",
+   "mcp_server": "yes",
+   "runs": "local",
+   "price_model": "free",
+   "price_checked": true,
+   "price_note": "Open source CLI, no account; component library on the site is also free",
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Cursor"
+   ],
+   "repo": "Manavarya09/design-extract",
+   "stars": 5299,
+   "last_push": "2026-12-08",
+   "price_source": "https://github.com/Manavarya09/design-extract",
+   "description": "Command-line tool that reads a live website's design system into tokens, Tailwind, shadcn and Figma variables, scores generic AI-made design, and serves the result to agents over MCP.",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-09",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed"
+  },
+  {
    "slug": "hydrilla",
    "name": "Hydrilla",
    "url": "https://www.hydrilla.ai",
@@ -2115,6 +2143,35 @@
    "archived": false,
    "link_status": 200,
    "last_checked": "2026-12-03",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed"
+  },
+  {
+   "slug": "sculta",
+   "name": "Sculta",
+   "url": "https://github.com/wrong-nebula/sculta",
+   "job": "make-3d",
+   "kind": "cli",
+   "mcp_server": "yes",
+   "runs": "local",
+   "price_model": "free",
+   "price_checked": true,
+   "price_note": "Open source, no paid plan",
+   "licence": "GPL-3.0",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": "wrong-nebula/sculta",
+   "stars": 14096,
+   "last_push": "2026-12-08",
+   "price_source": "https://github.com/wrong-nebula/sculta",
+   "description": "Headless 3D modeling engine in Rust for agents, with a declarative pipe language, boolean operations, a built-in preview renderer, GLB, STEP and 3MF export, a CLI and an MCP server.",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-09",
    "maintainer_entry": false,
    "tested_by_maintainer": "unconfirmed"
   },
