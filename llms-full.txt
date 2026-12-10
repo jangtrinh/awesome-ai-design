@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 112 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 114 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -27,6 +27,8 @@ Stitch Skills (https://github.com/google-labs-code/stitch-skills): Google Labs a
 A2UI (https://a2ui.org): Open-source generative UI protocol and renderers that let agents compose interfaces shown with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose. It is free and open source under Apache-2.0. Runs: local. Link checked 2026-11-22.
 
 Linen (https://linen.ai): UI generator that learns a product's colours, fonts, spacing and components from uploaded screenshots and returns nine design options per prompt. It is paid and proprietary. Runs: cloud. Link checked 2026-11-25.
+
+Miles (https://bymiles.ai): WordPress design agent, acquired by Automattic, that turns a brief, brand assets or an existing site into an editable WordPress block theme. It is freemium and proprietary. Runs: cloud. Link checked 2026-12-10.
 
 ## Design with an agent on the canvas
 
@@ -61,6 +63,8 @@ Open Artifacts (https://open-artifacts.ai): Agent-agnostic artifacts saved local
 OpenPencil (https://openpencil.dev): Open-source design editor for desktop and web that opens and saves .fig and Sketch files, ships an MCP server, and lets Claude Code or Codex edit layers on the canvas from its chat panel. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-08.
 
 OpenPencil (ZSeven) (https://op.zseven.tech): Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and Codex. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-08.
+
+Quant-UX (https://www.quant-ux.com): Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools. It is free and open source under GPL-3.0. Runs: cloud or self-hosted. It is an MCP server or ships one. Link checked 2026-12-10.
 
 ## Connect agents to design files
 

@@ -2773,3 +2773,49 @@ tools:
   last_checked: '2026-12-07'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: quant-ux
+  name: Quant-UX
+  url: https://www.quant-ux.com
+  job: design-with-agents
+  kind: app
+  mcp_server: 'yes'
+  runs: cloud or self-hosted
+  price_model: free
+  price_checked: true
+  price_note: Free and open source, no paid plan shown
+  licence: GPL-3.0
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: KlausSchaefers/quant-ux
+  stars: 2778
+  last_push: '2026-11-03'
+  price_source: https://www.quant-ux.com
+  description: Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-10'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: miles
+  name: Miles
+  url: https://bymiles.ai
+  job: generate-ui
+  kind: app
+  mcp_server: no-evidence
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free $0/month (1,500 credits to start, then 500/month); Pro $39/month; Business $129/month; Agency $249/month
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://bymiles.ai/plans/
+  description: WordPress design agent, acquired by Automattic, that turns a brief, brand assets or an existing site into an editable WordPress block theme.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-10'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
