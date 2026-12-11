@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 114 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 115 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -251,6 +251,8 @@ Transitions.dev (https://transitions.dev): Library of UI transitions in CSS, Rea
 Scrolltide AI Studio (https://github.com/scrolltide/ai-studio-skill): Claude skill that builds scroll-driven web pages such as frame-sequence films, layered parallax and self-drawing paths from real source builds, then checks screenshots at scroll checkpoints. It is freemium and licensed per component. Runs: local. Its docs name Claude Code. Link checked 2026-12-04.
 
 Ultramock (https://www.ultramock.io): Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-07.
+
+FrameSprite (https://www.framesprite.com/): Generates 2D game sprite animations from text or character images with chroma-key background removal and exports transparent PNG frames, looping GIFs, and sprite sheets. It is freemium and proprietary. Runs: cloud. Link checked 2026-12-11.
 
 ## Check what agents built
 
