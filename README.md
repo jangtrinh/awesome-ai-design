@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-114 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+119 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -48,6 +48,7 @@ Prompt, sketch or screenshot in; screens, prototypes or running apps out.
 - [A2UI](https://a2ui.org) - Open-source generative UI protocol and renderers that let agents compose interfaces shown with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose. `Free · open source (Apache-2.0) · local · 17.8k stars · checked 2026-11-22`.
 - [Linen](https://linen.ai) - UI generator that learns a product's colours, fonts, spacing and components from uploaded screenshots and returns nine design options per prompt. `Paid · proprietary · cloud · checked 2026-11-25`.
 - [Miles](https://bymiles.ai) - WordPress design agent, acquired by Automattic, that turns a brief, brand assets or an existing site into an editable WordPress block theme. `Freemium · proprietary · cloud · checked 2026-12-10`.
+- [Feima Design](https://github.com/feimacode/open-design-agent-kit) - Plugin and MCP server that brings Open Design's skills, templates and brand design systems into coding agents, which then build decks, landing pages and prototypes as repo files. `Free · open source (MIT) · local · MCP · 1.2k stars · checked 2026-12-11`.
 
 ## Design with an agent on the canvas
 
@@ -69,6 +70,7 @@ Design editors where a person and an agent work on the same file.
 - [OpenPencil](https://openpencil.dev) - Open-source design editor for desktop and web that opens and saves .fig and Sketch files, ships an MCP server, and lets Claude Code or Codex edit layers on the canvas from its chat panel. `Free · open source (MIT) · local · MCP · 10.5k stars · checked 2026-12-08`.
 - [OpenPencil (ZSeven)](https://op.zseven.tech) - Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and Codex. `Free · open source (MIT) · local · MCP · 7.5k stars · checked 2026-12-08`.
 - [Quant-UX](https://www.quant-ux.com) - Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools. `Free · open source (GPL-3.0) · cloud or self-hosted · MCP · 2.8k stars · checked 2026-12-10`.
+- [OJO](https://ojo.art) - Design agent team workspace that turns ideas or PRDs into wireframes, editable UI and interactive prototypes on a canvas, led by a design-director agent that learns the user's design language. `Freemium · proprietary · cloud · checked 2026-12-11`.
 
 ## Connect agents to design files
 
@@ -121,6 +123,7 @@ Components, tokens and docs that keep generated UI on-brand.
 - [Wideset](https://wideset.co) - Open-source React design system with 53 components, tokens and a matching Figma library, plus Markdown docs, llms.txt and agent skills that tell coding agents which component fits. `Freemium · open source (Apache-2.0) · local · 12 stars · checked 2026-12-04`.
 - [OpenDesigner](https://opendesigner.dev) - Plugin for Claude Code, Codex, Cursor and ChatGPT that turns a few answers into a design system with tokens and DESIGN.md, then audits the running app's screens against it. `Free · open source (MIT (code), CC BY 4.0 (docs)) · local · 230 stars · checked 2026-12-07`.
 - [designlang](https://www.designlang.app) - Command-line tool that reads a live website's design system into tokens, Tailwind, shadcn and Figma variables, scores generic AI-made design, and serves the result to agents over MCP. `Free · open source (MIT) · local · MCP · 5.3k stars · checked 2026-12-09`.
+- [UINice](https://uinice.com) - Directory of UI kits and a paid library of 110 design systems that a coding agent downloads and applies to existing pages from one prompt, with an MCP server for finding kits in the editor. `Freemium · proprietary · cloud · MCP · checked 2026-12-11`.
 
 ## Turn designs into code
 
@@ -151,6 +154,7 @@ Generate, edit and check 3D assets with models and agents.
 - [img2threejs](https://github.com/img2threejs/img2threejs) - Agent skill that rebuilds the object in a reference image as a procedural, code-only Three.js model with quality checks. `Free · open source (Apache-2.0) · local · 22.5k stars · checked 2026-12-03`.
 - [Crucible](https://crucible.codepawl.com) - Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe. `Free · open source (MIT) · local · 1.1k stars · checked 2026-12-03`.
 - [Sculta](https://github.com/wrong-nebula/sculta) - Headless 3D modeling engine in Rust for agents, with a declarative pipe language, boolean operations, a built-in preview renderer, GLB, STEP and 3MF export, a CLI and an MCP server. `Free · open source (GPL-3.0) · local · MCP · 14.1k stars · checked 2026-12-09`.
+- [Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp) - Blender MCP server written in Rust with 21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, where each change is one undo step with rollback on failure. `Free · open source (Apache-2.0) · local · MCP · 1.2k stars · checked 2026-12-11`.
 
 ## Make vectors and motion
 
@@ -190,6 +194,7 @@ Screenshots, accessibility checks and user flows, so an agent can verify its own
 - [axe-core](https://github.com/dequelabs/axe-core) - Accessibility testing engine that agents can run against generated UI. `Free · open source (MPL-2.0) · local · 7.8k stars · checked 2026-11-10`.
 - [DESIGN:OS code2flow](https://github.com/jangtrinh/design-os-code2flow) - Turns a Next.js codebase into a user-flow canvas with real screenshots per screen and code-evidenced transitions, 100% local. Disclosure: made by the maintainer of this list. `FREE · source-available (PolyForm Shield) · local · 9 stars · checked 2026-11-10`.
 - [Rounds](https://github.com/krispuckett/rounds) - Local canvas for macOS that collects the screens and pages from every Claude Code session; notes pinned on a screen go back to the session that made it. `Free · open source (MIT) · local · MCP · 82 stars · checked 2026-11-24`.
+- [Agentation](https://www.agentation.com) - In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and resolve the notes. `Free · source-available (PolyForm Shield 1.0.0) · local · MCP · 5.6k stars · checked 2026-12-11`.
 
 ## Compare: agent access to design files
 
