@@ -2568,6 +2568,27 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: https://www.ultramock.io/pricing
   description: Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor.
+- slug: framesprite
+  name: FrameSprite
+  url: https://www.framesprite.com/
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: no-evidence
+  runs: cloud
+  price_model: freemium
+  price_checked: false
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  description: Generates 2D game sprite animations from text or character images with chroma-key background removal and exports transparent PNG frames, looping GIFs, and sprite sheets.
 - slug: posts-design-mcp
   name: posts.design MCP
   url: https://posts.design/mcp
