@@ -2819,3 +2819,128 @@ tools:
   last_checked: '2026-12-10'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: rust-blender-mcp
+  name: Rust Blender MCP
+  url: https://github.com/EL4CTEO/rust-blender-mcp
+  job: make-3d
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  repo: EL4CTEO/rust-blender-mcp
+  stars: 1220
+  last_push: '2026-12-10'
+  price_source: https://github.com/EL4CTEO/rust-blender-mcp
+  description: Blender MCP server written in Rust with 21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, where each change is one undo step with rollback on failure.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: agentation
+  name: Agentation
+  url: https://www.agentation.com
+  job: check-what-agents-built
+  kind: library
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Free for individuals and companies for internal use; commercial licence needed to redistribute it inside a product you sell
+  licence: PolyForm Shield 1.0.0
+  licence_class: source-available
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: benjitaylor/agentation
+  stars: 5647
+  last_push: '2026-12-05'
+  price_source: https://www.agentation.com
+  description: In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and
+    resolve the notes.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: uinice
+  name: UINice
+  url: https://uinice.com
+  job: stay-on-system
+  kind: app
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Kit directory and MCP free; Pro design systems $9.99 per 30 days or $79 per year, one-time payments with no auto-renewal
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://uinice.com/pricing
+  description: Directory of UI kits and a paid library of 110 design systems that a coding agent downloads and applies to existing pages from one prompt, with an MCP server for finding kits in the editor.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: feima-design
+  name: Feima Design
+  url: https://github.com/feimacode/open-design-agent-kit
+  job: generate-ui
+  kind: plugin
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan; uses the agent's own model
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: feimacode/open-design-agent-kit
+  stars: 1249
+  last_push: '2026-12-10'
+  price_source: https://github.com/feimacode/open-design-agent-kit
+  description: Plugin and MCP server that brings Open Design's skills, templates and brand design systems into coding agents, which then build decks, landing pages and prototypes as repo files.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: ojo
+  name: OJO
+  url: https://ojo.art
+  job: design-with-agents
+  kind: app
+  mcp_server: no-evidence
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free $0 (200 credits on each daily login); Plus $27/month; Pro $62/month
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://ojo.art/subscribe
+  description: Design agent team workspace that turns ideas or PRDs into wireframes, editable UI and interactive prototypes on a canvas, led by a design-director agent that learns the user's design language.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
