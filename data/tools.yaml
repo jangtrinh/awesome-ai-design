@@ -2568,6 +2568,27 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: https://www.ultramock.io/pricing
   description: Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor.
+- slug: tattoo-stencil-online
+  name: Tattoo Stencil Online
+  url: https://tattoostencilonline.com/
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: no-evidence
+  runs: cloud or local
+  price_model: freemium
+  price_checked: false
+  licence: Proprietary
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-12'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  description: Extracts clean tattoo transfer stencils from photos locally, simulates 1-to-10-year healed ink aging on 3D limb wraps, exports 1:1 thermal PDFs, and generates fine-line AI flash.
 - slug: posts-design-mcp
   name: posts.design MCP
   url: https://posts.design/mcp

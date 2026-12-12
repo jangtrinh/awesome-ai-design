@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-114 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+115 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -180,6 +180,7 @@ Vector generation, vectorising and agent-driven animation.
 - [Transitions.dev](https://transitions.dev) - Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder. `Freemium · licence varies · local or hosted · 6.7k stars · checked 2026-12-03`.
 - [Scrolltide AI Studio](https://github.com/scrolltide/ai-studio-skill) - Claude skill that builds scroll-driven web pages such as frame-sequence films, layered parallax and self-drawing paths from real source builds, then checks screenshots at scroll checkpoints. `Freemium · licence varies · local · 523 stars · checked 2026-12-04`.
 - [Ultramock](https://www.ultramock.io) - Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor. `Freemium · proprietary · cloud · MCP · checked 2026-12-07`.
+- [Tattoo Stencil Online](https://tattoostencilonline.com/) - Extracts clean tattoo transfer stencils from photos locally, simulates 1-to-10-year healed ink aging on 3D limb wraps, exports 1:1 thermal PDFs, and generates fine-line AI flash. `Freemium · proprietary · cloud or local · checked 2026-12-12`.
 
 ## Check what agents built
 
