@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 114 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 115 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -199,6 +199,8 @@ img2threejs (https://github.com/img2threejs/img2threejs): Agent skill that rebui
 Crucible (https://crucible.codepawl.com): Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
 
 Sculta (https://github.com/wrong-nebula/sculta): Headless 3D modeling engine in Rust for agents, with a declarative pipe language, boolean operations, a built-in preview renderer, GLB, STEP and 3MF export, a CLI and an MCP server. It is free and open source under GPL-3.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-09.
+
+Stlify AI (https://stlify.ai/): Turns a photo into a 3D model, lets users set its height in millimetres and add a flat base, and exports STL, OBJ or GLB files. It is paid and proprietary. Runs: cloud. Link checked 2026-12-15.
 
 ## Make vectors and motion
 

@@ -1929,6 +1929,27 @@ tools:
   last_checked: '2026-12-09'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: stlify-ai
+  name: Stlify AI
+  url: https://stlify.ai/
+  job: make-3d
+  kind: app
+  mcp_server: mentioned-on-page
+  runs: cloud
+  price_model: paid
+  price_checked: false
+  licence: Proprietary
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  description: Turns a photo into a 3D model, lets users set its height in millimetres and add a flat base, and exports STL, OBJ or GLB files.
 - slug: rounds
   name: Rounds
   url: https://github.com/krispuckett/rounds
