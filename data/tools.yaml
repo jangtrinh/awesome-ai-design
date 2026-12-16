@@ -2819,3 +2819,29 @@ tools:
   last_checked: '2026-12-10'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: silt
+  name: Silt
+  url: https://silt.app
+  job: design-with-agents
+  kind: app
+  mcp_server: 'yes'
+  runs: local
+  price_model: freemium
+  price_note: Free $0 (7-day Pro trial, then 20 Silt messages per day); Pro $20/month billed yearly or $25 billed monthly
+  price_checked: true
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://silt.app/pricing
+  description: Design on your live React app. A canvas renders your running Next.js or Vite app, where Claude Code, Codex or Cursor agents edit the real code and open a GitHub pull request with before and after screenshots.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-16'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
