@@ -2,7 +2,7 @@
  "name": "Awesome AI Design",
  "source": "https://github.com/jangtrinh/awesome-ai-design",
  "licence": "CC0-1.0",
- "count": 114,
+ "count": 115,
  "jobs": [
   {
    "id": "generate-ui",
@@ -2201,6 +2201,29 @@
    "tested_by_maintainer": "unconfirmed",
    "price_source": "licence of krispuckett/rounds",
    "description": "Local canvas for macOS that collects the screens and pages from every Claude Code session; notes pinned on a screen go back to the session that made it."
+  },
+  {
+   "slug": "no-more-ugly",
+   "name": "No More Ugly",
+   "url": "https://github.com/MSamebain/no-more-ugly",
+   "job": "check-what-agents-built",
+   "kind": "agent-skill",
+   "mcp_server": "no-evidence",
+   "runs": "local",
+   "price_model": "free",
+   "price_checked": false,
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [],
+   "repo": "MSamebain/no-more-ugly",
+   "stars": null,
+   "last_push": null,
+   "archived": null,
+   "link_status": 200,
+   "last_checked": "2026-12-21",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed",
+   "description": "Markdown skill that reviews product UI/UX against measured touch-target, contrast and state thresholds, reporting P0-P3 findings with numbers and labelled hypotheses."
   },
   {
    "slug": "dessn",

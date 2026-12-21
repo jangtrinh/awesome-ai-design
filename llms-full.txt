@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 114 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 115 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -265,3 +265,5 @@ axe-core (https://github.com/dequelabs/axe-core): Accessibility testing engine t
 DESIGN:OS code2flow (https://github.com/jangtrinh/design-os-code2flow): Turns a Next.js codebase into a user-flow canvas with real screenshots per screen and code-evidenced transitions, 100% local. It is free and source-available under PolyForm Shield. Runs: local. Its docs name Claude Code, Codex, Cursor. Made by the maintainer of Awesome AI Design. Link checked 2026-11-10.
 
 Rounds (https://github.com/krispuckett/rounds): Local canvas for macOS that collects the screens and pages from every Claude Code session; notes pinned on a screen go back to the session that made it. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code. Link checked 2026-11-24.
+
+No More Ugly (https://github.com/MSamebain/no-more-ugly): Markdown skill that reviews product UI/UX against measured touch-target, contrast and state thresholds, reporting P0-P3 findings with numbers and labelled hypotheses. It is free and open source under MIT. Runs: local. Link checked 2026-12-21.
