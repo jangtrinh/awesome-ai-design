@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-114 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+115 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -151,6 +151,7 @@ Generate, edit and check 3D assets with models and agents.
 - [img2threejs](https://github.com/img2threejs/img2threejs) - Agent skill that rebuilds the object in a reference image as a procedural, code-only Three.js model with quality checks. `Free · open source (Apache-2.0) · local · 22.5k stars · checked 2026-12-03`.
 - [Crucible](https://crucible.codepawl.com) - Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe. `Free · open source (MIT) · local · 1.1k stars · checked 2026-12-03`.
 - [Sculta](https://github.com/wrong-nebula/sculta) - Headless 3D modeling engine in Rust for agents, with a declarative pipe language, boolean operations, a built-in preview renderer, GLB, STEP and 3MF export, a CLI and an MCP server. `Free · open source (GPL-3.0) · local · MCP · 14.1k stars · checked 2026-12-09`.
+- [Seele AI](https://www.seeles.ai/3d-generator) - Generate 3D props and characters from text or images, edit materials and rig models for animation. `Freemium · proprietary · cloud · checked 2026-12-21`.
 
 ## Make vectors and motion
 
