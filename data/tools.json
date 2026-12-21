@@ -2,7 +2,7 @@
  "name": "Awesome AI Design",
  "source": "https://github.com/jangtrinh/awesome-ai-design",
  "licence": "CC0-1.0",
- "count": 114,
+ "count": 115,
  "jobs": [
   {
    "id": "generate-ui",
@@ -2172,6 +2172,35 @@
    "archived": false,
    "link_status": 200,
    "last_checked": "2026-12-09",
+   "maintainer_entry": false,
+   "tested_by_maintainer": "unconfirmed"
+  },
+  {
+   "slug": "tripo-3d-mcp",
+   "name": "Tripo 3D MCP",
+   "url": "https://github.com/AceDataCloud/TripoMCP",
+   "job": "make-3d",
+   "kind": "mcp-server",
+   "mcp_server": "yes",
+   "runs": "local client and hosted API",
+   "price_model": "paid",
+   "price_checked": true,
+   "price_note": "Metered generation and processing through Ace Data Cloud.",
+   "licence": "MIT",
+   "licence_class": "open-source",
+   "agents_named_in_docs": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "repo": "AceDataCloud/TripoMCP",
+   "stars": 0,
+   "last_push": "2026-12-15",
+   "price_source": "https://docs.acedata.cloud/en/pricing/overview",
+   "description": "Generate a 3D mesh from text or reference images and retrieve GLTF or OBJ assets for continued editing in a 3D tool.",
+   "archived": false,
+   "link_status": 200,
+   "last_checked": "2026-12-21",
    "maintainer_entry": false,
    "tested_by_maintainer": "unconfirmed"
   },
