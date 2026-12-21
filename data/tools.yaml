@@ -19,7 +19,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Vercel's chat-to-app builder that generates React, Tailwind and shadcn/ui interfaces.
@@ -42,7 +42,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Google Labs experiment that turns prompts or sketches into UI designs and front-end code.
@@ -64,7 +64,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Generates multi-screen app and web mockups from text, screenshots or hand-drawn sketches.
@@ -87,7 +87,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Prompt-to-prototype tool that can build on your own design system components.
@@ -110,7 +110,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Generates wireframes and hi-fi screens and exports them to design files and code.
@@ -132,7 +132,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Generates sitemaps and wireframes for marketing sites, then exports to Webflow or design files.
@@ -158,7 +158,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Visual editor with AI generation that outputs React and Tailwind code.
@@ -181,7 +181,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: StackBlitz's in-browser AI app builder that generates, runs and deploys full-stack web apps from a prompt.
@@ -203,11 +203,11 @@ tools:
   - Codex
   - Cursor
   repo: jangtrinh/design-os-studio
-  stars: 87
-  last_push: '2026-11-10'
+  stars: 181
+  last_push: '2026-12-17'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: true
   tested_by_maintainer: unconfirmed
   description: GPU-accelerated desktop interface design tool built in Rust, with a built-in MCP server so coding agents can read and edit the canvas.
@@ -226,11 +226,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: penpot/penpot
-  stars: 62229
-  last_push: '2026-11-09'
+  stars: 63651
+  last_push: '2026-12-19'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Open-source design and prototyping platform that also ships an official MCP server.
@@ -249,11 +249,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: onlook-dev/onlook
-  stars: 27156
-  last_push: '2026-10-21'
+  stars: 28413
+  last_push: '2026-12-19'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Visual editor for React and Tailwind apps where you design in the browser and an AI agent writes the code.
@@ -279,7 +279,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Website builder with AI page generation, AI translation and on-canvas AI tools.
@@ -300,11 +300,11 @@ tools:
   - Claude Code
   - Cursor
   repo: figma/mcp-server-guide
-  stars: 2170
-  last_push: '2026-11-09'
+  stars: 2648
+  last_push: '2026-12-17'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: 'Figma''s official MCP server guide: gives coding agents design context, variables and code connect data.'
@@ -324,11 +324,11 @@ tools:
   agents_named_in_docs:
   - Cursor
   repo: GLips/Figma-Context-MCP
-  stars: 16183
-  last_push: '2026-10-27'
+  stars: 16464
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Community MCP server that gives coding agents simplified layout and style data from Figma files.
@@ -349,11 +349,11 @@ tools:
   - Claude Code
   - Cursor
   repo: grab/cursor-talk-to-figma-mcp
-  stars: 7096
+  stars: 7174
   last_push: '2026-07-26'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Plugin plus MCP server that lets Cursor and other agents read and modify Figma designs.
@@ -375,11 +375,11 @@ tools:
   - Codex
   - Cursor
   repo: jangtrinh/design-os-figma-plugin
-  stars: 25
-  last_push: '2026-11-06'
+  stars: 33
+  last_push: '2026-11-17'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: true
   tested_by_maintainer: unconfirmed
   description: 'Plugin plus CLI that works with Figma: Claude Code, Codex or any shell agent can read and edit the open file over a local WebSocket, one undo step per change.'
@@ -404,7 +404,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Official MCP server for Penpot so agents can inspect and change Penpot designs.
@@ -426,11 +426,11 @@ tools:
   - Codex
   - Cursor
   repo: 21st-dev/magic-mcp
-  stars: 6440
-  last_push: '2026-09-09'
+  stars: 7152
+  last_push: '2026-12-09'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: MCP server that generates UI components from natural-language prompts inside your IDE.
@@ -456,7 +456,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Lets agents browse, search and install components from shadcn/ui-compatible registries.
@@ -499,11 +499,11 @@ tools:
   agents_named_in_docs:
   - Claude Code
   repo: anthropics/skills
-  stars: 191249
-  last_push: '2026-11-06'
+  stars: 210253
+  last_push: '2026-12-17'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Official Agent Skills repo; the frontend-design skill steers agents away from generic-looking UI.
@@ -525,11 +525,11 @@ tools:
   - Codex
   - Cursor
   repo: nextlevelbuilder/ui-ux-pro-max-skill
-  stars: 147448
-  last_push: '2026-11-07'
+  stars: 166075
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Agent skill with searchable styles, palettes, font pairings and UX rules for building UI.
@@ -548,11 +548,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: google-labs-code/design.md
-  stars: 28801
-  last_push: '2026-11-06'
+  stars: 30133
+  last_push: '2026-12-10'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Format for describing a visual identity to coding agents in a single markdown file.
@@ -572,11 +572,11 @@ tools:
   agents_named_in_docs:
   - Cursor
   repo: VoltAgent/awesome-design-md
-  stars: 126362
-  last_push: '2026-10-28'
+  stars: 143331
+  last_push: '2026-12-11'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Collection of DESIGN.md files that capture popular brand design systems for agents.
@@ -595,11 +595,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: vercel-labs/web-interface-guidelines
-  stars: 1143
+  stars: 1463
   last_push: '2026-10-05'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Vercel's interface quality rules, packaged so agents can review UI against them.
@@ -621,11 +621,11 @@ tools:
   - Codex
   - Cursor
   repo: jangtrinh/design-os
-  stars: 37
-  last_push: '2026-11-05'
+  stars: 40
+  last_push: '2026-12-13'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: true
   tested_by_maintainer: unconfirmed
   description: 'Design CLI and skills for Claude Code, Codex and Antigravity: describe a UI in plain words and get web, SwiftUI or design-file output checked by deterministic taste gates.'
@@ -644,11 +644,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: shadcn-ui/ui
-  stars: 127758
-  last_push: '2026-11-09'
+  stars: 131131
+  last_push: '2026-12-19'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Copy-in component system and registry that most AI UI generators target.
@@ -667,11 +667,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: style-dictionary/style-dictionary
-  stars: 4879
-  last_push: '2026-11-03'
+  stars: 4948
+  last_push: '2026-12-16'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Build system that turns design tokens into platform code, a common target for agent token pipelines.
@@ -690,11 +690,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: tokens-studio/figma-plugin
-  stars: 1630
-  last_push: '2026-11-09'
+  stars: 1640
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Manage design tokens in a design file and sync them with Git for code and agent use.
@@ -713,11 +713,11 @@ tools:
   licence_class: proprietary
   agents_named_in_docs: []
   repo: design-tokens/community-group
-  stars: 2171
-  last_push: '2026-11-01'
+  stars: 2210
+  last_push: '2026-12-16'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: The W3C community group spec for interoperable design token files.
@@ -743,7 +743,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Exposes your Storybook components and docs to agents so generated UI reuses real components.
@@ -763,11 +763,11 @@ tools:
   agents_named_in_docs:
   - Claude Code
   repo: abi/screenshot-to-code
-  stars: 81122
-  last_push: '2026-11-05'
+  stars: 81870
+  last_push: '2026-11-15'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Turns screenshots, mockups and design files into HTML, Tailwind, React or Vue code.
@@ -790,7 +790,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Converts design files into React, HTML and Vue code with an AI coding layer.
@@ -813,7 +813,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Turns designs into front-end code for React, Next.js, React Native and more.
@@ -836,7 +836,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Converts design files to code in your framework and maps them to your components.
@@ -858,11 +858,11 @@ tools:
   - Codex
   - Cursor
   repo: ahujasid/mcp-for-blender
-  stars: 33806
-  last_push: '2026-11-04'
+  stars: 40318
+  last_push: '2026-12-16'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Connects Blender to MCP clients so an agent can create, inspect and edit 3D scenes.
@@ -884,11 +884,11 @@ tools:
   - Codex
   - Cursor
   repo: jangtrinh/design-os-3d-blender
-  stars: 113
-  last_push: '2026-11-02'
+  stars: 152
+  last_push: '2026-12-11'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: true
   tested_by_maintainer: unconfirmed
   description: 'Agent operating system for Blender 5.2: bpy knowledge base, execution contract and a 3D-print production gate.'
@@ -907,11 +907,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: microsoft/TRELLIS.2
-  stars: 12778
+  stars: 13848
   last_push: '2026-07-10'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Microsoft's image-to-3D model that generates textured meshes.
@@ -960,7 +960,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: AI 3D model generator from text or images, with auto-rigging.
@@ -985,7 +985,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Browser 3D design tool with AI generation of 3D objects and textures.
@@ -1005,11 +1005,11 @@ tools:
   agents_named_in_docs:
   - Codex
   repo: remotion-dev/remotion
-  stars: 72058
-  last_push: '2026-11-09'
+  stars: 80570
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Make videos with React; widely used by coding agents for programmatic motion.
@@ -1031,11 +1031,11 @@ tools:
   - Codex
   - Cursor
   repo: remotion-dev/skills
-  stars: 6740
-  last_push: '2026-11-09'
+  stars: 9878
+  last_push: '2026-12-14'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Official agent skills that teach coding agents to write Remotion videos.
@@ -1057,11 +1057,11 @@ tools:
   - Codex
   - Cursor
   repo: jangtrinh/design-os-svg-animation
-  stars: 8
-  last_push: '2026-11-01'
+  stars: 13
+  last_push: '2026-12-06'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: true
   tested_by_maintainer: unconfirmed
   description: Deterministic vector animation and 1080p 60fps video pipeline for AI agents.
@@ -1080,11 +1080,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: visioncortex/vtracer
-  stars: 7495
-  last_push: '2026-11-10'
+  stars: 7815
+  last_push: '2026-12-15'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Converts raster images, including AI-generated ones, into clean SVG.
@@ -1107,7 +1107,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Image generator that outputs editable vector graphics, icons and brand-consistent styles.
@@ -1133,7 +1133,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Interactive animation editor and runtimes for state-machine driven motion.
@@ -1156,7 +1156,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Motion design tool for UI and product animations, exports to video and Lottie.
@@ -1178,11 +1178,11 @@ tools:
   - Codex
   - Cursor
   repo: microsoft/playwright-mcp
-  stars: 39392
-  last_push: '2026-11-10'
+  stars: 41278
+  last_push: '2026-12-17'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Lets agents drive a real browser to check generated UI with screenshots and accessibility snapshots.
@@ -1203,11 +1203,11 @@ tools:
   - Claude Code
   - Cursor
   repo: ChromeDevTools/chrome-devtools-mcp
-  stars: 55036
-  last_push: '2026-11-09'
+  stars: 64011
+  last_push: '2026-12-18'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Gives agents DevTools access for layout, performance and visual debugging of what they built.
@@ -1226,11 +1226,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: dequelabs/axe-core
-  stars: 7790
-  last_push: '2026-11-05'
+  stars: 8049
+  last_push: '2026-12-17'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Accessibility testing engine that agents can run against generated UI.
@@ -1252,11 +1252,11 @@ tools:
   - Codex
   - Cursor
   repo: jangtrinh/design-os-code2flow
-  stars: 9
-  last_push: '2026-11-01'
+  stars: 11
+  last_push: '2026-11-30'
   archived: false
   link_status: 200
-  last_checked: '2026-11-10'
+  last_checked: '2026-12-21'
   maintainer_entry: true
   tested_by_maintainer: unconfirmed
   description: Turns a Next.js codebase into a user-flow canvas with real screenshots per screen and code-evidenced transitions, 100% local.
@@ -1278,11 +1278,11 @@ tools:
   - Cursor
   - Codex
   repo: google-labs-code/stitch-skills
-  stars: 11078
-  last_push: '2026-11-20'
+  stars: 18575
+  last_push: '2026-12-16'
   archived: false
   link_status: 200
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Google Labs agent skills and plugins that let coding agents design and build UI screens through the Stitch MCP server.
@@ -1300,11 +1300,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: langchain-ai/design-agent
-  stars: 661
-  last_push: '2026-11-18'
+  stars: 841
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: LangChain's open-source Deep Agents design agent that turns a Slack brief into on-brand stills, decks, diagrams, charts and motion graphics.
@@ -1329,7 +1329,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-21'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: MCP service that gives a coding agent an editable product-video draft, frame review and MP4 export.
@@ -1347,11 +1347,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: a2ui-project/a2ui
-  stars: 17805
-  last_push: '2026-11-22'
+  stars: 19965
+  last_push: '2026-12-19'
   archived: false
   link_status: 200
-  last_checked: '2026-11-22'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Open-source generative UI protocol and renderers that let agents compose interfaces shown with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.
@@ -1369,11 +1369,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: meta/astryx
-  stars: 31849
-  last_push: '2026-11-22'
+  stars: 36827
+  last_push: '2026-12-21'
   archived: false
   link_status: 200
-  last_checked: '2026-11-22'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   description: Meta's open-source React and StyleX design system, in beta, with a CLI that writes its usage guide to AGENTS.md or CLAUDE.md for coding agents.
@@ -1395,7 +1395,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-23'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://fountible.com/pricing
@@ -1420,7 +1420,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-23'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://skiss.co (FAQ; no separate pricing page)
@@ -1442,11 +1442,11 @@ tools:
   - Codex
   - Cursor
   repo: Nutlope/hallmark
-  stars: 61166
+  stars: 71691
   last_push: '2026-11-11'
   archived: false
   link_status: 200
-  last_checked: '2026-11-26'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -1473,7 +1473,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-23'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://www.clayzo.com
@@ -1496,10 +1496,10 @@ tools:
   - Cursor
   repo: EvanClub-Agent/protoflow-ai
   stars: 8
-  last_push: '2026-11-24'
+  last_push: '2026-11-27'
   archived: false
   link_status: 200
-  last_checked: '2026-11-24'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: licence of EvanClub-Agent/protoflow-ai
@@ -1525,7 +1525,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-24'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://crossfade.company
@@ -1544,11 +1544,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: github/replica
-  stars: 354
-  last_push: '2026-11-24'
+  stars: 701
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-24'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: licence of github/replica
@@ -1569,11 +1569,11 @@ tools:
   - Claude Code
   - Cursor
   repo: ITS-HCD/nysds
-  stars: 56
-  last_push: '2026-11-27'
+  stars: 57
+  last_push: '2026-12-19'
   archived: false
   link_status: 200
-  last_checked: '2026-11-30'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: npm package metadata and repo LICENSE.md
@@ -1592,11 +1592,11 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: jakubkrehel/outtrue
-  stars: 158
-  last_push: '2026-12-02'
+  stars: 331
+  last_push: '2026-12-16'
   archived: false
   link_status: 200
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -1618,13 +1618,13 @@ tools:
   - Codex
   - Cursor
   repo: widelab-co/wideset
-  stars: 12
-  last_push: '2026-12-03'
+  stars: 22
+  last_push: '2026-12-18'
   price_source: https://wideset.co
   description: Open-source React design system with 53 components, tokens and a matching Figma library, plus Markdown docs, llms.txt and agent skills that tell coding agents which component fits.
   archived: false
   link_status: 200
-  last_checked: '2026-12-04'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: opendesigner
@@ -1644,13 +1644,13 @@ tools:
   - Codex
   - Cursor
   repo: ckryptickunal/OpenDesigner
-  stars: 230
-  last_push: '2026-12-03'
+  stars: 251
+  last_push: '2026-12-19'
   price_source: https://opendesigner.dev
   description: Plugin for Claude Code, Codex, Cursor and ChatGPT that turns a few answers into a design system with tokens and DESIGN.md, then audits the running app's screens against it.
   archived: false
   link_status: 200
-  last_checked: '2026-12-07'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: designlang
@@ -1669,13 +1669,13 @@ tools:
   - Claude Code
   - Cursor
   repo: Manavarya09/design-extract
-  stars: 5299
-  last_push: '2026-12-08'
+  stars: 5372
+  last_push: '2026-12-09'
   price_source: https://github.com/Manavarya09/design-extract
   description: Command-line tool that reads a live website's design system into tokens, Tailwind, shadcn and Figma variables, scores generic AI-made design, and serves the result to agents over MCP.
   archived: false
   link_status: 200
-  last_checked: '2026-12-09'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: hydrilla
@@ -1696,7 +1696,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-24'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://www.hydrilla.ai
@@ -1718,11 +1718,11 @@ tools:
   - Codex
   - Cursor
   repo: Moh4696/open-3d-skills
-  stars: 503
-  last_push: '2026-11-09'
+  stars: 801
+  last_push: '2026-11-30'
   archived: false
   link_status: 200
-  last_checked: '2026-11-26'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -1742,11 +1742,11 @@ tools:
   agents_named_in_docs:
   - Claude Code
   repo: seehiong/blender-mcp-bridge
-  stars: 99
+  stars: 165
   last_push: '2026-09-13'
   archived: false
   link_status: 200
-  last_checked: '2026-11-27'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -1766,11 +1766,11 @@ tools:
   agents_named_in_docs:
   - Claude Code
   repo: CloudAI-X/threejs-skills
-  stars: 4539
+  stars: 5466
   last_push: '2026-10-19'
   archived: false
   link_status: 200
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -1792,11 +1792,11 @@ tools:
   - Codex
   - Cursor
   repo: EL4CTEO/blender-skills
-  stars: 3629
-  last_push: '2026-11-27'
+  stars: 6935
+  last_push: '2026-12-16'
   archived: false
   link_status: 200
-  last_checked: '2026-12-01'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -1820,7 +1820,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-12-01'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: codeyam.com/apps/cadyam
@@ -1842,11 +1842,11 @@ tools:
   - Codex
   - Cursor
   repo: xikhar/papercraft
-  stars: 2432
-  last_push: '2026-11-28'
+  stars: 5011
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -1870,11 +1870,11 @@ tools:
   repo: img2threejs/img2threejs
   price_source: https://github.com/img2threejs/img2threejs
   description: Agent skill that rebuilds the object in a reference image as a procedural, code-only Three.js model with quality checks.
-  stars: 22500
-  last_push: '2026-12-01'
+  stars: 23486
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-12-03'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: crucible
@@ -1896,11 +1896,11 @@ tools:
   repo: codepawl/crucible
   price_source: https://github.com/codepawl/crucible
   description: Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe.
-  stars: 1121
-  last_push: '2026-12-02'
+  stars: 1231
+  last_push: '2026-12-21'
   archived: false
   link_status: 200
-  last_checked: '2026-12-03'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: sculta
@@ -1920,13 +1920,13 @@ tools:
   - Codex
   - Cursor
   repo: wrong-nebula/sculta
-  stars: 14096
-  last_push: '2026-12-08'
+  stars: 34117
+  last_push: '2026-12-14'
   price_source: https://github.com/wrong-nebula/sculta
   description: Headless 3D modeling engine in Rust for agents, with a declarative pipe language, boolean operations, a built-in preview renderer, GLB, STEP and 3MF export, a CLI and an MCP server.
   archived: false
   link_status: 200
-  last_checked: '2026-12-09'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: rounds
@@ -1944,11 +1944,11 @@ tools:
   agents_named_in_docs:
   - Claude Code
   repo: krispuckett/rounds
-  stars: 82
-  last_push: '2026-11-22'
+  stars: 150
+  last_push: '2026-12-10'
   archived: false
   link_status: 200
-  last_checked: '2026-11-24'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: licence of krispuckett/rounds
@@ -1974,7 +1974,7 @@ tools:
   last_push: null
   archived: false
   link_status: 200
-  last_checked: '2026-11-25'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://www.dessn.com/pricing
@@ -1996,11 +1996,11 @@ tools:
   - Codex
   - Cursor
   repo: doop-design/doop
-  stars: 2325
-  last_push: '2026-11-26'
+  stars: 2866
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-26'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://doop.design/pricing
@@ -2020,11 +2020,11 @@ tools:
   agents_named_in_docs:
   - Cursor
   repo: mir-ashiq/canvix
-  stars: 408
-  last_push: '2026-11-26'
+  stars: 1040
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-27'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: canvix.app home page and repo licence file
@@ -2047,11 +2047,11 @@ tools:
   - Codex
   - Cursor
   repo: diego3g/craft
-  stars: 523
+  stars: 593
   last_push: '2026-11-23'
   archived: false
   link_status: 200
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2078,7 +2078,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://hexby.ai/pricing
@@ -2103,11 +2103,11 @@ tools:
   repo: xintu1314/screenbench
   price_source: https://screenbench.dev
   description: Local multi-screen canvas where coding agents write app screens from bundled design systems, with click-to-annotate feedback read back over MCP.
-  stars: 179
-  last_push: '2026-12-03'
+  stars: 410
+  last_push: '2026-12-13'
   archived: false
   link_status: 200
-  last_checked: '2026-12-03'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: open-artifacts
@@ -2127,14 +2127,14 @@ tools:
   - Codex
   - Cursor
   repo: openartifactsai/open-artifacts
-  stars: 1063
-  last_push: '2026-12-07'
+  stars: 1747
+  last_push: '2026-12-21'
   price_source: https://github.com/openartifactsai/open-artifacts
   description: Agent-agnostic artifacts saved locally as plain files, including an infinite canvas of HTML artboards, design systems, slides and whiteboards that the agent writes and you edit, comment on
     and export.
   archived: false
   link_status: 200
-  last_checked: '2026-12-07'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: openpencil
@@ -2154,13 +2154,13 @@ tools:
   - Codex
   - Cursor
   repo: open-pencil/open-pencil
-  stars: 10452
-  last_push: '2026-12-08'
+  stars: 10929
+  last_push: '2026-12-20'
   price_source: https://openpencil.dev
   description: Open-source design editor for desktop and web that opens and saves .fig and Sketch files, ships an MCP server, and lets Claude Code or Codex edit layers on the canvas from its chat panel.
   archived: false
   link_status: 200
-  last_checked: '2026-12-08'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: openpencil-zseven
@@ -2179,14 +2179,14 @@ tools:
   - Claude Code
   - Codex
   repo: ZSeven-W/openpencil
-  stars: 7469
-  last_push: '2026-12-07'
+  stars: 7728
+  last_push: '2026-12-20'
   price_source: https://github.com/ZSeven-W/openpencil
   description: Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and
     Codex.
   archived: false
   link_status: 200
-  last_checked: '2026-12-08'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: linen
@@ -2207,7 +2207,7 @@ tools:
   last_push: null
   archived: false
   link_status: 200
-  last_checked: '2026-11-25'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://linen.ai/pricing
@@ -2229,11 +2229,11 @@ tools:
   - Codex
   - Cursor
   repo: Remocn/remocn
-  stars: 1867
-  last_push: '2026-11-24'
+  stars: 2278
+  last_push: '2026-12-14'
   archived: false
   link_status: 200
-  last_checked: '2026-11-25'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: licence of Remocn/remocn and https://remocn.dev
@@ -2255,11 +2255,11 @@ tools:
   - Codex
   - Cursor
   repo: cathrynlavery/diagram-design
-  stars: 73143
-  last_push: '2026-11-25'
+  stars: 83228
+  last_push: '2026-12-19'
   archived: false
   link_status: 200
-  last_checked: '2026-11-26'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2281,11 +2281,11 @@ tools:
   - Codex
   - Cursor
   repo: heygen-com/hyperframes
-  stars: 90942
-  last_push: '2026-11-27'
+  stars: 111057
+  last_push: '2026-12-21'
   archived: false
   link_status: 200
-  last_checked: '2026-11-27'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: hyperframes.studio/pricing
@@ -2305,11 +2305,11 @@ tools:
   agents_named_in_docs:
   - Claude Code
   repo: sergiobanhos/generate-icons
-  stars: 173
+  stars: 362
   last_push: '2026-11-26'
   archived: false
   link_status: 200
-  last_checked: '2026-11-28'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2331,11 +2331,11 @@ tools:
   - Claude Code
   - Codex
   repo: alchaincyf/huashu-motion
-  stars: 3274
-  last_push: '2026-11-23'
+  stars: 3799
+  last_push: '2026-12-10'
   archived: false
   link_status: 200
-  last_checked: '2026-11-28'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2357,11 +2357,11 @@ tools:
   - Cursor
   - Codex
   repo: LottieFiles/motion-design-skill
-  stars: 3843
+  stars: 4830
   last_push: '2026-11-23'
   archived: false
   link_status: 200
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2383,11 +2383,11 @@ tools:
   - Claude Code
   - Cursor
   repo: JDhruv14/line-art-animation
-  stars: 1406
+  stars: 1736
   last_push: '2026-11-28'
   archived: false
   link_status: 200
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2410,7 +2410,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-11-30'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://www.krea.ai/pricing
@@ -2432,11 +2432,11 @@ tools:
   - Codex
   - Cursor
   repo: kaankiziltug/logo-design-skill
-  stars: 8111
-  last_push: '2026-11-13'
+  stars: 9715
+  last_push: '2026-12-07'
   archived: false
   link_status: 200
-  last_checked: '2026-11-30'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2458,11 +2458,11 @@ tools:
   - Codex
   - Cursor
   repo: lovisdotio/motion2code
-  stars: 369
+  stars: 384
   last_push: '2026-10-20'
   archived: false
   link_status: 200
-  last_checked: '2026-12-01'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2483,11 +2483,11 @@ tools:
   - Claude Code
   - Codex
   repo: alexgreensh/anidoodle
-  stars: 2485
-  last_push: '2026-11-05'
+  stars: 3308
+  last_push: '2026-12-07'
   archived: false
   link_status: 200
-  last_checked: '2026-12-01'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2511,11 +2511,11 @@ tools:
   repo: Jakubantalik/transitions.dev
   price_source: https://transitions.dev/pro
   description: Library of UI transitions in CSS, React and TypeScript with an agent skill and CLI that apply them in your project, plus a hosted Builder.
-  stars: 6665
-  last_push: '2026-12-02'
+  stars: 7029
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-12-03'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: scrolltide-ai-studio
@@ -2533,13 +2533,13 @@ tools:
   agents_named_in_docs:
   - Claude Code
   repo: scrolltide/ai-studio-skill
-  stars: 523
+  stars: 1699
   last_push: '2026-12-03'
   price_source: https://www.scrolltide.co/pricing
   description: Claude skill that builds scroll-driven web pages such as frame-sequence films, layered parallax and self-drawing paths from real source builds, then checks screenshots at scroll checkpoints.
   archived: false
   link_status: 200
-  last_checked: '2026-12-04'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: ultramock
@@ -2563,7 +2563,7 @@ tools:
   last_push: null
   archived: null
   link_status: 200
-  last_checked: '2026-12-07'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://www.ultramock.io/pricing
@@ -2585,11 +2585,11 @@ tools:
   - Codex
   - Cursor
   repo: posts-design/mcp
-  stars: 73
-  last_push: '2026-11-24'
+  stars: 89
+  last_push: '2026-12-20'
   archived: false
   link_status: 200
-  last_checked: '2026-11-28'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: posts.design/pricing
@@ -2611,11 +2611,11 @@ tools:
   - Claude Code
   - Codex
   repo: skydashnet/material-design-3-ui-skill
-  stars: 450
+  stars: 501
   last_push: '2026-09-30'
   archived: false
   link_status: 200
-  last_checked: '2026-11-29'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2636,11 +2636,11 @@ tools:
   - Claude Code
   - Codex
   repo: heydamir/unslop
-  stars: 24353
-  last_push: '2026-11-15'
+  stars: 32288
+  last_push: '2026-12-18'
   archived: false
   link_status: 200
-  last_checked: '2026-12-01'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: public repo and its licence file
@@ -2662,11 +2662,11 @@ tools:
   - Codex
   - Cursor
   repo: uizze/uizze
-  stars: 162
-  last_push: '2026-12-01'
+  stars: 425
+  last_push: '2026-12-17'
   archived: false
   link_status: 200
-  last_checked: '2026-12-02'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
   price_source: https://uizze.com/pricing
@@ -2690,11 +2690,11 @@ tools:
   repo: mocasus/unprompted
   price_source: https://github.com/mocasus/unprompted
   description: Agent skills with 40 anti-slop UI rules, six design archetypes exported to Tailwind v4 or shadcn themes, and a CLI and MCP audit and auto-fix gate.
-  stars: 528
-  last_push: '2026-12-02'
+  stars: 739
+  last_push: '2026-12-05'
   archived: false
   link_status: 200
-  last_checked: '2026-12-03'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: unslop-anything
@@ -2714,13 +2714,13 @@ tools:
   - Codex
   - Cursor
   repo: erkamyaman/unslop-anything
-  stars: 2673
-  last_push: '2026-12-03'
+  stars: 4724
+  last_push: '2026-12-20'
   price_source: https://github.com/erkamyaman/unslop-anything
   description: Agent skill with 37 detector rules that reviews mobile apps, web apps and websites for AI-looking UI and broken UX, scores the result and fixes shared components while keeping the brand style.
   archived: false
   link_status: 200
-  last_checked: '2026-12-04'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: humane-agentic-design
@@ -2739,13 +2739,13 @@ tools:
   - Claude Code
   - Codex
   repo: glebis/humane-agentic-design
-  stars: 44
-  last_push: '2026-12-03'
+  stars: 46
+  last_push: '2026-12-14'
   price_source: https://github.com/glebis/humane-agentic-design
   description: '21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence.'
   archived: false
   link_status: 200
-  last_checked: '2026-12-04'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: ui-taste
@@ -2763,14 +2763,14 @@ tools:
   agents_named_in_docs:
   - Claude Code
   repo: rob1-alt/ui-taste
-  stars: 76
-  last_push: '2026-11-26'
+  stars: 81
+  last_push: '2026-12-17'
   price_source: https://github.com/rob1-alt/ui-taste
   description: Claude Code skill with a library of captured screens from well-designed products, the tokens measured on each page, a reference search and a review of what the agent renders against signs
     of generated UI.
   archived: false
   link_status: 200
-  last_checked: '2026-12-07'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: quant-ux
@@ -2787,13 +2787,13 @@ tools:
   licence_class: open-source
   agents_named_in_docs: []
   repo: KlausSchaefers/quant-ux
-  stars: 2778
+  stars: 2784
   last_push: '2026-11-03'
   price_source: https://www.quant-ux.com
   description: Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools.
   archived: false
   link_status: 200
-  last_checked: '2026-12-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: miles
@@ -2816,6 +2816,6 @@ tools:
   description: WordPress design agent, acquired by Automattic, that turns a brief, brand assets or an existing site into an editable WordPress block theme.
   archived: false
   link_status: 200
-  last_checked: '2026-12-10'
+  last_checked: '2026-12-21'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
