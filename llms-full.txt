@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 114 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 115 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -65,6 +65,8 @@ OpenPencil (https://openpencil.dev): Open-source design editor for desktop and w
 OpenPencil (ZSeven) (https://op.zseven.tech): Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and Codex. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-08.
 
 Quant-UX (https://www.quant-ux.com): Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools. It is free and open source under GPL-3.0. Runs: cloud or self-hosted. It is an MCP server or ships one. Link checked 2026-12-10.
+
+Cape (https://cape.so/): Mac design canvas where a designer can inspect a frame’s HTML and CSS and a coding agent can edit the same layout through MCP. It is freemium and proprietary. Runs: local (macOS 26+). It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-20.
 
 ## Connect agents to design files
 

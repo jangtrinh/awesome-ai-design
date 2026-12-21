@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-114 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+115 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -69,6 +69,7 @@ Design editors where a person and an agent work on the same file.
 - [OpenPencil](https://openpencil.dev) - Open-source design editor for desktop and web that opens and saves .fig and Sketch files, ships an MCP server, and lets Claude Code or Codex edit layers on the canvas from its chat panel. `Free · open source (MIT) · local · MCP · 10.5k stars · checked 2026-12-08`.
 - [OpenPencil (ZSeven)](https://op.zseven.tech) - Open-source vector design tool where a team of agents builds the sections of a page on a shared canvas in parallel, with design-as-code files and a built-in MCP server for Claude Code and Codex. `Free · open source (MIT) · local · MCP · 7.5k stars · checked 2026-12-08`.
 - [Quant-UX](https://www.quant-ux.com) - Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools. `Free · open source (GPL-3.0) · cloud or self-hosted · MCP · 2.8k stars · checked 2026-12-10`.
+- [Cape](https://cape.so/) - Mac design canvas where a designer can inspect a frame’s HTML and CSS and a coding agent can edit the same layout through MCP. `Freemium · proprietary · local (macOS 26+) · MCP · checked 2026-12-20`.
 
 ## Connect agents to design files
 
