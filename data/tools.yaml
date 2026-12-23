@@ -2819,3 +2819,26 @@ tools:
   last_checked: '2026-12-10'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: martllm
+  name: MartLLM
+  url: https://martllm.com/docs/mcp
+  job: make-vectors-and-motion
+  kind: hosted-mcp-server
+  mcp_server: "yes"
+  runs: cloud
+  price_model: paid
+  price_note: Prepaid from $5, per-call quote with a max_cost ceiling; no free tier
+  price_checked: true
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-23'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  description: Hosted MCP server that reads a product page into structured JSON, then makes the packshots and short ad video from it.
+  price_source: https://martllm.com/docs/mcp
