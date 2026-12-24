@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-149 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+154 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -74,6 +74,7 @@ Design editors where a person and an agent work on the same file.
 - [Ivy by FLORA](https://flora.ai/ivy) - FLORA's Mac desktop assistant that works inside Figma, Photoshop, Blender and After Effects from plain-language requests, with each change on its own layer; FLORA MCP connects other agents to its canvases. `Freemium · proprietary · local · MCP · checked 2026-12-14`.
 - [Elyx](https://elyx.design) - Desktop design canvas for macOS, Windows and Linux where designs are plain-text .elyx files kept with the code; built-in agents and Claude Code or Codex edit them through the elyx CLI and agent skills. `Freemium · licence varies · local · 37 stars · checked 2026-12-21`.
 - [Lukis](https://lukis.io) - Open-source browser design editor (Rust and WebAssembly) for posters, icon packs and bilingual campaigns, with versioning, design checks and MCP connections that let Claude Code or Codex propose edits you approve. `Free · open source (AGPL-3.0-only) · local · MCP · 33 stars · checked 2026-12-21`.
+- [Playyy](https://playyy.ai/) - Cloud AI design canvas that generates editable layered graphics, slide decks and websites from prompts, brand URLs or office documents. `Freemium · proprietary · cloud · checked 2026-12-24`.
 
 ## Connect agents to design files
 
@@ -88,6 +89,8 @@ MCP servers and bridges that let Claude Code, Codex, Cursor and other agents rea
 - [shadcn/ui MCP server](https://ui.shadcn.com/docs/mcp) - Lets agents browse, search and install components from shadcn/ui-compatible registries. `Free · proprietary · local · MCP · checked 2026-11-10`.
 - [Canva MCP server](https://www.canva.dev/docs/connect/canva-mcp-server-setup/) - Official Canva MCP server for creating and editing Canva designs from AI assistants. `Freemium · proprietary · see docs · MCP · checked 2026-11-10`.
 - [Crossfade](https://crossfade.company) - Figma plugin plus a local MCP bridge so coding agents read the current selection and build real layers in the open file, with no API call limits. `Paid · proprietary · local · MCP · checked 2026-11-24`.
+- [Figma Console MCP](https://github.com/southleft/figma-console-mcp) - Two-way MCP server for Figma that reads and writes design system tokens, variables and components and runs design-code parity and accessibility checks. `Free · open source (MIT) · local · MCP · 3.7k stars · checked 2026-12-24`.
+- [Figwright](https://github.com/awdr74100/figwright) - Two-way Figma MCP server paired with a Figma plugin over a local WebSocket relay so coding agents can read designs and push layouts without a Dev Mode seat. `Free · open source (MIT) · local · MCP · 1.8k stars · checked 2026-12-24`.
 
 ## Teach agents taste
 
@@ -112,6 +115,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [design-dna](https://github.com/zanwei/design-dna) - Agent skill that turns reference screenshots, images or URLs into a Design DNA JSON of tokens, qualitative style and visual effects, then builds new UI from that profile and your content. `Free · open source (MIT) · local · 2.2k stars · checked 2026-12-14`.
 - [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill) - Agent skill for designing, building and screenshot-auditing data dashboards in React with Tailwind v4 and SwiftUI with Swift Charts. `Free · open source (MIT) · local · 1.6k stars · checked 2026-12-22`.
 - [MengTo Agent Skills](https://github.com/MengTo/Skills) - Open-source SKILL.md collection for landing pages, interactive UI effects, 3D web scenes and games for Codex, Claude Code and Cursor. `Free · open source (MIT) · local · 13.2k stars · checked 2026-12-23`.
+- [Refero Styles](https://styles.refero.design/) - Library of 2,000+ website design systems exported as DESIGN.md files with colors, typography, spacing and components, plus an MCP server and agent skill. `Freemium · proprietary · cloud · MCP · checked 2026-12-24`.
 
 ## Keep output on your design system
 
@@ -174,6 +178,7 @@ Generate, edit and check 3D assets with models and agents.
 - [Bob](https://github.com/Bndrwe/bob) - Single-binary 3D modeling, lighting and path-tracing engine built for AI agents with a CLI and MCP server that checks scripts and exports files editable in Blender. `Free · open source (MIT) · local · MCP · 2.9k stars · checked 2026-12-22`.
 - [blender-anything](https://github.com/TiElixir/blender-anything) - Claude Code plugin and skill that reconstructs an editable real-scale Blender scene from phone video, measuring dimensions and labeling estimated geometry. `Free · open source (MIT) · local · 1.9k stars · checked 2026-12-22`.
 - [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - Agent skill that turns a portrait into an editable 3D head in Blender with expression sheets, face fitting, shape keys and modeled mouth geometry. `Free · open source (MIT) · local · 407 stars · checked 2026-12-23`.
+- [Scenario for Blender](https://github.com/scenario-labs/blender-plugin) - Blender 5.0+ extension for generating AI 3D meshes, PBR materials, images and video inside the viewport, with a local MCP server for coding agents. `Freemium · open source (GPL-3.0) · local (API key) · MCP · 2.0k stars · checked 2026-12-24`.
 
 ## Make vectors and motion
 
@@ -239,6 +244,8 @@ Screenshots, accessibility checks and user flows, so an agent can verify its own
 | shadcn/ui MCP server        | mcp-server     | local             | Free     | proprietary (SaaS)                                   |
 | Canva MCP server            | mcp-server     | see docs          | Freemium | proprietary (SaaS)                                   |
 | Crossfade                   | plugin         | local             | Paid     | proprietary                                          |
+| Figma Console MCP           | mcp-server     | local             | Free     | MIT                                                  |
+| Figwright                   | mcp-server     | local             | Free     | MIT                                                  |
 
 ## Stack recipes
 

@@ -1530,6 +1530,58 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: https://crossfade.company
   description: Figma plugin plus a local MCP bridge so coding agents read the current selection and build real layers in the open file, with no API call limits.
+- slug: figma-console-mcp
+  name: Figma Console MCP
+  url: https://github.com/southleft/figma-console-mcp
+  job: connect-agents-to-design-files
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: southleft/figma-console-mcp
+  stars: 3659
+  last_push: '2026-12-23'
+  price_source: https://github.com/southleft/figma-console-mcp
+  description: Two-way MCP server for Figma that reads and writes design system tokens, variables and components and runs design-code parity and accessibility checks.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: figwright
+  name: Figwright
+  url: https://github.com/awdr74100/figwright
+  job: connect-agents-to-design-files
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: awdr74100/figwright
+  stars: 1804
+  last_push: '2026-12-23'
+  price_source: https://github.com/awdr74100/figwright
+  description: Two-way Figma MCP server paired with a Figma plugin over a local WebSocket relay so coding agents can read designs and push layouts without a Dev Mode seat.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: github-replica
   name: Replica
   url: https://github.com/github/replica
@@ -2904,6 +2956,32 @@ tools:
   last_checked: '2026-12-23'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: refero-styles
+  name: Refero Styles
+  url: https://styles.refero.design/
+  job: teach-agents-taste
+  kind: spec-collection
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan ($0/month); Pro $10/month ($120 billed annually, includes Refero MCP and Refero Skill); Team $12/seat/month ($140 billed annually)
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://refero.design/pricing
+  description: Library of 2,000+ website design systems exported as DESIGN.md files with colors, typography, spacing and components, plus an MCP server and agent skill.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: quant-ux
   name: Quant-UX
   url: https://www.quant-ux.com
@@ -3177,6 +3255,29 @@ tools:
   archived: false
   link_status: 200
   last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: playyy
+  name: Playyy
+  url: https://playyy.ai/
+  job: design-with-agents
+  kind: app
+  mcp_server: no-evidence
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan (25 bonus credits/day, up to 2K, non-commercial); paid from $18/month Basic ($9 first month), $48/month Pro, or $98/month Mega
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://playyy.ai/pricing
+  description: Cloud AI design canvas that generates editable layered graphics, slide decks and websites from prompts, brand URLs or office documents.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-24'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: blender-lab-mcp
@@ -3550,6 +3651,32 @@ tools:
   archived: false
   link_status: 200
   last_checked: '2026-12-23'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: scenario-for-blender
+  name: Scenario for Blender
+  url: https://github.com/scenario-labs/blender-plugin
+  job: make-3d
+  kind: plugin
+  mcp_server: 'yes'
+  runs: local (API key)
+  price_model: freemium
+  price_checked: true
+  price_note: GPL-3.0 extension; Scenario API has a free tier (50 daily credits, card required, non-commercial) and paid plans from $15/month Starter, $45/month Pro, $75/month
+  licence: GPL-3.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: scenario-labs/blender-plugin
+  stars: 2041
+  last_push: '2026-12-23'
+  price_source: https://www.scenario.com/pricing
+  description: Blender 5.0+ extension for generating AI 3D meshes, PBR materials, images and video inside the viewport, with a local MCP server for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-24'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: animejs-editor
