@@ -1678,6 +1678,31 @@ tools:
   last_checked: '2026-12-09'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: design-os-brand
+  name: 'DESIGN:OS Brand'
+  url: https://github.com/jangtrinh/design-os-brand
+  job: stay-on-system
+  kind: cli-and-skills
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_note: FREE · source-available (PolyForm Shield)
+  price_checked: true
+  licence: PolyForm-Shield-1.0.0 (read from LICENSE)
+  licence_class: source-available
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: jangtrinh/design-os-brand
+  stars: 3
+  last_push: '2026-12-24'
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: true
+  tested_by_maintainer: unconfirmed
+  description: 'Brand identity CLI, agent skill and local MCP server that take a brief to a logo, label and box, check print, Vietnamese type and food labels, and write design tokens.'
+  price_source: public repo and its licence file
 - slug: hydrilla
   name: Hydrilla
   url: https://www.hydrilla.ai

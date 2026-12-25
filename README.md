@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-114 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+115 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -121,6 +121,7 @@ Components, tokens and docs that keep generated UI on-brand.
 - [Wideset](https://wideset.co) - Open-source React design system with 53 components, tokens and a matching Figma library, plus Markdown docs, llms.txt and agent skills that tell coding agents which component fits. `Freemium · open source (Apache-2.0) · local · 12 stars · checked 2026-12-04`.
 - [OpenDesigner](https://opendesigner.dev) - Plugin for Claude Code, Codex, Cursor and ChatGPT that turns a few answers into a design system with tokens and DESIGN.md, then audits the running app's screens against it. `Free · open source (MIT (code), CC BY 4.0 (docs)) · local · 230 stars · checked 2026-12-07`.
 - [designlang](https://www.designlang.app) - Command-line tool that reads a live website's design system into tokens, Tailwind, shadcn and Figma variables, scores generic AI-made design, and serves the result to agents over MCP. `Free · open source (MIT) · local · MCP · 5.3k stars · checked 2026-12-09`.
+- [DESIGN:OS Brand](https://github.com/jangtrinh/design-os-brand) - Brand identity CLI, agent skill and local MCP server that take a brief to a logo, label and box, check print, Vietnamese type and food labels, and write design tokens. Disclosure: made by the maintainer of this list. `FREE · source-available (PolyForm Shield) · local · MCP · 3 stars · checked 2026-12-25`.
 
 ## Turn designs into code
 
