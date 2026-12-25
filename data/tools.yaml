@@ -1679,7 +1679,7 @@ tools:
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: design-os-brand
-  name: 'DESIGN:OS Brand'
+  name: DESIGN:OS Brand
   url: https://github.com/jangtrinh/design-os-brand
   job: stay-on-system
   kind: cli-and-skills
@@ -1701,7 +1701,7 @@ tools:
   last_checked: '2026-12-25'
   maintainer_entry: true
   tested_by_maintainer: unconfirmed
-  description: 'Brand identity CLI, agent skill and local MCP server that take a brief to a logo, label and box, check print, Vietnamese type and food labels, and write design tokens.'
+  description: Brand identity CLI, agent skill and local MCP server that take a brief to a logo, label and box, check print, Vietnamese type and food labels, and write design tokens.
   price_source: public repo and its licence file
 - slug: hydrilla
   name: Hydrilla
