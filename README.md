@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-154 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+159 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -91,6 +91,7 @@ MCP servers and bridges that let Claude Code, Codex, Cursor and other agents rea
 - [Crossfade](https://crossfade.company) - Figma plugin plus a local MCP bridge so coding agents read the current selection and build real layers in the open file, with no API call limits. `Paid · proprietary · local · MCP · checked 2026-11-24`.
 - [Figma Console MCP](https://github.com/southleft/figma-console-mcp) - Two-way MCP server for Figma that reads and writes design system tokens, variables and components and runs design-code parity and accessibility checks. `Free · open source (MIT) · local · MCP · 3.7k stars · checked 2026-12-24`.
 - [Figwright](https://github.com/awdr74100/figwright) - Two-way Figma MCP server paired with a Figma plugin over a local WebSocket relay so coding agents can read designs and push layouts without a Dev Mode seat. `Free · open source (MIT) · local · MCP · 1.8k stars · checked 2026-12-24`.
+- [Figma MCP Bridge](https://github.com/gethopp/figma-mcp-bridge) - Figma desktop plugin and local MCP server that streams live multi-file document data to AI coding tools without hitting REST API rate limits. `Free · open source (MIT) · local · MCP · 1.1k stars · checked 2026-12-25`.
 
 ## Teach agents taste
 
@@ -116,6 +117,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [Dashboard Design](https://github.com/abdiraimov-otabek/dashboard-design-skill) - Agent skill for designing, building and screenshot-auditing data dashboards in React with Tailwind v4 and SwiftUI with Swift Charts. `Free · open source (MIT) · local · 1.6k stars · checked 2026-12-22`.
 - [MengTo Agent Skills](https://github.com/MengTo/Skills) - Open-source SKILL.md collection for landing pages, interactive UI effects, 3D web scenes and games for Codex, Claude Code and Cursor. `Free · open source (MIT) · local · 13.2k stars · checked 2026-12-23`.
 - [Refero Styles](https://styles.refero.design/) - Library of 2,000+ website design systems exported as DESIGN.md files with colors, typography, spacing and components, plus an MCP server and agent skill. `Freemium · proprietary · cloud · MCP · checked 2026-12-24`.
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Agent skill pack for frontend art direction, style guides, reference images and local browser checks for coding agents. `Free · open source (MIT) · local · 133.3k stars · checked 2026-12-25`.
 
 ## Keep output on your design system
 
@@ -134,6 +136,8 @@ Components, tokens and docs that keep generated UI on-brand.
 - [OpenDesigner](https://opendesigner.dev) - Plugin for Claude Code, Codex, Cursor and ChatGPT that turns a few answers into a design system with tokens and DESIGN.md, then audits the running app's screens against it. `Free · open source (MIT (code), CC BY 4.0 (docs)) · local · 230 stars · checked 2026-12-07`.
 - [designlang](https://www.designlang.app) - Command-line tool that reads a live website's design system into tokens, Tailwind, shadcn and Figma variables, scores generic AI-made design, and serves the result to agents over MCP. `Free · open source (MIT) · local · MCP · 5.3k stars · checked 2026-12-09`.
 - [UINice](https://uinice.com) - Directory of UI kits and a paid library of 110 design systems that a coding agent downloads and applies to existing pages from one prompt, with an MCP server for finding kits in the editor. `Freemium · proprietary · cloud · MCP · checked 2026-12-11`.
+- [Better Design](https://better-design.com/) - MCP server and agent skill that supplies coding agents with design systems, UI and UX guidance, icons and GitHub pull request design reviews. `Freemium · open source (MIT) · local (API key) · MCP · 639 stars · checked 2026-12-25`.
+- [Tone UI](https://tonenote.chendahuang.com/) - Offline-first design system with an agent skill, zero-dependency CLI, modular token slices and indexed DESIGN.md for React and shadcn projects. `Free · open source (MIT) · local · 380 stars · checked 2026-12-25`.
 
 ## Turn designs into code
 
@@ -179,6 +183,7 @@ Generate, edit and check 3D assets with models and agents.
 - [blender-anything](https://github.com/TiElixir/blender-anything) - Claude Code plugin and skill that reconstructs an editable real-scale Blender scene from phone video, measuring dimensions and labeling estimated geometry. `Free · open source (MIT) · local · 1.9k stars · checked 2026-12-22`.
 - [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - Agent skill that turns a portrait into an editable 3D head in Blender with expression sheets, face fitting, shape keys and modeled mouth geometry. `Free · open source (MIT) · local · 407 stars · checked 2026-12-23`.
 - [Scenario for Blender](https://github.com/scenario-labs/blender-plugin) - Blender 5.0+ extension for generating AI 3D meshes, PBR materials, images and video inside the viewport, with a local MCP server for coding agents. `Freemium · open source (GPL-3.0) · local (API key) · MCP · 2.0k stars · checked 2026-12-24`.
+- [SculptForge](https://sculptforge.app/) - Open-source desktop 3D sculpting app with built-in text-to-3D and image-to-3D generation, remeshing, OpenUSD and glTF export and an MCP server. `Free · open source (GPL-3.0) · local · MCP · 919 stars · checked 2026-12-25`.
 
 ## Make vectors and motion
 
@@ -246,6 +251,7 @@ Screenshots, accessibility checks and user flows, so an agent can verify its own
 | Crossfade                   | plugin         | local             | Paid     | proprietary                                          |
 | Figma Console MCP           | mcp-server     | local             | Free     | MIT                                                  |
 | Figwright                   | mcp-server     | local             | Free     | MIT                                                  |
+| Figma MCP Bridge            | mcp-server     | local             | Free     | MIT                                                  |
 
 ## Stack recipes
 

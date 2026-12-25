@@ -1582,6 +1582,30 @@ tools:
   last_checked: '2026-12-24'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: figma-mcp-bridge
+  name: Figma MCP Bridge
+  url: https://github.com/gethopp/figma-mcp-bridge
+  job: connect-agents-to-design-files
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Cursor
+  repo: gethopp/figma-mcp-bridge
+  stars: 1065
+  last_push: '2026-12-21'
+  price_source: https://github.com/gethopp/figma-mcp-bridge
+  description: Figma desktop plugin and local MCP server that streams live multi-file document data to AI coding tools without hitting REST API rate limits.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: github-replica
   name: Replica
   url: https://github.com/github/replica
@@ -2982,6 +3006,31 @@ tools:
   last_checked: '2026-12-24'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: taste-skill
+  name: Taste Skill
+  url: https://github.com/Leonxlnx/taste-skill
+  job: teach-agents-taste
+  kind: agent-skills
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: Leonxlnx/taste-skill
+  stars: 133300
+  last_push: '2026-12-25'
+  price_source: https://github.com/Leonxlnx/taste-skill
+  description: Agent skill pack for frontend art direction, style guides, reference images and local browser checks for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: quant-ux
   name: Quant-UX
   url: https://www.quant-ux.com
@@ -3126,6 +3175,58 @@ tools:
   archived: false
   link_status: 200
   last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: better-design
+  name: Better Design
+  url: https://better-design.com/
+  job: stay-on-system
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local (API key)
+  price_model: freemium
+  price_checked: true
+  price_note: Free Limited plan ($0 forever, 300 tool calls/month); Pro $24/month after 7-day trial; custom Agency & Enterprise
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Codex
+  - Claude Code
+  - Cursor
+  repo: marvkr/better-design
+  stars: 639
+  last_push: '2026-12-09'
+  price_source: https://better-design.com/pricing
+  description: MCP server and agent skill that supplies coding agents with design systems, UI and UX guidance, icons and GitHub pull request design reviews.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: tone-ui
+  name: Tone UI
+  url: https://tonenote.chendahuang.com/
+  job: stay-on-system
+  kind: design-system
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: realchendahuang/tonenote
+  stars: 380
+  last_push: '2026-12-20'
+  price_source: https://github.com/realchendahuang/tonenote
+  description: Offline-first design system with an agent skill, zero-dependency CLI, modular token slices and indexed DESIGN.md for React and shadcn projects.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: feima-design
@@ -3677,6 +3778,29 @@ tools:
   archived: false
   link_status: 200
   last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: sculptforge
+  name: SculptForge
+  url: https://sculptforge.app/
+  job: make-3d
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (GPL-3.0) desktop app, free; optional Member ($5/month or $48/year) and Studio support plans
+  licence: GPL-3.0
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: islandmed/SculptForge
+  stars: 919
+  last_push: '2026-12-25'
+  price_source: https://github.com/islandmed/SculptForge
+  description: Open-source desktop 3D sculpting app with built-in text-to-3D and image-to-3D generation, remeshing, OpenUSD and glTF export and an MCP server.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
 - slug: animejs-editor
