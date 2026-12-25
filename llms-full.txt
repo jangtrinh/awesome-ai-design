@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 114 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 159 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -29,6 +29,8 @@ A2UI (https://a2ui.org): Open-source generative UI protocol and renderers that l
 Linen (https://linen.ai): UI generator that learns a product's colours, fonts, spacing and components from uploaded screenshots and returns nine design options per prompt. It is paid and proprietary. Runs: cloud. Link checked 2026-11-25.
 
 Miles (https://bymiles.ai): WordPress design agent, acquired by Automattic, that turns a brief, brand assets or an existing site into an editable WordPress block theme. It is freemium and proprietary. Runs: cloud. Link checked 2026-12-10.
+
+Feima Design (https://github.com/feimacode/open-design-agent-kit): Plugin and MCP server that brings Open Design's skills, templates and brand design systems into coding agents, which then build decks, landing pages and prototypes as repo files. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-11.
 
 ## Design with an agent on the canvas
 
@@ -66,6 +68,16 @@ OpenPencil (ZSeven) (https://op.zseven.tech): Open-source vector design tool whe
 
 Quant-UX (https://www.quant-ux.com): Open-source prototyping and user-testing tool whose AI agent adds screens to the canvas from a text description using the project's design tokens, with an MCP server for AI tools. It is free and open source under GPL-3.0. Runs: cloud or self-hosted. It is an MCP server or ships one. Link checked 2026-12-10.
 
+OJO (https://ojo.art): Design agent team workspace that turns ideas or PRDs into wireframes, editable UI and interactive prototypes on a canvas, led by a design-director agent that learns the user's design language. It is freemium and proprietary. Runs: cloud. Link checked 2026-12-11.
+
+Ivy by FLORA (https://flora.ai/ivy): FLORA's Mac desktop assistant that works inside Figma, Photoshop, Blender and After Effects from plain-language requests, with each change on its own layer; FLORA MCP connects other agents to its canvases. It is freemium and proprietary. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-14.
+
+Elyx (https://elyx.design): Desktop design canvas for macOS, Windows and Linux where designs are plain-text .elyx files kept with the code; built-in agents and Claude Code or Codex edit them through the elyx CLI and agent skills. It is freemium and licensed per component. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-21.
+
+Lukis (https://lukis.io): Open-source browser design editor (Rust and WebAssembly) for posters, icon packs and bilingual campaigns, with versioning, design checks and MCP connections that let Claude Code or Codex propose edits you approve. It is free and open source under AGPL-3.0-only. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-21.
+
+Playyy (https://playyy.ai/): Cloud AI design canvas that generates editable layered graphics, slide decks and websites from prompts, brand URLs or office documents. It is freemium and proprietary. Runs: cloud. Link checked 2026-12-24.
+
 ## Connect agents to design files
 
 MCP servers and bridges that let Claude Code, Codex, Cursor and other agents read and write design files.
@@ -87,6 +99,12 @@ shadcn/ui MCP server (https://ui.shadcn.com/docs/mcp): Lets agents browse, searc
 Canva MCP server (https://www.canva.dev/docs/connect/canva-mcp-server-setup/): Official Canva MCP server for creating and editing Canva designs from AI assistants. It is freemium and proprietary. Runs: see docs. It is an MCP server or ships one. Link checked 2026-11-10.
 
 Crossfade (https://crossfade.company): Figma plugin plus a local MCP bridge so coding agents read the current selection and build real layers in the open file, with no API call limits. It is paid and proprietary. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-11-24.
+
+Figma Console MCP (https://github.com/southleft/figma-console-mcp): Two-way MCP server for Figma that reads and writes design system tokens, variables and components and runs design-code parity and accessibility checks. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-24.
+
+Figwright (https://github.com/awdr74100/figwright): Two-way Figma MCP server paired with a Figma plugin over a local WebSocket relay so coding agents can read designs and push layouts without a Dev Mode seat. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-24.
+
+Figma MCP Bridge (https://github.com/gethopp/figma-mcp-bridge): Figma desktop plugin and local MCP server that streams live multi-file document data to AI coding tools without hitting REST API rate limits. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Cursor. Link checked 2026-12-25.
 
 ## Teach agents taste
 
@@ -124,6 +142,16 @@ Humane Agentic Design (https://humane.salient.community): 21 agent skills for a 
 
 ui taste (https://www.uitaste.dev): Claude Code skill with a library of captured screens from well-designed products, the tokens measured on each page, a reference search and a review of what the agent renders against signs of generated UI. It is free and open source under MIT. Runs: local. Its docs name Claude Code. Link checked 2026-12-07.
 
+design-dna (https://github.com/zanwei/design-dna): Agent skill that turns reference screenshots, images or URLs into a Design DNA JSON of tokens, qualitative style and visual effects, then builds new UI from that profile and your content. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Cursor. Link checked 2026-12-14.
+
+Dashboard Design (https://github.com/abdiraimov-otabek/dashboard-design-skill): Agent skill for designing, building and screenshot-auditing data dashboards in React with Tailwind v4 and SwiftUI with Swift Charts. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-22.
+
+MengTo Agent Skills (https://github.com/MengTo/Skills): Open-source SKILL.md collection for landing pages, interactive UI effects, 3D web scenes and games for Codex, Claude Code and Cursor. It is free and open source under MIT. Runs: local. Its docs name Codex, Claude Code, Cursor. Link checked 2026-12-23.
+
+Refero Styles (https://styles.refero.design/): Library of 2,000+ website design systems exported as DESIGN.md files with colors, typography, spacing and components, plus an MCP server and agent skill. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-24.
+
+Taste Skill (https://github.com/Leonxlnx/taste-skill): Agent skill pack for frontend art direction, style guides, reference images and local browser checks for coding agents. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-25.
+
 ## Keep output on your design system
 
 Components, tokens and docs that keep generated UI on-brand.
@@ -152,6 +180,12 @@ OpenDesigner (https://opendesigner.dev): Plugin for Claude Code, Codex, Cursor a
 
 designlang (https://www.designlang.app): Command-line tool that reads a live website's design system into tokens, Tailwind, shadcn and Figma variables, scores generic AI-made design, and serves the result to agents over MCP. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor. Link checked 2026-12-09.
 
+UINice (https://uinice.com): Directory of UI kits and a paid library of 110 design systems that a coding agent downloads and applies to existing pages from one prompt, with an MCP server for finding kits in the editor. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-11.
+
+Better Design (https://better-design.com/): MCP server and agent skill that supplies coding agents with design systems, UI and UX guidance, icons and GitHub pull request design reviews. It is freemium and open source under MIT. Runs: local (API key). It is an MCP server or ships one. Its docs name Codex, Claude Code, Cursor. Link checked 2026-12-25.
+
+Tone UI (https://tonenote.chendahuang.com/): Offline-first design system with an agent skill, zero-dependency CLI, modular token slices and indexed DESIGN.md for React and shadcn projects. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-25.
+
 ## Turn designs into code
 
 Convert a finished design into production front-end code.
@@ -163,6 +197,8 @@ Anima (https://www.animaapp.com): Converts design files into React, HTML and Vue
 Locofy (https://www.locofy.ai): Turns designs into front-end code for React, Next.js, React Native and more. It is of unverified price and proprietary. Runs: cloud. Link checked 2026-11-10.
 
 Builder.io Visual Copilot (https://www.builder.io/figma-to-code): Converts design files to code in your framework and maps them to your components. It is freemium and proprietary. Runs: cloud. Its docs name Cursor. Link checked 2026-11-10.
+
+Tempo (https://www.tempo.new/): Desktop app with a canvas where each frame is a live React route or component from your codebase; edits on the canvas, or by Claude or Codex, are written back to the source files. It is freemium and proprietary. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-17.
 
 ## Make 3D with agents
 
@@ -199,6 +235,36 @@ img2threejs (https://github.com/img2threejs/img2threejs): Agent skill that rebui
 Crucible (https://crucible.codepawl.com): Realtime 3D engine for the web with an MCP server, so agents set up geometry, lighting, checks and exports from a scene recipe. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-03.
 
 Sculta (https://github.com/wrong-nebula/sculta): Headless 3D modeling engine in Rust for agents, with a declarative pipe language, boolean operations, a built-in preview renderer, GLB, STEP and 3MF export, a CLI and an MCP server. It is free and open source under GPL-3.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-09.
+
+Rust Blender MCP (https://github.com/EL4CTEO/rust-blender-mcp): Blender MCP server written in Rust with 21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, where each change is one undo step with rollback on failure. It is free and open source under Apache-2.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code. Link checked 2026-12-11.
+
+Baku (https://github.com/anomalyco/baku): Headless Blender for agents with a CLI, an MCP server and a skill; agents edit scenes in Psychoscript, a confined JavaScript version of the bpy API, with snapshots, exact rollback and isolated render workers. It is free and open source under GPL-3.0-or-later. Runs: local. It is an MCP server or ships one. Link checked 2026-12-14.
+
+Blender MCP (Blender Lab) (https://www.blender.org/lab/mcp-server/): Blender's own MCP server from Blender Lab, with a Blender add-on, that lets an MCP client inspect and edit a running Blender scene through the Python API and bundled manual and API docs. It is free and open source under GPL-3.0-or-later. Runs: local. It is an MCP server or ships one. Link checked 2026-12-15.
+
+GeoMeshy (https://github.com/LucasLuchetta/GeoMeshy): Rust engine where agents write 3D models as code in a declarative language or Rhai, with CPU renders, geometry checks, GLB/OBJ/STL export and an MCP server; no GPU or Blender needed. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Link checked 2026-12-15.
+
+Unrender (https://github.com/chingswy/unrender): Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-15.
+
+dream-loop (https://github.com/achimala/dream-loop): Agent skill that generates a target screenshot, builds a 3D scene or app toward it (optionally in Blender) and has a separate critic agent compare the result to the target until it matches. It is free and open source under MIT. Runs: local. Its docs name Codex. Link checked 2026-12-16.
+
+Oda (https://overthe.xyz/): 3D world builder where a connected coding agent writes three.js scenes in TypeScript, can script Blender headlessly for models, checks its output from screenshots and publishes the world to a shared web feed. It is of unverified price and of unclear licence. Runs: cloud or local. Its docs name Claude Code, Codex. Link checked 2026-12-17.
+
+Greenware (https://greenware.dev): Python toolkit for building revisable 3D game assets and scenes from code, with a CLI, a local MCP server and agent skills, exporting glTF bundles. It is free and licensed per component. Runs: local. It is an MCP server or ships one. Its docs name Codex, Claude Code, Cursor. Link checked 2026-12-21.
+
+viczx-sculpt (https://github.com/viczx1/viczx-sculpt): Text-to-3D modelling engine in Rust for AI agents that turns scripts into textured, rigged glTF models, with a CLI and an MCP server, no GPU or Blender required. It is free and open source under GPL-3.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-21.
+
+Blender Skills (https://blender-skills.vercel.app): Pack of 95 Blender skills for modeling, sculpting, materials, lighting, rigging and game-engine export, with Blender MCP setup for Claude Code, Cursor, Codex and Kiro. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-22.
+
+Bob (https://github.com/Bndrwe/bob): Single-binary 3D modeling, lighting and path-tracing engine built for AI agents with a CLI and MCP server that checks scripts and exports files editable in Blender. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-22.
+
+blender-anything (https://github.com/TiElixir/blender-anything): Claude Code plugin and skill that reconstructs an editable real-scale Blender scene from phone video, measuring dimensions and labeling estimated geometry. It is free and open source under MIT. Runs: local. Its docs name Claude Code. Link checked 2026-12-22.
+
+Anyone3D (https://github.com/CharlieDreemur/Anyone3D): Agent skill that turns a portrait into an editable 3D head in Blender with expression sheets, face fitting, shape keys and modeled mouth geometry. It is free and open source under MIT. Runs: local. Its docs name Codex. Link checked 2026-12-23.
+
+Scenario for Blender (https://github.com/scenario-labs/blender-plugin): Blender 5.0+ extension for generating AI 3D meshes, PBR materials, images and video inside the viewport, with a local MCP server for coding agents. It is freemium and open source under GPL-3.0. Runs: local (API key). It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-24.
+
+SculptForge (https://sculptforge.app/): Open-source desktop 3D sculpting app with built-in text-to-3D and image-to-3D generation, remeshing, OpenUSD and glTF export and an MCP server. It is free and open source under GPL-3.0. Runs: local. It is an MCP server or ships one. Link checked 2026-12-25.
 
 ## Make vectors and motion
 
@@ -252,6 +318,26 @@ Scrolltide AI Studio (https://github.com/scrolltide/ai-studio-skill): Claude ski
 
 Ultramock (https://www.ultramock.io): Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-07.
 
+Popcons (https://popcons.dev): Library of 800+ animated icons and 600+ React components that agents search and install through a CLI or hosted MCP server, with an icon designer skill and validate and export tools for new icons. It is paid and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-14.
+
+Archify (https://github.com/tt-a1i/archify): Agent skill that turns an idea, plan or codebase into an interactive, self-contained HTML diagram in 10 types, from architecture maps and sequence diagrams to ERDs and timelines, validated from typed JSON. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-14.
+
+motionmaxxing (https://github.com/Tejashmakwana/motionmaxxing): Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code. Link checked 2026-12-15.
+
+QuiverAI (https://quiver.ai): Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-16.
+
+Anime.js Editor (https://animejs.com/editor): Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files. It is free and proprietary. Runs: local. Link checked 2026-12-17.
+
+svgdiagram (https://svgdiagram.ai): Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor. It is freemium and open source under AGPL-3.0 with output grant for generated diagrams. Runs: local or hosted. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-21.
+
+vork (https://vork.world): Code-driven 2D motion graphics, 3D and VFX rendering engine written in Rust on Vulkan and Metal for coding agents. It is free and open source under MIT OR Apache-2.0. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-22.
+
+MotionUIKit (https://motionuikit.io/): Animated UI component, section, background and template library for React, Next.js, Astro and HTML, installable by AI agents via CLI or remote MCP server. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-23.
+
+Next AI Draw.io (https://next-ai-drawio.jiang.jp/): AI diagramming web app, desktop app and MCP server that draws and edits live draw.io canvases with version history and .drawio, PNG and SVG export. It is free and open source under Apache-2.0. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-23.
+
+Icon Design (https://github.com/Jaksenc/icon-design): Agent skill for matching existing app icons, auditing SVG folders and drawing custom product icon sets with UI-size light and dark checks. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-23.
+
 ## Check what agents built
 
 Screenshots, accessibility checks and user flows, so an agent can verify its own output.
@@ -265,3 +351,7 @@ axe-core (https://github.com/dequelabs/axe-core): Accessibility testing engine t
 DESIGN:OS code2flow (https://github.com/jangtrinh/design-os-code2flow): Turns a Next.js codebase into a user-flow canvas with real screenshots per screen and code-evidenced transitions, 100% local. It is free and source-available under PolyForm Shield. Runs: local. Its docs name Claude Code, Codex, Cursor. Made by the maintainer of Awesome AI Design. Link checked 2026-11-10.
 
 Rounds (https://github.com/krispuckett/rounds): Local canvas for macOS that collects the screens and pages from every Claude Code session; notes pinned on a screen go back to the session that made it. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code. Link checked 2026-11-24.
+
+Agentation (https://www.agentation.com): In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and resolve the notes. It is free and source-available under PolyForm Shield 1.0.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-11.
+
+Sunzu (https://sunzu.com): Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request. It is paid and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor. Link checked 2026-12-15.
