@@ -2773,6 +2773,27 @@ tools:
   last_checked: '2026-12-07'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: refto
+  name: Refto
+  url: https://refto.one/app/docs/for-agents
+  job: teach-agents-taste
+  kind: app
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: paid
+  price_checked: false
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-26'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+  description: Mac app that keeps design references, from images and videos to web pages, in a local library. Its built-in MCP server lets agents search that library and, if allowed, tag items or edit images.
 - slug: quant-ux
   name: Quant-UX
   url: https://www.quant-ux.com

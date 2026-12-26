@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 114 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 115 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -123,6 +123,8 @@ unslop-anything (https://github.com/erkamyaman/unslop-anything): Agent skill wit
 Humane Agentic Design (https://humane.salient.community): 21 agent skills for a product design method: framing the job, prototyping, design tokens, contrast and typography checks, UX writing, and heuristic review with recorded evidence. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-04.
 
 ui taste (https://www.uitaste.dev): Claude Code skill with a library of captured screens from well-designed products, the tokens measured on each page, a reference search and a review of what the agent renders against signs of generated UI. It is free and open source under MIT. Runs: local. Its docs name Claude Code. Link checked 2026-12-07.
+
+Refto (https://refto.one/app/docs/for-agents): Mac app that keeps design references, from images and videos to web pages, in a local library. Its built-in MCP server lets agents search that library and, if allowed, tag items or edit images. It is paid and proprietary. Runs: local. Link checked 2026-12-26.
 
 ## Keep output on your design system
 
