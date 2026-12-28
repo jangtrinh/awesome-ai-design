@@ -3954,3 +3954,126 @@ tools:
   last_checked: '2026-12-23'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: solidcraft
+  name: SolidCraft
+  url: https://solidcraft.io/
+  job: make-3d
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT OR Apache-2.0), free on Windows, macOS, Linux and web
+  licence: MIT OR Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: tangency-labs/solidcraft
+  stars: 23228
+  last_push: '2026-12-28'
+  price_source: https://solidcraft.io/
+  description: Open-source parametric 3D CAD app in Rust with sketches, assemblies, STEP export and an MCP server that lets an agent build and measure features.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: canvas4agents
+  name: canvas4agents
+  url: https://canvas4agents.dev/
+  job: design-with-agents
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open-source core (MIT) and local Studio are free; hosted Cloud is in early access
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: joao-cabral/canvas4agents
+  stars: 1
+  last_push: '2026-12-28'
+  price_source: https://canvas4agents.dev/
+  description: Local MCP server and Studio where an agent creates pages and components as artboards that you edit, sketch on and comment in alongside it.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: arego
+  name: Arego
+  url: https://arego.design/
+  job: design-with-agents
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local (optional cloud sync)
+  price_model: freemium
+  price_checked: true
+  price_note: Free $0 forever (unlimited local files and local MCP calls, sync up to 3 files); Pro $20/seat/month or $18 billed annually
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://arego.design/pricing
+  description: Rust design canvas that renders HTML and CSS on the GPU, with a local MCP server and export to HTML, React, PNG and PDF.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: dembrandt-skills
+  name: Dembrandt Skills
+  url: https://www.dembrandt.com/skills
+  job: teach-agents-taste
+  kind: agent-skills
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: dembrandt/dembrandt-skills
+  stars: 269
+  last_push: '2026-12-27'
+  price_source: https://github.com/dembrandt/dembrandt-skills
+  description: Agent skills with UX and design-system rules, such as when to use a drawer or which colours fail contrast; the Claude Code plugin also registers the Dembrandt MCP server.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: story-ui
+  name: Story UI
+  url: https://github.com/southleft/story-ui
+  job: stay-on-system
+  kind: plugin-and-cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT); bring your own LLM provider key
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: southleft/story-ui
+  stars: 249
+  last_push: '2026-12-23'
+  price_source: https://github.com/southleft/story-ui
+  description: Storybook workspace that writes real stories from a text description using your own design system components, with an MCP mode.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed

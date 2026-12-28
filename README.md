@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-159 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+164 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -75,6 +75,8 @@ Design editors where a person and an agent work on the same file.
 - [Elyx](https://elyx.design) - Desktop design canvas for macOS, Windows and Linux where designs are plain-text .elyx files kept with the code; built-in agents and Claude Code or Codex edit them through the elyx CLI and agent skills. `Freemium · licence varies · local · 37 stars · checked 2026-12-21`.
 - [Lukis](https://lukis.io) - Open-source browser design editor (Rust and WebAssembly) for posters, icon packs and bilingual campaigns, with versioning, design checks and MCP connections that let Claude Code or Codex propose edits you approve. `Free · open source (AGPL-3.0-only) · local · MCP · 33 stars · checked 2026-12-21`.
 - [Playyy](https://playyy.ai/) - Cloud AI design canvas that generates editable layered graphics, slide decks and websites from prompts, brand URLs or office documents. `Freemium · proprietary · cloud · checked 2026-12-24`.
+- [canvas4agents](https://canvas4agents.dev/) - Local MCP server and Studio where an agent creates pages and components as artboards that you edit, sketch on and comment in alongside it. `Free · open source (MIT) · local · MCP · 1 stars · checked 2026-12-28`.
+- [Arego](https://arego.design/) - Rust design canvas that renders HTML and CSS on the GPU, with a local MCP server and export to HTML, React, PNG and PDF. `Freemium · proprietary · local (optional cloud sync) · MCP · checked 2026-12-28`.
 
 ## Connect agents to design files
 
@@ -118,6 +120,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [MengTo Agent Skills](https://github.com/MengTo/Skills) - Open-source SKILL.md collection for landing pages, interactive UI effects, 3D web scenes and games for Codex, Claude Code and Cursor. `Free · open source (MIT) · local · 13.2k stars · checked 2026-12-23`.
 - [Refero Styles](https://styles.refero.design/) - Library of 2,000+ website design systems exported as DESIGN.md files with colors, typography, spacing and components, plus an MCP server and agent skill. `Freemium · proprietary · cloud · MCP · checked 2026-12-24`.
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Agent skill pack for frontend art direction, style guides, reference images and local browser checks for coding agents. `Free · open source (MIT) · local · 133.3k stars · checked 2026-12-25`.
+- [Dembrandt Skills](https://www.dembrandt.com/skills) - Agent skills with UX and design-system rules, such as when to use a drawer or which colours fail contrast; the Claude Code plugin also registers the Dembrandt MCP server. `Free · open source (MIT) · local · MCP · 269 stars · checked 2026-12-28`.
 
 ## Keep output on your design system
 
@@ -138,6 +141,7 @@ Components, tokens and docs that keep generated UI on-brand.
 - [UINice](https://uinice.com) - Directory of UI kits and a paid library of 110 design systems that a coding agent downloads and applies to existing pages from one prompt, with an MCP server for finding kits in the editor. `Freemium · proprietary · cloud · MCP · checked 2026-12-11`.
 - [Better Design](https://better-design.com/) - MCP server and agent skill that supplies coding agents with design systems, UI and UX guidance, icons and GitHub pull request design reviews. `Freemium · open source (MIT) · local (API key) · MCP · 639 stars · checked 2026-12-25`.
 - [Tone UI](https://tonenote.chendahuang.com/) - Offline-first design system with an agent skill, zero-dependency CLI, modular token slices and indexed DESIGN.md for React and shadcn projects. `Free · open source (MIT) · local · 380 stars · checked 2026-12-25`.
+- [Story UI](https://github.com/southleft/story-ui) - Storybook workspace that writes real stories from a text description using your own design system components, with an MCP mode. `Free · open source (MIT) · local · MCP · 249 stars · checked 2026-12-28`.
 
 ## Turn designs into code
 
@@ -184,6 +188,7 @@ Generate, edit and check 3D assets with models and agents.
 - [Anyone3D](https://github.com/CharlieDreemur/Anyone3D) - Agent skill that turns a portrait into an editable 3D head in Blender with expression sheets, face fitting, shape keys and modeled mouth geometry. `Free · open source (MIT) · local · 407 stars · checked 2026-12-23`.
 - [Scenario for Blender](https://github.com/scenario-labs/blender-plugin) - Blender 5.0+ extension for generating AI 3D meshes, PBR materials, images and video inside the viewport, with a local MCP server for coding agents. `Freemium · open source (GPL-3.0) · local (API key) · MCP · 2.0k stars · checked 2026-12-24`.
 - [SculptForge](https://sculptforge.app/) - Open-source desktop 3D sculpting app with built-in text-to-3D and image-to-3D generation, remeshing, OpenUSD and glTF export and an MCP server. `Free · open source (GPL-3.0) · local · MCP · 919 stars · checked 2026-12-25`.
+- [SolidCraft](https://solidcraft.io/) - Open-source parametric 3D CAD app in Rust with sketches, assemblies, STEP export and an MCP server that lets an agent build and measure features. `Free · open source (MIT OR Apache-2.0) · local · MCP · 23.2k stars · checked 2026-12-28`.
 
 ## Make vectors and motion
 
