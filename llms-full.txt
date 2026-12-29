@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 164 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 169 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -208,6 +208,8 @@ Builder.io Visual Copilot (https://www.builder.io/figma-to-code): Converts desig
 
 Tempo (https://www.tempo.new/): Desktop app with a canvas where each frame is a live React route or component from your codebase; edits on the canvas, or by Claude or Codex, are written back to the source files. It is freemium and proprietary. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-17.
 
+FontAccess MCP (https://www.fontaccess.com/mcp-tools): Remote MCP server that lets agents search the FontAccess font catalog, compare font pairs and generate typography code for CSS, Tailwind and web embeds. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-29.
+
 ## Make 3D with agents
 
 Generate, edit and check 3D assets with models and agents.
@@ -275,6 +277,8 @@ Scenario for Blender (https://github.com/scenario-labs/blender-plugin): Blender 
 SculptForge (https://sculptforge.app/): Open-source desktop 3D sculpting app with built-in text-to-3D and image-to-3D generation, remeshing, OpenUSD and glTF export and an MCP server. It is free and open source under GPL-3.0. Runs: local. It is an MCP server or ships one. Link checked 2026-12-25.
 
 SolidCraft (https://solidcraft.io/): Open-source parametric 3D CAD app in Rust with sketches, assemblies, STEP export and an MCP server that lets an agent build and measure features. It is free and open source under MIT OR Apache-2.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-28.
+
+Physika (https://github.com/voyager-so/physika): Physics engine for AI agents that simulates cloth, rigid bodies, smoke, fire and liquids in Blender or from Python. It is free and open source under MIT OR Apache-2.0 (engine) + GPL-3.0-or-later (Blender add-on). Runs: local. Link checked 2026-12-29.
 
 ## Make vectors and motion
 
@@ -347,6 +351,12 @@ MotionUIKit (https://motionuikit.io/): Animated UI component, section, backgroun
 Next AI Draw.io (https://next-ai-drawio.jiang.jp/): AI diagramming web app, desktop app and MCP server that draws and edits live draw.io canvases with version history and .drawio, PNG and SVG export. It is free and open source under Apache-2.0. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-23.
 
 Icon Design (https://github.com/Jaksenc/icon-design): Agent skill for matching existing app icons, auditing SVG folders and drawing custom product icon sets with UI-size light and dark checks. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-23.
+
+Jatraa (https://github.com/Phantom-Con-Artist/jatraa): Local motion design studio and video editor where an agent builds films through MCP on a timeline that you and the agent can edit, measure and undo. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-29.
+
+unparalleled-motion-design (https://github.com/Phantom-Con-Artist/unparalleled-motion-design): Agent skill for directing motion-graphics videos, with guides, camera moves and transitions, mainly using Remotion, and checks before delivering the film. It is free and open source under MIT. Runs: local. Its docs name Claude Code. Link checked 2026-12-29.
+
+AI Motion Studio (https://github.com/gmidave/ai-motion-studio): Toolkit of agent skills, routing rules, templates and a modular installer that sets up coding agents for motion graphics, 3D, video editing and audio. It is free and open source under MIT (toolkit); upstream tools under their own licences. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-29.
 
 ## Check what agents built
 

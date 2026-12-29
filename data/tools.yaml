@@ -4077,3 +4077,127 @@ tools:
   last_checked: '2026-12-28'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: fontaccess-mcp
+  name: FontAccess MCP
+  url: https://www.fontaccess.com/mcp-tools
+  job: design-to-code
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: FontAccess Open $0 forever; FontAccess+ $9/month or $90/year
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://www.fontaccess.com/#pricing
+  description: Remote MCP server that lets agents search the FontAccess font catalog, compare font pairs and generate typography code for CSS, Tailwind and web embeds.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: jatraa
+  name: Jatraa
+  url: https://github.com/Phantom-Con-Artist/jatraa
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: Phantom-Con-Artist/jatraa
+  stars: 52
+  last_push: '2026-12-25'
+  price_source: https://github.com/Phantom-Con-Artist/jatraa
+  description: Local motion design studio and video editor where an agent builds films through MCP on a timeline that you and the agent can edit, measure and undo.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: unparalleled-motion-design
+  name: unparalleled-motion-design
+  url: https://github.com/Phantom-Con-Artist/unparalleled-motion-design
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan; separate tools such as Remotion have their own licences
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  repo: Phantom-Con-Artist/unparalleled-motion-design
+  stars: 130
+  last_push: '2026-12-20'
+  price_source: https://github.com/Phantom-Con-Artist/unparalleled-motion-design
+  description: Agent skill for directing motion-graphics videos, with guides, camera moves and transitions, mainly using Remotion, and checks before delivering the film.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: physika
+  name: Physika
+  url: https://github.com/voyager-so/physika
+  job: make-3d
+  kind: plugin-and-cli
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Free and open source, no paid plan
+  licence: MIT OR Apache-2.0 (engine) + GPL-3.0-or-later (Blender add-on)
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: voyager-so/physika
+  stars: 823
+  last_push: '2026-12-28'
+  price_source: https://github.com/voyager-so/physika
+  description: Physics engine for AI agents that simulates cloth, rigid bodies, smoke, fire and liquids in Blender or from Python.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: ai-motion-studio
+  name: AI Motion Studio
+  url: https://github.com/gmidave/ai-motion-studio
+  job: make-vectors-and-motion
+  kind: cli-and-skills
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Own scripts, templates, skills and docs free (MIT); separately installed upstream tools have their own licences
+  licence: MIT (toolkit); upstream tools under their own licences
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: gmidave/ai-motion-studio
+  stars: 685
+  last_push: '2026-12-26'
+  price_source: https://github.com/gmidave/ai-motion-studio
+  description: Toolkit of agent skills, routing rules, templates and a modular installer that sets up coding agents for motion graphics, 3D, video editing and audio.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed

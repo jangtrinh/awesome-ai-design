@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-164 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+169 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -152,6 +152,7 @@ Convert a finished design into production front-end code.
 - [Locofy](https://www.locofy.ai) - Turns designs into front-end code for React, Next.js, React Native and more. `Price unverified · proprietary · cloud · checked 2026-11-10`.
 - [Builder.io Visual Copilot](https://www.builder.io/figma-to-code) - Converts design files to code in your framework and maps them to your components. `Freemium · proprietary · cloud · checked 2026-11-10`.
 - [Tempo](https://www.tempo.new/) - Desktop app with a canvas where each frame is a live React route or component from your codebase; edits on the canvas, or by Claude or Codex, are written back to the source files. `Freemium · proprietary · local · MCP · checked 2026-12-17`.
+- [FontAccess MCP](https://www.fontaccess.com/mcp-tools) - Remote MCP server that lets agents search the FontAccess font catalog, compare font pairs and generate typography code for CSS, Tailwind and web embeds. `Freemium · proprietary · cloud · MCP · checked 2026-12-29`.
 
 ## Make 3D with agents
 
@@ -189,6 +190,7 @@ Generate, edit and check 3D assets with models and agents.
 - [Scenario for Blender](https://github.com/scenario-labs/blender-plugin) - Blender 5.0+ extension for generating AI 3D meshes, PBR materials, images and video inside the viewport, with a local MCP server for coding agents. `Freemium · open source (GPL-3.0) · local (API key) · MCP · 2.0k stars · checked 2026-12-24`.
 - [SculptForge](https://sculptforge.app/) - Open-source desktop 3D sculpting app with built-in text-to-3D and image-to-3D generation, remeshing, OpenUSD and glTF export and an MCP server. `Free · open source (GPL-3.0) · local · MCP · 919 stars · checked 2026-12-25`.
 - [SolidCraft](https://solidcraft.io/) - Open-source parametric 3D CAD app in Rust with sketches, assemblies, STEP export and an MCP server that lets an agent build and measure features. `Free · open source (MIT OR Apache-2.0) · local · MCP · 23.2k stars · checked 2026-12-28`.
+- [Physika](https://github.com/voyager-so/physika) - Physics engine for AI agents that simulates cloth, rigid bodies, smoke, fire and liquids in Blender or from Python. `Free · open source (MIT OR Apache-2.0 (engine) + GPL-3.0-or-later (Blender add-on)) · local · 823 stars · checked 2026-12-29`.
 
 ## Make vectors and motion
 
@@ -228,6 +230,9 @@ Vector generation, vectorising and agent-driven animation.
 - [MotionUIKit](https://motionuikit.io/) - Animated UI component, section, background and template library for React, Next.js, Astro and HTML, installable by AI agents via CLI or remote MCP server. `Freemium · proprietary · cloud · MCP · checked 2026-12-23`.
 - [Next AI Draw.io](https://next-ai-drawio.jiang.jp/) - AI diagramming web app, desktop app and MCP server that draws and edits live draw.io canvases with version history and .drawio, PNG and SVG export. `Free · open source (Apache-2.0) · cloud · MCP · 37.7k stars · checked 2026-12-23`.
 - [Icon Design](https://github.com/Jaksenc/icon-design) - Agent skill for matching existing app icons, auditing SVG folders and drawing custom product icon sets with UI-size light and dark checks. `Free · open source (MIT) · local · 1.1k stars · checked 2026-12-23`.
+- [Jatraa](https://github.com/Phantom-Con-Artist/jatraa) - Local motion design studio and video editor where an agent builds films through MCP on a timeline that you and the agent can edit, measure and undo. `Free · open source (MIT) · local · MCP · 52 stars · checked 2026-12-29`.
+- [unparalleled-motion-design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design) - Agent skill for directing motion-graphics videos, with guides, camera moves and transitions, mainly using Remotion, and checks before delivering the film. `Free · open source (MIT) · local · 130 stars · checked 2026-12-29`.
+- [AI Motion Studio](https://github.com/gmidave/ai-motion-studio) - Toolkit of agent skills, routing rules, templates and a modular installer that sets up coding agents for motion graphics, 3D, video editing and audio. `Free · open source (MIT (toolkit); upstream tools under their own licences) · local · 685 stars · checked 2026-12-29`.
 
 ## Check what agents built
 
