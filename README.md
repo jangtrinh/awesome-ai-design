@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-169 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+174 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -77,6 +77,7 @@ Design editors where a person and an agent work on the same file.
 - [Playyy](https://playyy.ai/) - Cloud AI design canvas that generates editable layered graphics, slide decks and websites from prompts, brand URLs or office documents. `Freemium · proprietary · cloud · checked 2026-12-24`.
 - [canvas4agents](https://canvas4agents.dev/) - Local MCP server and Studio where an agent creates pages and components as artboards that you edit, sketch on and comment in alongside it. `Free · open source (MIT) · local · MCP · 1 stars · checked 2026-12-28`.
 - [Arego](https://arego.design/) - Rust design canvas that renders HTML and CSS on the GPU, with a local MCP server and export to HTML, React, PNG and PDF. `Freemium · proprietary · local (optional cloud sync) · MCP · checked 2026-12-28`.
+- [Open Design](https://github.com/nexu-io/open-design) - Local-first workspace where AI agents design websites, prototypes, slides, dashboards and motion videos, with sharing and feedback for teams. `Freemium · open source (Apache-2.0) · local or hosted · 114.0k stars · checked 2026-12-30`.
 
 ## Connect agents to design files
 
@@ -142,6 +143,7 @@ Components, tokens and docs that keep generated UI on-brand.
 - [Better Design](https://better-design.com/) - MCP server and agent skill that supplies coding agents with design systems, UI and UX guidance, icons and GitHub pull request design reviews. `Freemium · open source (MIT) · local (API key) · MCP · 639 stars · checked 2026-12-25`.
 - [Tone UI](https://tonenote.chendahuang.com/) - Offline-first design system with an agent skill, zero-dependency CLI, modular token slices and indexed DESIGN.md for React and shadcn projects. `Free · open source (MIT) · local · 380 stars · checked 2026-12-25`.
 - [Story UI](https://github.com/southleft/story-ui) - Storybook workspace that writes real stories from a text description using your own design system components, with an MCP mode. `Free · open source (MIT) · local · MCP · 249 stars · checked 2026-12-28`.
+- [AI Canvas](https://aicanvas.me) - Open-source React design systems and components that coding agents install with one shadcn command or through the @aicanvas/mcp server. `Freemium · licence varies · local · MCP · 88 stars · checked 2026-12-30`.
 
 ## Turn designs into code
 
@@ -191,6 +193,7 @@ Generate, edit and check 3D assets with models and agents.
 - [SculptForge](https://sculptforge.app/) - Open-source desktop 3D sculpting app with built-in text-to-3D and image-to-3D generation, remeshing, OpenUSD and glTF export and an MCP server. `Free · open source (GPL-3.0) · local · MCP · 919 stars · checked 2026-12-25`.
 - [SolidCraft](https://solidcraft.io/) - Open-source parametric 3D CAD app in Rust with sketches, assemblies, STEP export and an MCP server that lets an agent build and measure features. `Free · open source (MIT OR Apache-2.0) · local · MCP · 23.2k stars · checked 2026-12-28`.
 - [Physika](https://github.com/voyager-so/physika) - Physics engine for AI agents that simulates cloth, rigid bodies, smoke, fire and liquids in Blender or from Python. `Free · open source (MIT OR Apache-2.0 (engine) + GPL-3.0-or-later (Blender add-on)) · local · 823 stars · checked 2026-12-29`.
+- [TRELLIS-Studio](https://github.com/yoslo59/TRELLIS-Studio) - Local 3D asset studio built on TRELLIS.2 and UniRig for image-to-3D, rigging, animation and PBR export, with a REST API and MCP tools. `Free · open source (MIT) · local (GPU) · MCP · 472 stars · checked 2026-12-30`.
 
 ## Make vectors and motion
 
@@ -233,6 +236,7 @@ Vector generation, vectorising and agent-driven animation.
 - [Jatraa](https://github.com/Phantom-Con-Artist/jatraa) - Local motion design studio and video editor where an agent builds films through MCP on a timeline that you and the agent can edit, measure and undo. `Free · open source (MIT) · local · MCP · 52 stars · checked 2026-12-29`.
 - [unparalleled-motion-design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design) - Agent skill for directing motion-graphics videos, with guides, camera moves and transitions, mainly using Remotion, and checks before delivering the film. `Free · open source (MIT) · local · 130 stars · checked 2026-12-29`.
 - [AI Motion Studio](https://github.com/gmidave/ai-motion-studio) - Toolkit of agent skills, routing rules, templates and a modular installer that sets up coding agents for motion graphics, 3D, video editing and audio. `Free · open source (MIT (toolkit); upstream tools under their own licences) · local · 685 stars · checked 2026-12-29`.
+- [Cinetic Studio](https://github.com/Leonxlnx/cinetic) - Motion design skill for coding agents that writes the script, animates the artwork, cuts to music and checks the export, returning the film and its code. `Free · open source (MIT) · local · 15.8k stars · checked 2026-12-30`.
 
 ## Check what agents built
 
@@ -245,6 +249,7 @@ Screenshots, accessibility checks and user flows, so an agent can verify its own
 - [Rounds](https://github.com/krispuckett/rounds) - Local canvas for macOS that collects the screens and pages from every Claude Code session; notes pinned on a screen go back to the session that made it. `Free · open source (MIT) · local · MCP · 82 stars · checked 2026-11-24`.
 - [Agentation](https://www.agentation.com) - In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and resolve the notes. `Free · source-available (PolyForm Shield 1.0.0) · local · MCP · 5.6k stars · checked 2026-12-11`.
 - [Sunzu](https://sunzu.com) - Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request. `Paid · proprietary · cloud · MCP · checked 2026-12-15`.
+- [Unslop (UI linter)](https://github.com/avivgerz-hue/unslop) - UI design linter for React, Next.js and Tailwind that audits contrast and layout with 72 rules, as a CLI, MCP server and agent skill. `Free · open source (MIT) · local · MCP · 109 stars · checked 2026-12-30`.
 
 ## Compare: agent access to design files
 

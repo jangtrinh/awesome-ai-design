@@ -4201,3 +4201,127 @@ tools:
   last_checked: '2026-12-29'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: open-design
+  name: Open Design
+  url: https://github.com/nexu-io/open-design
+  job: design-with-agents
+  kind: app
+  mcp_server: mentioned-on-page
+  runs: local or hosted
+  price_model: freemium
+  price_checked: true
+  price_note: Open source (Apache-2.0) local app; optional hosted plans from $10/month (Go) and $20/month (Go Plus)
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: nexu-io/open-design
+  stars: 114033
+  last_push: '2026-12-30'
+  price_source: https://open-design.ai/pricing
+  description: Local-first workspace where AI agents design websites, prototypes, slides, dashboards and motion videos, with sharing and feedback for teams.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: cinetic-studio
+  name: Cinetic Studio
+  url: https://github.com/Leonxlnx/cinetic
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: Leonxlnx/cinetic
+  stars: 15841
+  last_push: '2026-12-26'
+  price_source: https://github.com/Leonxlnx/cinetic
+  description: Motion design skill for coding agents that writes the script, animates the artwork, cuts to music and checks the export, returning the film and its code.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: aicanvas
+  name: AI Canvas
+  url: https://aicanvas.me
+  job: stay-on-system
+  kind: component-library
+  mcp_server: 'yes'
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free components $0 forever; Premium $8.99/month or $125 one time
+  licence: MIT (free components); premium under its own licence
+  licence_class: mixed
+  agents_named_in_docs:
+  - Cursor
+  - Codex
+  repo: aicanvas-me/aicanvas
+  stars: 88
+  last_push: '2026-12-27'
+  price_source: https://aicanvas.me/pricing
+  description: Open-source React design systems and components that coding agents install with one shadcn command or through the @aicanvas/mcp server.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: trellis-studio
+  name: TRELLIS-Studio
+  url: https://github.com/yoslo59/TRELLIS-Studio
+  job: make-3d
+  kind: app
+  mcp_server: 'yes'
+  runs: local (GPU)
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan; TRELLIS.2 and UniRig models have their own licences
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: yoslo59/TRELLIS-Studio
+  stars: 472
+  last_push: '2026-12-18'
+  price_source: https://github.com/yoslo59/TRELLIS-Studio
+  description: Local 3D asset studio built on TRELLIS.2 and UniRig for image-to-3D, rigging, animation and PBR export, with a REST API and MCP tools.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: unslop-ui-linter
+  name: Unslop (UI linter)
+  url: https://github.com/avivgerz-hue/unslop
+  job: check-what-agents-built
+  kind: cli-and-skills
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: avivgerz-hue/unslop
+  stars: 109
+  last_push: '2026-12-13'
+  price_source: https://github.com/avivgerz-hue/unslop
+  description: UI design linter for React, Next.js and Tailwind that audits contrast and layout with 72 rules, as a CLI, MCP server and agent skill.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed

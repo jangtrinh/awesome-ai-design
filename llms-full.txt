@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 169 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 174 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -81,6 +81,8 @@ Playyy (https://playyy.ai/): Cloud AI design canvas that generates editable laye
 canvas4agents (https://canvas4agents.dev/): Local MCP server and Studio where an agent creates pages and components as artboards that you edit, sketch on and comment in alongside it. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-28.
 
 Arego (https://arego.design/): Rust design canvas that renders HTML and CSS on the GPU, with a local MCP server and export to HTML, React, PNG and PDF. It is freemium and proprietary. Runs: local (optional cloud sync). It is an MCP server or ships one. Link checked 2026-12-28.
+
+Open Design (https://github.com/nexu-io/open-design): Local-first workspace where AI agents design websites, prototypes, slides, dashboards and motion videos, with sharing and feedback for teams. It is freemium and open source under Apache-2.0. Runs: local or hosted. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-30.
 
 ## Connect agents to design files
 
@@ -194,6 +196,8 @@ Tone UI (https://tonenote.chendahuang.com/): Offline-first design system with an
 
 Story UI (https://github.com/southleft/story-ui): Storybook workspace that writes real stories from a text description using your own design system components, with an MCP mode. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Link checked 2026-12-28.
 
+AI Canvas (https://aicanvas.me): Open-source React design systems and components that coding agents install with one shadcn command or through the @aicanvas/mcp server. It is freemium and licensed per component. Runs: local. It is an MCP server or ships one. Its docs name Cursor, Codex. Link checked 2026-12-30.
+
 ## Turn designs into code
 
 Convert a finished design into production front-end code.
@@ -280,6 +284,8 @@ SolidCraft (https://solidcraft.io/): Open-source parametric 3D CAD app in Rust w
 
 Physika (https://github.com/voyager-so/physika): Physics engine for AI agents that simulates cloth, rigid bodies, smoke, fire and liquids in Blender or from Python. It is free and open source under MIT OR Apache-2.0 (engine) + GPL-3.0-or-later (Blender add-on). Runs: local. Link checked 2026-12-29.
 
+TRELLIS-Studio (https://github.com/yoslo59/TRELLIS-Studio): Local 3D asset studio built on TRELLIS.2 and UniRig for image-to-3D, rigging, animation and PBR export, with a REST API and MCP tools. It is free and open source under MIT. Runs: local (GPU). It is an MCP server or ships one. Link checked 2026-12-30.
+
 ## Make vectors and motion
 
 Vector generation, vectorising and agent-driven animation.
@@ -358,6 +364,8 @@ unparalleled-motion-design (https://github.com/Phantom-Con-Artist/unparalleled-m
 
 AI Motion Studio (https://github.com/gmidave/ai-motion-studio): Toolkit of agent skills, routing rules, templates and a modular installer that sets up coding agents for motion graphics, 3D, video editing and audio. It is free and open source under MIT (toolkit); upstream tools under their own licences. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-29.
 
+Cinetic Studio (https://github.com/Leonxlnx/cinetic): Motion design skill for coding agents that writes the script, animates the artwork, cuts to music and checks the export, returning the film and its code. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-30.
+
 ## Check what agents built
 
 Screenshots, accessibility checks and user flows, so an agent can verify its own output.
@@ -375,3 +383,5 @@ Rounds (https://github.com/krispuckett/rounds): Local canvas for macOS that coll
 Agentation (https://www.agentation.com): In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and resolve the notes. It is free and source-available under PolyForm Shield 1.0.0. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-11.
 
 Sunzu (https://sunzu.com): Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request. It is paid and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor. Link checked 2026-12-15.
+
+Unslop (UI linter) (https://github.com/avivgerz-hue/unslop): UI design linter for React, Next.js and Tailwind that audits contrast and layout with 72 rules, as a CLI, MCP server and agent skill. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-30.
