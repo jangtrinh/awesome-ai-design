@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 174 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 179 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -83,6 +83,10 @@ canvas4agents (https://canvas4agents.dev/): Local MCP server and Studio where an
 Arego (https://arego.design/): Rust design canvas that renders HTML and CSS on the GPU, with a local MCP server and export to HTML, React, PNG and PDF. It is freemium and proprietary. Runs: local (optional cloud sync). It is an MCP server or ships one. Link checked 2026-12-28.
 
 Open Design (https://github.com/nexu-io/open-design): Local-first workspace where AI agents design websites, prototypes, slides, dashboards and motion videos, with sharing and feedback for teams. It is freemium and open source under Apache-2.0. Runs: local or hosted. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-30.
+
+Sheet (https://github.com/DeepanshuMishraa/sheet): Local-first desktop design app where people and coding agents edit the same web-based designs on an infinite canvas through MCP and build interactive prototypes. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-31.
+
+Bleed (https://github.com/anomalyco/bleed): Browser design tool that combines layout, photo editing, live shaders and code on one canvas, where people and agents work on the same file through MCP or a CLI. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Link checked 2026-12-31.
 
 ## Connect agents to design files
 
@@ -198,6 +202,8 @@ Story UI (https://github.com/southleft/story-ui): Storybook workspace that write
 
 AI Canvas (https://aicanvas.me): Open-source React design systems and components that coding agents install with one shadcn command or through the @aicanvas/mcp server. It is freemium and licensed per component. Runs: local. It is an MCP server or ships one. Its docs name Cursor, Codex. Link checked 2026-12-30.
 
+Flavia (https://ui.frontendex.com): React and Tailwind design system whose remote MCP server lets coding agents read its design rules and find components, blocks and charts to copy into a project. It is freemium and proprietary. Runs: cloud or local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-31.
+
 ## Turn designs into code
 
 Convert a finished design into production front-end code.
@@ -213,6 +219,8 @@ Builder.io Visual Copilot (https://www.builder.io/figma-to-code): Converts desig
 Tempo (https://www.tempo.new/): Desktop app with a canvas where each frame is a live React route or component from your codebase; edits on the canvas, or by Claude or Codex, are written back to the source files. It is freemium and proprietary. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2026-12-17.
 
 FontAccess MCP (https://www.fontaccess.com/mcp-tools): Remote MCP server that lets agents search the FontAccess font catalog, compare font pairs and generate typography code for CSS, Tailwind and web embeds. It is freemium and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-29.
+
+D2C (wizstar-ai) (https://github.com/wizstar-ai/d2c): Agent skill that turns Figma designs into interactive React or Vue pages using the project's components, then compares the result in a browser and fixes differences. It is free and open source under MIT. Runs: local. Link checked 2026-12-31.
 
 ## Make 3D with agents
 
@@ -285,6 +293,8 @@ SolidCraft (https://solidcraft.io/): Open-source parametric 3D CAD app in Rust w
 Physika (https://github.com/voyager-so/physika): Physics engine for AI agents that simulates cloth, rigid bodies, smoke, fire and liquids in Blender or from Python. It is free and open source under MIT OR Apache-2.0 (engine) + GPL-3.0-or-later (Blender add-on). Runs: local. Link checked 2026-12-29.
 
 TRELLIS-Studio (https://github.com/yoslo59/TRELLIS-Studio): Local 3D asset studio built on TRELLIS.2 and UniRig for image-to-3D, rigging, animation and PBR export, with a REST API and MCP tools. It is free and open source under MIT. Runs: local (GPU). It is an MCP server or ships one. Link checked 2026-12-30.
+
+cgPilot (https://github.com/viamindev/cgPilot): Codex and Claude Code skill for producing Blender shots, with separate roles for directing, finding assets and reviewing framing, shading and motion. It is free and open source under MIT. Runs: local. Its docs name Codex, Claude Code. Link checked 2026-12-31.
 
 ## Make vectors and motion
 
