@@ -1530,6 +1530,108 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: https://crossfade.company
   description: Figma plugin plus a local MCP bridge so coding agents read the current selection and build real layers in the open file, with no API call limits.
+- slug: figma-console-mcp
+  name: Figma Console MCP
+  url: https://github.com/southleft/figma-console-mcp
+  job: connect-agents-to-design-files
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: southleft/figma-console-mcp
+  stars: 3659
+  last_push: '2026-12-23'
+  price_source: https://github.com/southleft/figma-console-mcp
+  description: Two-way MCP server for Figma that reads and writes design system tokens, variables and components and runs design-code parity and accessibility checks.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: figwright
+  name: Figwright
+  url: https://github.com/awdr74100/figwright
+  job: connect-agents-to-design-files
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: awdr74100/figwright
+  stars: 1804
+  last_push: '2026-12-23'
+  price_source: https://github.com/awdr74100/figwright
+  description: Two-way Figma MCP server paired with a Figma plugin over a local WebSocket relay so coding agents can read designs and push layouts without a Dev Mode seat.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: figma-mcp-bridge
+  name: Figma MCP Bridge
+  url: https://github.com/gethopp/figma-mcp-bridge
+  job: connect-agents-to-design-files
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Cursor
+  repo: gethopp/figma-mcp-bridge
+  stars: 1065
+  last_push: '2026-12-21'
+  price_source: https://github.com/gethopp/figma-mcp-bridge
+  description: Figma desktop plugin and local MCP server that streams live multi-file document data to AI coding tools without hitting REST API rate limits.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: figlens
+  name: figlens
+  url: https://github.com/runkids/figlens
+  job: connect-agents-to-design-files
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan listed
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: runkids/figlens
+  stars: 48
+  last_push: '2026-12-31'
+  price_source: https://github.com/runkids/figlens
+  description: Offline MCP server and CLI that lets coding agents read saved Figma .fig files, export assets and compare screenshots with the design.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: github-replica
   name: Replica
   url: https://github.com/github/replica
@@ -2568,6 +2670,60 @@ tools:
   tested_by_maintainer: unconfirmed
   price_source: https://www.ultramock.io/pricing
   description: Browser studio that turns app, website and SaaS screens into 3D device mockups and motion, with a remote MCP server on Pro that Claude Code, Codex and Cursor can drive in your open editor.
+- slug: popcons
+  name: Popcons
+  url: https://popcons.dev
+  job: make-vectors-and-motion
+  kind: component-library
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: paid
+  price_checked: true
+  price_note: 'One-time individual licence: $1 for the first 50, $2 for the next 50, then $5; free previews of 5 in every 20 icons'
+  licence: proprietary (paid licence)
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://popcons.dev/pricing
+  description: Library of 800+ animated icons and 600+ React components that agents search and install through a CLI or hosted MCP server, with an icon designer skill and validate and export tools for new
+    icons.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-14'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: archify
+  name: Archify
+  url: https://github.com/tt-a1i/archify
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (Apache-2.0)
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: tt-a1i/archify
+  stars: 109730
+  last_push: '2026-12-14'
+  price_source: public repo and its licence file
+  description: Agent skill that turns an idea, plan or codebase into an interactive, self-contained HTML diagram in 10 types, from architecture maps and sequence diagrams to ERDs and timelines, validated
+    from typed JSON.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-14'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: posts-design-mcp
   name: posts.design MCP
   url: https://posts.design/mcp
@@ -2773,6 +2929,134 @@ tools:
   last_checked: '2026-12-07'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: design-dna
+  name: design-dna
+  url: https://github.com/zanwei/design-dna
+  job: teach-agents-taste
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT)
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  repo: zanwei/design-dna
+  stars: 2227
+  last_push: '2026-08-28'
+  price_source: public repo and its licence file
+  description: Agent skill that turns reference screenshots, images or URLs into a Design DNA JSON of tokens, qualitative style and visual effects, then builds new UI from that profile and your content.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-14'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: dashboard-design-skill
+  name: Dashboard Design
+  url: https://github.com/abdiraimov-otabek/dashboard-design-skill
+  job: teach-agents-taste
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: abdiraimov-otabek/dashboard-design-skill
+  stars: 1638
+  last_push: '2026-12-09'
+  price_source: https://github.com/abdiraimov-otabek/dashboard-design-skill
+  description: Agent skill for designing, building and screenshot-auditing data dashboards in React with Tailwind v4 and SwiftUI with Swift Charts.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-22'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: mengto-skills
+  name: MengTo Agent Skills
+  url: https://github.com/MengTo/Skills
+  job: teach-agents-taste
+  kind: agent-skills
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Codex
+  - Claude Code
+  - Cursor
+  repo: MengTo/Skills
+  stars: 13214
+  last_push: '2026-12-21'
+  price_source: https://github.com/MengTo/Skills
+  description: Open-source SKILL.md collection for landing pages, interactive UI effects, 3D web scenes and games for Codex, Claude Code and Cursor.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-23'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: refero-styles
+  name: Refero Styles
+  url: https://styles.refero.design/
+  job: teach-agents-taste
+  kind: spec-collection
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan ($0/month); Pro $10/month ($120 billed annually, includes Refero MCP and Refero Skill); Team $12/seat/month ($140 billed annually)
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://refero.design/pricing
+  description: Library of 2,000+ website design systems exported as DESIGN.md files with colors, typography, spacing and components, plus an MCP server and agent skill.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: taste-skill
+  name: Taste Skill
+  url: https://github.com/Leonxlnx/taste-skill
+  job: teach-agents-taste
+  kind: agent-skills
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: Leonxlnx/taste-skill
+  stars: 133300
+  last_push: '2026-12-25'
+  price_source: https://github.com/Leonxlnx/taste-skill
+  description: Agent skill pack for frontend art direction, style guides, reference images and local browser checks for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: quant-ux
   name: Quant-UX
   url: https://www.quant-ux.com
@@ -2817,5 +3101,1475 @@ tools:
   archived: false
   link_status: 200
   last_checked: '2026-12-10'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: rust-blender-mcp
+  name: Rust Blender MCP
+  url: https://github.com/EL4CTEO/rust-blender-mcp
+  job: make-3d
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  repo: EL4CTEO/rust-blender-mcp
+  stars: 1220
+  last_push: '2026-12-10'
+  price_source: https://github.com/EL4CTEO/rust-blender-mcp
+  description: Blender MCP server written in Rust with 21 typed tools for modelling, materials, UVs, baking, animation, rendering and export, where each change is one undo step with rollback on failure.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: baku
+  name: Baku
+  url: https://github.com/anomalyco/baku
+  job: make-3d
+  kind: cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: GPL-3.0-or-later
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: anomalyco/baku
+  stars: 472
+  last_push: '2026-12-14'
+  price_source: https://github.com/anomalyco/baku
+  description: Headless Blender for agents with a CLI, an MCP server and a skill; agents edit scenes in Psychoscript, a confined JavaScript version of the bpy API, with snapshots, exact rollback and isolated
+    render workers.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-14'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: agentation
+  name: Agentation
+  url: https://www.agentation.com
+  job: check-what-agents-built
+  kind: library
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Free for individuals and companies for internal use; commercial licence needed to redistribute it inside a product you sell
+  licence: PolyForm Shield 1.0.0
+  licence_class: source-available
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: benjitaylor/agentation
+  stars: 5647
+  last_push: '2026-12-05'
+  price_source: https://www.agentation.com
+  description: In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and
+    resolve the notes.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: uinice
+  name: UINice
+  url: https://uinice.com
+  job: stay-on-system
+  kind: app
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Kit directory and MCP free; Pro design systems $9.99 per 30 days or $79 per year, one-time payments with no auto-renewal
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://uinice.com/pricing
+  description: Directory of UI kits and a paid library of 110 design systems that a coding agent downloads and applies to existing pages from one prompt, with an MCP server for finding kits in the editor.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: better-design
+  name: Better Design
+  url: https://better-design.com/
+  job: stay-on-system
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local (API key)
+  price_model: freemium
+  price_checked: true
+  price_note: Free Limited plan ($0 forever, 300 tool calls/month); Pro $24/month after 7-day trial; custom Agency & Enterprise
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Codex
+  - Claude Code
+  - Cursor
+  repo: marvkr/better-design
+  stars: 639
+  last_push: '2026-12-09'
+  price_source: https://better-design.com/pricing
+  description: MCP server and agent skill that supplies coding agents with design systems, UI and UX guidance, icons and GitHub pull request design reviews.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: tone-ui
+  name: Tone UI
+  url: https://tonenote.chendahuang.com/
+  job: stay-on-system
+  kind: design-system
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: realchendahuang/tonenote
+  stars: 380
+  last_push: '2026-12-20'
+  price_source: https://github.com/realchendahuang/tonenote
+  description: Offline-first design system with an agent skill, zero-dependency CLI, modular token slices and indexed DESIGN.md for React and shadcn projects.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: feima-design
+  name: Feima Design
+  url: https://github.com/feimacode/open-design-agent-kit
+  job: generate-ui
+  kind: plugin
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan; uses the agent's own model
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: feimacode/open-design-agent-kit
+  stars: 1249
+  last_push: '2026-12-10'
+  price_source: https://github.com/feimacode/open-design-agent-kit
+  description: Plugin and MCP server that brings Open Design's skills, templates and brand design systems into coding agents, which then build decks, landing pages and prototypes as repo files.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: ojo
+  name: OJO
+  url: https://ojo.art
+  job: design-with-agents
+  kind: app
+  mcp_server: no-evidence
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free $0 (200 credits on each daily login); Plus $27/month; Pro $62/month
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://ojo.art/subscribe
+  description: Design agent team workspace that turns ideas or PRDs into wireframes, editable UI and interactive prototypes on a canvas, led by a design-director agent that learns the user's design language.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-11'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: flora-ivy
+  name: Ivy by FLORA
+  url: https://flora.ai/ivy
+  job: design-with-agents
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan $0 includes the Ivy desktop app on your own Claude or ChatGPT account and $2.50 of generation usage; Starter $18, Pro $50, Max $200 per seat per month
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://www.flora.ai/pricing
+  description: FLORA's Mac desktop assistant that works inside Figma, Photoshop, Blender and After Effects from plain-language requests, with each change on its own layer; FLORA MCP connects other agents
+    to its canvases.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-14'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: elyx
+  name: Elyx
+  url: https://elyx.design
+  job: design-with-agents
+  kind: desktop-app
+  mcp_server: no-evidence
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free €0 (editor for macOS, Windows and Linux, CLI for any agent, plugins for Claude Code and Codex); Pro €20 per seat/month
+  licence: proprietary (desktop app and CLI); MIT (agent skills, elyx-design/agents)
+  licence_class: mixed
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: elyx-design/agents
+  stars: 37
+  last_push: '2026-12-18'
+  price_source: https://elyx.design/#pricing
+  description: Desktop design canvas for macOS, Windows and Linux where designs are plain-text .elyx files kept with the code; built-in agents and Claude Code or Codex edit them through the elyx CLI and
+    agent skills.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: lukis
+  name: Lukis
+  url: https://lukis.io
+  job: design-with-agents
+  kind: app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (AGPL-3.0-only), no account needed; no paid plan listed
+  licence: AGPL-3.0-only
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: enonforetsam/lukis-community
+  stars: 33
+  last_push: '2026-12-20'
+  price_source: https://lukis.io and repo README
+  description: Open-source browser design editor (Rust and WebAssembly) for posters, icon packs and bilingual campaigns, with versioning, design checks and MCP connections that let Claude Code or Codex
+    propose edits you approve.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: playyy
+  name: Playyy
+  url: https://playyy.ai/
+  job: design-with-agents
+  kind: app
+  mcp_server: no-evidence
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan (25 bonus credits/day, up to 2K, non-commercial); paid from $18/month Basic ($9 first month), $48/month Pro, or $98/month Mega
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://playyy.ai/pricing
+  description: Cloud AI design canvas that generates editable layered graphics, slide decks and websites from prompts, brand URLs or office documents.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: blender-lab-mcp
+  name: Blender MCP (Blender Lab)
+  url: https://www.blender.org/lab/mcp-server/
+  job: make-3d
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: GPL-3.0-or-later
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://projects.blender.org/lab/blender_mcp (LICENSE)
+  description: Blender's own MCP server from Blender Lab, with a Blender add-on, that lets an MCP client inspect and edit a running Blender scene through the Python API and bundled manual and API docs.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: geomeshy
+  name: GeoMeshy
+  url: https://github.com/LucasLuchetta/GeoMeshy
+  job: make-3d
+  kind: cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT)
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: LucasLuchetta/GeoMeshy
+  stars: 207
+  last_push: '2026-12-15'
+  price_source: public repo and its licence file
+  description: Rust engine where agents write 3D models as code in a declarative language or Rhai, with CPU renders, geometry checks, GLB/OBJ/STL export and an MCP server; no GPU or Blender needed.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: unrender
+  name: Unrender
+  url: https://github.com/chingswy/unrender
+  job: make-3d
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT)
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: chingswy/unrender
+  stars: 256
+  last_push: '2026-12-09'
+  price_source: public repo and its licence file
+  description: Agent skill that rebuilds a photographed object or scene as editable Blender Python code in checked layers, then renders it in Cycles from the photo's camera and from new views.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: motionmaxxing
+  name: motionmaxxing
+  url: https://github.com/Tejashmakwana/motionmaxxing
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (Apache-2.0)
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  repo: Tejashmakwana/motionmaxxing
+  stars: 2242
+  last_push: '2026-10-06'
+  price_source: public repo and its licence file
+  description: Agent skill for launch films, product promos and kinetic type that captures a brand from its website, animates with measured timing, renders locally from HTML and checks the render with scripts.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: sunzu
+  name: Sunzu
+  url: https://sunzu.com
+  job: check-what-agents-built
+  kind: app
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: paid
+  price_checked: true
+  price_note: Solo $20/month (first month free), Team $100/month, Enterprise from $2,000/month
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://sunzu.com/pricing/
+  description: Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-15'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: quiverai
+  name: QuiverAI
+  url: https://quiver.ai
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan ($0, 100 credits/week); Go $8/month, Plus $20/month, Pro $40/month (monthly billing)
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://quiver.ai/pricing
+  description: Generates, vectorizes, edits and animates editable SVGs and matching icon sets with its Arrow models, from a web canvas, an API, a CLI or an MCP server.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-16'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: dream-loop
+  name: dream-loop
+  url: https://github.com/achimala/dream-loop
+  job: make-3d
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT)
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Codex
+  repo: achimala/dream-loop
+  stars: 2807
+  last_push: '2026-12-02'
+  price_source: public repo and its licence file
+  description: Agent skill that generates a target screenshot, builds a 3D scene or app toward it (optionally in Blender) and has a separate critic agent compare the result to the target until it matches.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-16'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: tempo
+  name: Tempo
+  url: https://www.tempo.new/
+  job: design-to-code
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan ($0, unlimited canvases and MCP tool calls); Pro $50/month; Team $200/month; Enterprise custom
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://www.tempo.new/pricing
+  description: Desktop app with a canvas where each frame is a live React route or component from your codebase; edits on the canvas, or by Claude or Codex, are written back to the source files.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-17'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: oda
+  name: Oda
+  url: https://overthe.xyz/
+  job: make-3d
+  kind: app
+  mcp_server: mentioned-on-page
+  runs: cloud or local
+  price_model: unverified
+  price_checked: false
+  price_note: Price unverified (launch post says free; no pricing page found)
+  licence: unclear
+  licence_class: unclear
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://overthe.xyz/ (no pricing page)
+  description: 3D world builder where a connected coding agent writes three.js scenes in TypeScript, can script Blender headlessly for models, checks its output from screenshots and publishes the world
+    to a shared web feed.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-17'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: greenware
+  name: Greenware
+  url: https://greenware.dev
+  job: make-3d
+  kind: cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: Apache-2.0 (core) + GPL-3.0-or-later (Blender add-on)
+  licence_class: mixed
+  agents_named_in_docs:
+  - Codex
+  - Claude Code
+  - Cursor
+  repo: instruktlabs/greenware
+  stars: 30
+  last_push: '2026-12-21'
+  price_source: https://github.com/instruktlabs/greenware
+  description: Python toolkit for building revisable 3D game assets and scenes from code, with a CLI, a local MCP server and agent skills, exporting glTF bundles.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: viczx-sculpt
+  name: viczx-sculpt
+  url: https://github.com/viczx1/viczx-sculpt
+  job: make-3d
+  kind: cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source, no paid plan
+  licence: GPL-3.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: viczx1/viczx-sculpt
+  stars: 25
+  last_push: '2026-12-18'
+  price_source: https://github.com/viczx1/viczx-sculpt
+  description: Text-to-3D modelling engine in Rust for AI agents that turns scripts into textured, rigged glTF models, with a CLI and an MCP server, no GPU or Blender required.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: blender-skills
+  name: Blender Skills
+  url: https://blender-skills.vercel.app
+  job: make-3d
+  kind: agent-skills
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan; optional third-party APIs such as Meshy require their own credits
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: arjun988/blender-skills
+  stars: 8968
+  last_push: '2026-12-10'
+  price_source: https://github.com/arjun988/blender-skills
+  description: Pack of 95 Blender skills for modeling, sculpting, materials, lighting, rigging and game-engine export, with Blender MCP setup for Claude Code, Cursor, Codex and Kiro.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-22'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: bob
+  name: Bob
+  url: https://github.com/Bndrwe/bob
+  job: make-3d
+  kind: cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: Bndrwe/bob
+  stars: 2851
+  last_push: '2026-12-21'
+  price_source: https://github.com/Bndrwe/bob
+  description: Single-binary 3D modeling, lighting and path-tracing engine built for AI agents with a CLI and MCP server that checks scripts and exports files editable in Blender.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-22'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: blender-anything
+  name: blender-anything
+  url: https://github.com/TiElixir/blender-anything
+  job: make-3d
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  repo: TiElixir/blender-anything
+  stars: 1868
+  last_push: '2026-12-21'
+  price_source: https://github.com/TiElixir/blender-anything
+  description: Claude Code plugin and skill that reconstructs an editable real-scale Blender scene from phone video, measuring dimensions and labeling estimated geometry.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-22'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: anyone3d
+  name: Anyone3D
+  url: https://github.com/CharlieDreemur/Anyone3D
+  job: make-3d
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Codex
+  repo: CharlieDreemur/Anyone3D
+  stars: 407
+  last_push: '2026-12-22'
+  price_source: https://github.com/CharlieDreemur/Anyone3D
+  description: Agent skill that turns a portrait into an editable 3D head in Blender with expression sheets, face fitting, shape keys and modeled mouth geometry.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-23'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: scenario-for-blender
+  name: Scenario for Blender
+  url: https://github.com/scenario-labs/blender-plugin
+  job: make-3d
+  kind: plugin
+  mcp_server: 'yes'
+  runs: local (API key)
+  price_model: freemium
+  price_checked: true
+  price_note: GPL-3.0 extension; Scenario API has a free tier (50 daily credits, card required, non-commercial) and paid plans from $15/month Starter, $45/month Pro, $75/month
+  licence: GPL-3.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: scenario-labs/blender-plugin
+  stars: 2041
+  last_push: '2026-12-23'
+  price_source: https://www.scenario.com/pricing
+  description: Blender 5.0+ extension for generating AI 3D meshes, PBR materials, images and video inside the viewport, with a local MCP server for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-24'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: sculptforge
+  name: SculptForge
+  url: https://sculptforge.app/
+  job: make-3d
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (GPL-3.0) desktop app, free; optional Member ($5/month or $48/year) and Studio support plans
+  licence: GPL-3.0
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: islandmed/SculptForge
+  stars: 919
+  last_push: '2026-12-25'
+  price_source: https://github.com/islandmed/SculptForge
+  description: Open-source desktop 3D sculpting app with built-in text-to-3D and image-to-3D generation, remeshing, OpenUSD and glTF export and an MCP server.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-25'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: animejs-editor
+  name: Anime.js Editor
+  url: https://animejs.com/editor
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Free to use under the Anime.js Editor License; paid Editor Kit adds features
+  licence: Anime.js Editor License (free to use, no modification)
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://unpkg.com/@animatorkit/editor@1.2.0/LICENSE.md
+  description: Local visual editor for Anime.js animations that saves edits into your code and picks up changes a coding agent makes to the same files.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-17'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: svgdiagram
+  name: svgdiagram
+  url: https://svgdiagram.ai
+  job: make-vectors-and-motion
+  kind: cli-and-skills
+  mcp_server: 'yes'
+  runs: local or hosted
+  price_model: freemium
+  price_checked: true
+  price_note: Templates, editor and agent use free with no account; free account adds 30 AI template fills and 3 credits/month; 25 credits $10 one-time; no subscription
+  licence: AGPL-3.0 with output grant for generated diagrams
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: tonyzedginidze/svgdiagram
+  stars: 220
+  last_push: '2026-12-14'
+  price_source: https://svgdiagram.ai (FAQ)
+  description: Library of 1,073 SVG diagram templates that an agent fills from JSON and renders locally, with a CLI, a stdio MCP server, an agent skill, a JS SDK and a browser editor.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-21'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: vork
+  name: vork
+  url: https://vork.world
+  job: make-vectors-and-motion
+  kind: cli
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT OR Apache-2.0), no paid plan
+  licence: MIT OR Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: voyager-so/vork
+  stars: 2768
+  last_push: '2026-12-19'
+  price_source: https://github.com/voyager-so/vork
+  description: Code-driven 2D motion graphics, 3D and VFX rendering engine written in Rust on Vulkan and Metal for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-22'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: motionuikit
+  name: MotionUIKit
+  url: https://motionuikit.io/
+  job: make-vectors-and-motion
+  kind: component-library
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: Free plan ($0, 3 component/3 section/1 template installs/day, MCP included); paid from $69/3 months ($99 regular), $99/year ($199 regular), or $199 lifetime ($349 regular)
+  licence: proprietary (SaaS)
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://motionuikit.io/pricing
+  description: Animated UI component, section, background and template library for React, Next.js, Astro and HTML, installable by AI agents via CLI or remote MCP server.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-23'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: next-ai-draw-io
+  name: Next AI Draw.io
+  url: https://next-ai-drawio.jiang.jp/
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: free
+  price_checked: true
+  price_note: Open source (Apache-2.0), free web and desktop app plus self-hostable; BYOK LLM API keys
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: DayuanJiang/next-ai-draw-io
+  stars: 37672
+  last_push: '2026-12-23'
+  price_source: https://github.com/DayuanJiang/next-ai-draw-io
+  description: AI diagramming web app, desktop app and MCP server that draws and edits live draw.io canvases with version history and .drawio, PNG and SVG export.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-23'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: icon-design
+  name: Icon Design
+  url: https://github.com/Jaksenc/icon-design
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: Jaksenc/icon-design
+  stars: 1096
+  last_push: '2026-12-09'
+  price_source: https://github.com/Jaksenc/icon-design
+  description: Agent skill for matching existing app icons, auditing SVG folders and drawing custom product icon sets with UI-size light and dark checks.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-23'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: solidcraft
+  name: SolidCraft
+  url: https://solidcraft.io/
+  job: make-3d
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT OR Apache-2.0), free on Windows, macOS, Linux and web
+  licence: MIT OR Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: tangency-labs/solidcraft
+  stars: 23228
+  last_push: '2026-12-28'
+  price_source: https://solidcraft.io/
+  description: Open-source parametric 3D CAD app in Rust with sketches, assemblies, STEP export and an MCP server that lets an agent build and measure features.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: canvas4agents
+  name: canvas4agents
+  url: https://canvas4agents.dev/
+  job: design-with-agents
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open-source core (MIT) and local Studio are free; hosted Cloud is in early access
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: joao-cabral/canvas4agents
+  stars: 1
+  last_push: '2026-12-28'
+  price_source: https://canvas4agents.dev/
+  description: Local MCP server and Studio where an agent creates pages and components as artboards that you edit, sketch on and comment in alongside it.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: arego
+  name: Arego
+  url: https://arego.design/
+  job: design-with-agents
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local (optional cloud sync)
+  price_model: freemium
+  price_checked: true
+  price_note: Free $0 forever (unlimited local files and local MCP calls, sync up to 3 files); Pro $20/seat/month or $18 billed annually
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs: []
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://arego.design/pricing
+  description: Rust design canvas that renders HTML and CSS on the GPU, with a local MCP server and export to HTML, React, PNG and PDF.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: dembrandt-skills
+  name: Dembrandt Skills
+  url: https://www.dembrandt.com/skills
+  job: teach-agents-taste
+  kind: agent-skills
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: dembrandt/dembrandt-skills
+  stars: 269
+  last_push: '2026-12-27'
+  price_source: https://github.com/dembrandt/dembrandt-skills
+  description: Agent skills with UX and design-system rules, such as when to use a drawer or which colours fail contrast; the Claude Code plugin also registers the Dembrandt MCP server.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: human-craft-ui
+  name: human-craft-ui
+  url: https://github.com/a1271981054/human-craft-ui
+  job: teach-agents-taste
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan listed
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: a1271981054/human-craft-ui
+  stars: 50
+  last_push: '2026-12-20'
+  price_source: https://github.com/a1271981054/human-craft-ui
+  description: Agent skill for UI design and art direction that starts from 2D composition before defining colours, typography and tokens, and includes a UI audit script.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: story-ui
+  name: Story UI
+  url: https://github.com/southleft/story-ui
+  job: stay-on-system
+  kind: plugin-and-cli
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT); bring your own LLM provider key
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: southleft/story-ui
+  stars: 249
+  last_push: '2026-12-23'
+  price_source: https://github.com/southleft/story-ui
+  description: Storybook workspace that writes real stories from a text description using your own design system components, with an MCP mode.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-28'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: fontaccess-mcp
+  name: FontAccess MCP
+  url: https://www.fontaccess.com/mcp-tools
+  job: design-to-code
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: cloud
+  price_model: freemium
+  price_checked: true
+  price_note: FontAccess Open $0 forever; FontAccess+ $9/month or $90/year
+  licence: proprietary
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://www.fontaccess.com/#pricing
+  description: Remote MCP server that lets agents search the FontAccess font catalog, compare font pairs and generate typography code for CSS, Tailwind and web embeds.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: wizstar-d2c
+  name: D2C (wizstar-ai)
+  url: https://github.com/wizstar-ai/d2c
+  job: design-to-code
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: wizstar-ai/d2c
+  stars: 26
+  last_push: '2026-12-25'
+  price_source: https://github.com/wizstar-ai/d2c
+  description: Agent skill that turns Figma designs into interactive React or Vue pages using the project's components, then compares the result in a browser and fixes differences.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-31'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: jatraa
+  name: Jatraa
+  url: https://github.com/Phantom-Con-Artist/jatraa
+  job: make-vectors-and-motion
+  kind: app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: Phantom-Con-Artist/jatraa
+  stars: 52
+  last_push: '2026-12-25'
+  price_source: https://github.com/Phantom-Con-Artist/jatraa
+  description: Local motion design studio and video editor where an agent builds films through MCP on a timeline that you and the agent can edit, measure and undo.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: unparalleled-motion-design
+  name: unparalleled-motion-design
+  url: https://github.com/Phantom-Con-Artist/unparalleled-motion-design
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan; separate tools such as Remotion have their own licences
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  repo: Phantom-Con-Artist/unparalleled-motion-design
+  stars: 130
+  last_push: '2026-12-20'
+  price_source: https://github.com/Phantom-Con-Artist/unparalleled-motion-design
+  description: Agent skill for directing motion-graphics videos, with guides, camera moves and transitions, mainly using Remotion, and checks before delivering the film.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: physika
+  name: Physika
+  url: https://github.com/voyager-so/physika
+  job: make-3d
+  kind: plugin-and-cli
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Free and open source, no paid plan
+  licence: MIT OR Apache-2.0 (engine) + GPL-3.0-or-later (Blender add-on)
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: voyager-so/physika
+  stars: 823
+  last_push: '2026-12-28'
+  price_source: https://github.com/voyager-so/physika
+  description: Physics engine for AI agents that simulates cloth, rigid bodies, smoke, fire and liquids in Blender or from Python.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: ai-motion-studio
+  name: AI Motion Studio
+  url: https://github.com/gmidave/ai-motion-studio
+  job: make-vectors-and-motion
+  kind: cli-and-skills
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Own scripts, templates, skills and docs free (MIT); separately installed upstream tools have their own licences
+  licence: MIT (toolkit); upstream tools under their own licences
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: gmidave/ai-motion-studio
+  stars: 685
+  last_push: '2026-12-26'
+  price_source: https://github.com/gmidave/ai-motion-studio
+  description: Toolkit of agent skills, routing rules, templates and a modular installer that sets up coding agents for motion graphics, 3D, video editing and audio.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-29'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: open-design
+  name: Open Design
+  url: https://github.com/nexu-io/open-design
+  job: design-with-agents
+  kind: app
+  mcp_server: mentioned-on-page
+  runs: local or hosted
+  price_model: freemium
+  price_checked: true
+  price_note: Open source (Apache-2.0) local app; optional hosted plans from $10/month (Go) and $20/month (Go Plus)
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: nexu-io/open-design
+  stars: 114033
+  last_push: '2026-12-30'
+  price_source: https://open-design.ai/pricing
+  description: Local-first workspace where AI agents design websites, prototypes, slides, dashboards and motion videos, with sharing and feedback for teams.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: sheet
+  name: Sheet
+  url: https://github.com/DeepanshuMishraa/sheet
+  job: design-with-agents
+  kind: desktop-app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no account or cloud storage required; no paid plan listed
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: DeepanshuMishraa/sheet
+  stars: 587
+  last_push: '2026-12-30'
+  price_source: https://github.com/DeepanshuMishraa/sheet
+  description: Local-first desktop design app where people and coding agents edit the same web-based designs on an infinite canvas through MCP and build interactive prototypes.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-31'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: bleed
+  name: Bleed
+  url: https://github.com/anomalyco/bleed
+  job: design-with-agents
+  kind: app
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), free with no account
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: anomalyco/bleed
+  stars: 444
+  last_push: '2026-12-31'
+  price_source: https://github.com/anomalyco/bleed
+  description: Browser design tool that combines layout, photo editing, live shaders and code on one canvas, where people and agents work on the same file through MCP or a CLI.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-31'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: cinetic-studio
+  name: Cinetic Studio
+  url: https://github.com/Leonxlnx/cinetic
+  job: make-vectors-and-motion
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: Leonxlnx/cinetic
+  stars: 15841
+  last_push: '2026-12-26'
+  price_source: https://github.com/Leonxlnx/cinetic
+  description: Motion design skill for coding agents that writes the script, animates the artwork, cuts to music and checks the export, returning the film and its code.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: bloodmotion
+  name: bloodmotion
+  url: https://github.com/bikinmotion/bloodmotion
+  job: make-vectors-and-motion
+  kind: cli-and-skills
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (Apache-2.0), commercial use allowed; no paid plan listed
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: bikinmotion/bloodmotion
+  stars: 475
+  last_push: '2026-12-31'
+  price_source: https://github.com/bikinmotion/bloodmotion
+  description: Command-line renderer that turns HTML, CSS, SVG and canvas animations into video without a browser, with a skill for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: aicanvas
+  name: AI Canvas
+  url: https://aicanvas.me
+  job: stay-on-system
+  kind: component-library
+  mcp_server: 'yes'
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free components $0 forever; Premium $8.99/month or $125 one time
+  licence: MIT (free components); premium under its own licence
+  licence_class: mixed
+  agents_named_in_docs:
+  - Cursor
+  - Codex
+  repo: aicanvas-me/aicanvas
+  stars: 88
+  last_push: '2026-12-27'
+  price_source: https://aicanvas.me/pricing
+  description: Open-source React design systems and components that coding agents install with one shadcn command or through the @aicanvas/mcp server.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: flavia
+  name: Flavia
+  url: https://ui.frontendex.com
+  job: stay-on-system
+  kind: design-system
+  mcp_server: 'yes'
+  runs: cloud or local
+  price_model: freemium
+  price_checked: true
+  price_note: Components and MCP server free; all blocks and charts $49 one time for one person or $129 one time for up to 10 people
+  licence: Proprietary (Flavia licence; resale as a kit not allowed)
+  licence_class: proprietary
+  agents_named_in_docs:
+  - Claude Code
+  - Cursor
+  - Codex
+  repo: null
+  stars: null
+  last_push: null
+  price_source: https://ui.frontendex.com/#pricing
+  description: React and Tailwind design system whose remote MCP server lets coding agents read its design rules and find components, blocks and charts to copy into a project.
+  archived: null
+  link_status: 200
+  last_checked: '2026-12-31'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: trellis-studio
+  name: TRELLIS-Studio
+  url: https://github.com/yoslo59/TRELLIS-Studio
+  job: make-3d
+  kind: app
+  mcp_server: 'yes'
+  runs: local (GPU)
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan; TRELLIS.2 and UniRig models have their own licences
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: yoslo59/TRELLIS-Studio
+  stars: 472
+  last_push: '2026-12-18'
+  price_source: https://github.com/yoslo59/TRELLIS-Studio
+  description: Local 3D asset studio built on TRELLIS.2 and UniRig for image-to-3D, rigging, animation and PBR export, with a REST API and MCP tools.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: cgpilot
+  name: cgPilot
+  url: https://github.com/viamindev/cgPilot
+  job: make-3d
+  kind: agent-skill
+  mcp_server: mentioned-on-page
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan; third-party tools and assets have their own licences
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Codex
+  - Claude Code
+  repo: viamindev/cgPilot
+  stars: 36
+  last_push: '2026-12-26'
+  price_source: https://github.com/viamindev/cgPilot
+  description: Codex and Claude Code skill for producing Blender shots, with separate roles for directing, finding assets and reviewing framing, shading and motion.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-31'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: sandraschi-blender-mcp
+  name: Blender MCP (sandraschi)
+  url: https://github.com/sandraschi/blender-mcp
+  job: make-3d
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), free for personal and commercial use; no paid plan listed
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: sandraschi/blender-mcp
+  stars: 85
+  last_push: '2026-12-31'
+  price_source: https://github.com/sandraschi/blender-mcp
+  description: MCP server that runs Blender headlessly by default for agents to model, animate and render 3D scenes, with an optional bridge to a live Blender session.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: unslop-ui-linter
+  name: Unslop (UI linter)
+  url: https://github.com/avivgerz-hue/unslop
+  job: check-what-agents-built
+  kind: cli-and-skills
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: avivgerz-hue/unslop
+  stars: 109
+  last_push: '2026-12-13'
+  price_source: https://github.com/avivgerz-hue/unslop
+  description: UI design linter for React, Next.js and Tailwind that audits contrast and layout with 72 rules, as a CLI, MCP server and agent skill.
+  archived: false
+  link_status: 200
+  last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: saer
+  name: Saer
+  url: https://github.com/Sammii-HK/saer-cli
+  job: check-what-agents-built
+  kind: cli-and-skills
+  mcp_server: 'yes'
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free scan, safe fixes and pull-request check with no account; Pro $12/person/month and Team $79/month for up to 10 people add agent tools; paid features are early access and checkout is closed
+  licence: Mixed (MIT launcher, GitHub Action, docs and plugins; closed analysis engine)
+  licence_class: mixed
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: Sammii-HK/saer-cli
+  stars: 23
+  last_push: '2026-12-31'
+  price_source: https://saer.app/pricing
+  description: CLI that finds and fixes design-system drift and accessibility problems in front-end code, with an MCP server for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
