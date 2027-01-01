@@ -1606,6 +1606,32 @@ tools:
   last_checked: '2026-12-25'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: figlens
+  name: figlens
+  url: https://github.com/runkids/figlens
+  job: connect-agents-to-design-files
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan listed
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: runkids/figlens
+  stars: 48
+  last_push: '2026-12-31'
+  price_source: https://github.com/runkids/figlens
+  description: Offline MCP server and CLI that lets coding agents read saved Figma .fig files, export assets and compare screenshots with the design.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: github-replica
   name: Replica
   url: https://github.com/github/replica
@@ -4054,6 +4080,31 @@ tools:
   last_checked: '2026-12-28'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: human-craft-ui
+  name: human-craft-ui
+  url: https://github.com/a1271981054/human-craft-ui
+  job: teach-agents-taste
+  kind: agent-skill
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), no paid plan listed
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  repo: a1271981054/human-craft-ui
+  stars: 50
+  last_push: '2026-12-20'
+  price_source: https://github.com/a1271981054/human-craft-ui
+  description: Agent skill for UI design and art direction that starts from 2D composition before defining colours, typography and tokens, and includes a UI audit script.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: story-ui
   name: Story UI
   url: https://github.com/southleft/story-ui
@@ -4323,6 +4374,32 @@ tools:
   last_checked: '2026-12-30'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: bloodmotion
+  name: bloodmotion
+  url: https://github.com/bikinmotion/bloodmotion
+  job: make-vectors-and-motion
+  kind: cli-and-skills
+  mcp_server: no-evidence
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (Apache-2.0), commercial use allowed; no paid plan listed
+  licence: Apache-2.0
+  licence_class: open-source
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: bikinmotion/bloodmotion
+  stars: 475
+  last_push: '2026-12-31'
+  price_source: https://github.com/bikinmotion/bloodmotion
+  description: Command-line renderer that turns HTML, CSS, SVG and canvas animations into video without a browser, with a skill for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: aicanvas
   name: AI Canvas
   url: https://aicanvas.me
@@ -4422,6 +4499,29 @@ tools:
   last_checked: '2026-12-31'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed
+- slug: sandraschi-blender-mcp
+  name: Blender MCP (sandraschi)
+  url: https://github.com/sandraschi/blender-mcp
+  job: make-3d
+  kind: mcp-server
+  mcp_server: 'yes'
+  runs: local
+  price_model: free
+  price_checked: true
+  price_note: Open source (MIT), free for personal and commercial use; no paid plan listed
+  licence: MIT
+  licence_class: open-source
+  agents_named_in_docs: []
+  repo: sandraschi/blender-mcp
+  stars: 85
+  last_push: '2026-12-31'
+  price_source: https://github.com/sandraschi/blender-mcp
+  description: MCP server that runs Blender headlessly by default for agents to model, animate and render 3D scenes, with an optional bridge to a live Blender session.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
 - slug: unslop-ui-linter
   name: Unslop (UI linter)
   url: https://github.com/avivgerz-hue/unslop
@@ -4445,5 +4545,31 @@ tools:
   archived: false
   link_status: 200
   last_checked: '2026-12-30'
+  maintainer_entry: false
+  tested_by_maintainer: unconfirmed
+- slug: saer
+  name: Saer
+  url: https://github.com/Sammii-HK/saer-cli
+  job: check-what-agents-built
+  kind: cli-and-skills
+  mcp_server: 'yes'
+  runs: local
+  price_model: freemium
+  price_checked: true
+  price_note: Free scan, safe fixes and pull-request check with no account; Pro $12/person/month and Team $79/month for up to 10 people add agent tools; paid features are early access and checkout is closed
+  licence: Mixed (MIT launcher, GitHub Action, docs and plugins; closed analysis engine)
+  licence_class: mixed
+  agents_named_in_docs:
+  - Claude Code
+  - Codex
+  - Cursor
+  repo: Sammii-HK/saer-cli
+  stars: 23
+  last_push: '2026-12-31'
+  price_source: https://saer.app/pricing
+  description: CLI that finds and fixes design-system drift and accessibility problems in front-end code, with an MCP server for coding agents.
+  archived: false
+  link_status: 200
+  last_checked: '2027-01-01'
   maintainer_entry: false
   tested_by_maintainer: unconfirmed

@@ -1,6 +1,6 @@
 # Awesome AI Design: full text
 
-Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 179 entries. Each line stands alone and can be quoted.
+Source: https://github.com/jangtrinh/awesome-ai-design (CC0-1.0). 184 entries. Each line stands alone and can be quoted.
 
 ## Generate UI from a prompt
 
@@ -116,6 +116,8 @@ Figwright (https://github.com/awdr74100/figwright): Two-way Figma MCP server pai
 
 Figma MCP Bridge (https://github.com/gethopp/figma-mcp-bridge): Figma desktop plugin and local MCP server that streams live multi-file document data to AI coding tools without hitting REST API rate limits. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Cursor. Link checked 2026-12-25.
 
+figlens (https://github.com/runkids/figlens): Offline MCP server and CLI that lets coding agents read saved Figma .fig files, export assets and compare screenshots with the design. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2027-01-01.
+
 ## Teach agents taste
 
 Skills, specs and guidelines that change what an agent designs, not only how fast.
@@ -163,6 +165,8 @@ Refero Styles (https://styles.refero.design/): Library of 2,000+ website design 
 Taste Skill (https://github.com/Leonxlnx/taste-skill): Agent skill pack for frontend art direction, style guides, reference images and local browser checks for coding agents. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-25.
 
 Dembrandt Skills (https://www.dembrandt.com/skills): Agent skills with UX and design-system rules, such as when to use a drawer or which colours fail contrast; the Claude Code plugin also registers the Dembrandt MCP server. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Cursor, Codex. Link checked 2026-12-28.
+
+human-craft-ui (https://github.com/a1271981054/human-craft-ui): Agent skill for UI design and art direction that starts from 2D composition before defining colours, typography and tokens, and includes a UI audit script. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2027-01-01.
 
 ## Keep output on your design system
 
@@ -296,6 +300,8 @@ TRELLIS-Studio (https://github.com/yoslo59/TRELLIS-Studio): Local 3D asset studi
 
 cgPilot (https://github.com/viamindev/cgPilot): Codex and Claude Code skill for producing Blender shots, with separate roles for directing, finding assets and reviewing framing, shading and motion. It is free and open source under MIT. Runs: local. Its docs name Codex, Claude Code. Link checked 2026-12-31.
 
+Blender MCP (sandraschi) (https://github.com/sandraschi/blender-mcp): MCP server that runs Blender headlessly by default for agents to model, animate and render 3D scenes, with an optional bridge to a live Blender session. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Link checked 2027-01-01.
+
 ## Make vectors and motion
 
 Vector generation, vectorising and agent-driven animation.
@@ -376,6 +382,8 @@ AI Motion Studio (https://github.com/gmidave/ai-motion-studio): Toolkit of agent
 
 Cinetic Studio (https://github.com/Leonxlnx/cinetic): Motion design skill for coding agents that writes the script, animates the artwork, cuts to music and checks the export, returning the film and its code. It is free and open source under MIT. Runs: local. Its docs name Claude Code, Codex. Link checked 2026-12-30.
 
+bloodmotion (https://github.com/bikinmotion/bloodmotion): Command-line renderer that turns HTML, CSS, SVG and canvas animations into video without a browser, with a skill for coding agents. It is free and open source under Apache-2.0. Runs: local. Its docs name Claude Code, Codex, Cursor. Link checked 2027-01-01.
+
 ## Check what agents built
 
 Screenshots, accessibility checks and user flows, so an agent can verify its own output.
@@ -395,3 +403,5 @@ Agentation (https://www.agentation.com): In-page toolbar for annotating UI eleme
 Sunzu (https://sunzu.com): Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request. It is paid and proprietary. Runs: cloud. It is an MCP server or ships one. Its docs name Claude Code, Cursor. Link checked 2026-12-15.
 
 Unslop (UI linter) (https://github.com/avivgerz-hue/unslop): UI design linter for React, Next.js and Tailwind that audits contrast and layout with 72 rules, as a CLI, MCP server and agent skill. It is free and open source under MIT. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex. Link checked 2026-12-30.
+
+Saer (https://github.com/Sammii-HK/saer-cli): CLI that finds and fixes design-system drift and accessibility problems in front-end code, with an MCP server for coding agents. It is freemium and licensed per component. Runs: local. It is an MCP server or ships one. Its docs name Claude Code, Codex, Cursor. Link checked 2027-01-01.

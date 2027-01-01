@@ -2,7 +2,7 @@
 
 > Tools, MCP servers and agent skills that let AI take part in interface, 3D and motion design.
 
-179 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
+184 entries, organised by the job you are doing. Each entry carries its price model, licence, where it runs, whether it is an MCP server, and the date its link was last checked. The same data is in [`data/tools.json`](data/tools.json) for scripts and agents, with a summary in [`llms.txt`](llms.txt).
 
 ## Contents
 
@@ -97,6 +97,7 @@ MCP servers and bridges that let Claude Code, Codex, Cursor and other agents rea
 - [Figma Console MCP](https://github.com/southleft/figma-console-mcp) - Two-way MCP server for Figma that reads and writes design system tokens, variables and components and runs design-code parity and accessibility checks. `Free · open source (MIT) · local · MCP · 3.7k stars · checked 2026-12-24`.
 - [Figwright](https://github.com/awdr74100/figwright) - Two-way Figma MCP server paired with a Figma plugin over a local WebSocket relay so coding agents can read designs and push layouts without a Dev Mode seat. `Free · open source (MIT) · local · MCP · 1.8k stars · checked 2026-12-24`.
 - [Figma MCP Bridge](https://github.com/gethopp/figma-mcp-bridge) - Figma desktop plugin and local MCP server that streams live multi-file document data to AI coding tools without hitting REST API rate limits. `Free · open source (MIT) · local · MCP · 1.1k stars · checked 2026-12-25`.
+- [figlens](https://github.com/runkids/figlens) - Offline MCP server and CLI that lets coding agents read saved Figma .fig files, export assets and compare screenshots with the design. `Free · open source (MIT) · local · MCP · 48 stars · checked 2027-01-01`.
 
 ## Teach agents taste
 
@@ -124,6 +125,7 @@ Skills, specs and guidelines that change what an agent designs, not only how fas
 - [Refero Styles](https://styles.refero.design/) - Library of 2,000+ website design systems exported as DESIGN.md files with colors, typography, spacing and components, plus an MCP server and agent skill. `Freemium · proprietary · cloud · MCP · checked 2026-12-24`.
 - [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Agent skill pack for frontend art direction, style guides, reference images and local browser checks for coding agents. `Free · open source (MIT) · local · 133.3k stars · checked 2026-12-25`.
 - [Dembrandt Skills](https://www.dembrandt.com/skills) - Agent skills with UX and design-system rules, such as when to use a drawer or which colours fail contrast; the Claude Code plugin also registers the Dembrandt MCP server. `Free · open source (MIT) · local · MCP · 269 stars · checked 2026-12-28`.
+- [human-craft-ui](https://github.com/a1271981054/human-craft-ui) - Agent skill for UI design and art direction that starts from 2D composition before defining colours, typography and tokens, and includes a UI audit script. `Free · open source (MIT) · local · 50 stars · checked 2027-01-01`.
 
 ## Keep output on your design system
 
@@ -199,6 +201,7 @@ Generate, edit and check 3D assets with models and agents.
 - [Physika](https://github.com/voyager-so/physika) - Physics engine for AI agents that simulates cloth, rigid bodies, smoke, fire and liquids in Blender or from Python. `Free · open source (MIT OR Apache-2.0 (engine) + GPL-3.0-or-later (Blender add-on)) · local · 823 stars · checked 2026-12-29`.
 - [TRELLIS-Studio](https://github.com/yoslo59/TRELLIS-Studio) - Local 3D asset studio built on TRELLIS.2 and UniRig for image-to-3D, rigging, animation and PBR export, with a REST API and MCP tools. `Free · open source (MIT) · local (GPU) · MCP · 472 stars · checked 2026-12-30`.
 - [cgPilot](https://github.com/viamindev/cgPilot) - Codex and Claude Code skill for producing Blender shots, with separate roles for directing, finding assets and reviewing framing, shading and motion. `Free · open source (MIT) · local · 36 stars · checked 2026-12-31`.
+- [Blender MCP (sandraschi)](https://github.com/sandraschi/blender-mcp) - MCP server that runs Blender headlessly by default for agents to model, animate and render 3D scenes, with an optional bridge to a live Blender session. `Free · open source (MIT) · local · MCP · 85 stars · checked 2027-01-01`.
 
 ## Make vectors and motion
 
@@ -242,6 +245,7 @@ Vector generation, vectorising and agent-driven animation.
 - [unparalleled-motion-design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design) - Agent skill for directing motion-graphics videos, with guides, camera moves and transitions, mainly using Remotion, and checks before delivering the film. `Free · open source (MIT) · local · 130 stars · checked 2026-12-29`.
 - [AI Motion Studio](https://github.com/gmidave/ai-motion-studio) - Toolkit of agent skills, routing rules, templates and a modular installer that sets up coding agents for motion graphics, 3D, video editing and audio. `Free · open source (MIT (toolkit); upstream tools under their own licences) · local · 685 stars · checked 2026-12-29`.
 - [Cinetic Studio](https://github.com/Leonxlnx/cinetic) - Motion design skill for coding agents that writes the script, animates the artwork, cuts to music and checks the export, returning the film and its code. `Free · open source (MIT) · local · 15.8k stars · checked 2026-12-30`.
+- [bloodmotion](https://github.com/bikinmotion/bloodmotion) - Command-line renderer that turns HTML, CSS, SVG and canvas animations into video without a browser, with a skill for coding agents. `Free · open source (Apache-2.0) · local · 475 stars · checked 2027-01-01`.
 
 ## Check what agents built
 
@@ -255,6 +259,7 @@ Screenshots, accessibility checks and user flows, so an agent can verify its own
 - [Agentation](https://www.agentation.com) - In-page toolbar for annotating UI elements that turns each note into selectors, source paths, component tree and computed styles for coding agents, with an MCP server so agents can read and resolve the notes. `Free · source-available (PolyForm Shield 1.0.0) · local · MCP · 5.6k stars · checked 2026-12-11`.
 - [Sunzu](https://sunzu.com) - Usability and concept tests run by simulated users on Figma or ProtoPie prototypes, websites, localhost apps and mobile builds, from the web, an MCP server, a CLI or CI on each pull request. `Paid · proprietary · cloud · MCP · checked 2026-12-15`.
 - [Unslop (UI linter)](https://github.com/avivgerz-hue/unslop) - UI design linter for React, Next.js and Tailwind that audits contrast and layout with 72 rules, as a CLI, MCP server and agent skill. `Free · open source (MIT) · local · MCP · 109 stars · checked 2026-12-30`.
+- [Saer](https://github.com/Sammii-HK/saer-cli) - CLI that finds and fixes design-system drift and accessibility problems in front-end code, with an MCP server for coding agents. `Freemium · licence varies · local · MCP · 23 stars · checked 2027-01-01`.
 
 ## Compare: agent access to design files
 
@@ -272,6 +277,7 @@ Screenshots, accessibility checks and user flows, so an agent can verify its own
 | Figma Console MCP           | mcp-server     | local             | Free     | MIT                                                  |
 | Figwright                   | mcp-server     | local             | Free     | MIT                                                  |
 | Figma MCP Bridge            | mcp-server     | local             | Free     | MIT                                                  |
+| figlens                     | mcp-server     | local             | Free     | MIT                                                  |
 
 ## Stack recipes
 
